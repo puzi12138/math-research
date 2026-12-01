@@ -153,7 +153,7 @@ For $`A\log n<i\le n/4`$, restoring $`h`$ changes this by at most $`\exp(O(d\log
 e^{H(j)}=\sqrt{\frac{j}{q(j)}}.
 ```
 
-Adding the short and long ranges proves the lemma. ∎
+The same factorial estimate bounds the omitted Poisson tail weighted by $`1+|D_i(q)|`$: this weight grows at most quadratically in $`i+q+1`$, which is absorbed by enlarging $`A`$. Thus truncation preserves the first-order cancellation up to $`O(n^{-4})`$. Adding the short and long ranges proves the lemma. ∎
 
 ## 2. A continuous limit for the normalized remainder
 
