@@ -1,6 +1,6 @@
 # A finite set of candidate weights for each four-point support
 
-**English** · [简体中文](four-point-finite-candidates.zh-CN.md)
+**English** · [简体中文](four-point-finite-candidates.zh-CN.md) · [Fixed-support decision and witness span](four-point-fixed-support-decision.md)
 
 **Theorem.** Fix integers $0<u<v<w$. One can effectively construct a finite set $E_{u,v,w}$ of real algebraic pairs with the following property. If $X,Y$ are independent, finitely supported integer-valued random variables, $X$ has support $\{0,u,v,w\}$, and $X+Y$ is uniform on its support, the two internal weights of $X$, divided by its probability at zero, belong as a pair to $E_{u,v,w}$. The construction takes only the three exponents as input. It allows both weights to vary and places no bound on the degree of the other factor. Membership in the resulting set is a necessary condition for realization.
 

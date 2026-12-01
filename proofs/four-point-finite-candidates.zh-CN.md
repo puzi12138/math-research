@@ -1,6 +1,6 @@
 # 固定四点支撑的有限候选权重超集
 
-[English](four-point-finite-candidates.md) · **简体中文**
+[English](four-point-finite-candidates.md) · **简体中文** · [逐支撑判定与见证跨度](four-point-fixed-support-decision.zh-CN.md)
 
 本文给出一个有效的有限候选超集构造。它处理固定的四点支撑
 
