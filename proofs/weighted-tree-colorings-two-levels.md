@@ -2,13 +2,13 @@
 
 **English** · [简体中文](weighted-tree-colorings-two-levels.zh-CN.md)
 
-For $q\ge3$ colors with positive weights $w_1,\ldots,w_q$, define
+Let $\mathcal C_q(T)$ be the set of colorings of $T$ with $q\ge3$ colors in which adjacent vertices receive distinct colors. For positive color weights $w_1,\ldots,w_q$, define
 
 $$
-Z_T(w)=\sum_{\sigma\text{ proper}}\prod_{v\in V(T)}w_{\sigma(v)}.
+Z_T(w)=\sum_{\sigma\in\mathcal C_q(T)}\prod_{v\in V(T)}w_{\sigma(v)}.
 $$
 
-A coloring is proper when adjacent vertices receive distinct colors. For positive integer weights, $Z_T(w)$ counts the homomorphisms from $T$ to the complete multipartite graph with part sizes $w_1,\ldots,w_q$. Each proper coloring specifies a part at each vertex, and the weight counts the ways to choose a target vertex in each specified part. Galvin, Marmorino, McMillon, Nir and Redlich ask whether the path minimizes this count for every complete multipartite target. [*Hoffman–London graphs*, Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
+For positive integer weights, $Z_T(w)$ counts the homomorphisms from $T$ to the complete multipartite graph with part sizes $w_1,\ldots,w_q$. Each proper coloring specifies a part at each vertex, and the weight counts the ways to choose a target vertex in each specified part. Galvin, Marmorino, McMillon, Nir and Redlich ask whether the path minimizes this count for every complete multipartite target. [*Hoffman–London graphs*, Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
 
 **Theorem.** Suppose the positive real color weights take at most two distinct values. For every $n\ge1$ and every $n$-vertex tree $T$,
 
@@ -73,7 +73,7 @@ The sign is the sign of $(\rho(F)-1)(\rho(X)-\rho(Y))$. This formula also applie
 
 Suppose some nonpath $T$ satisfies $Z_T(w)\le Z_{P_n}(w)$. Choose such a tree with the smallest $n$, and among those choose one with least $Z_T(w)$. At this order, a tree with smaller weight sum would be a smaller-valued counterexample, since the path has weight sum at least $Z_T(w)$.
 
-If $T$ has a vertex of degree two, fix its neighbors and consider replacing the two-edge connection by a chain of $\ell$ edges. Keep the exterior branches fixed. Write $T_\ell$ for the resulting tree, so $T=T_2$ and $|V(T_\ell)|=n-2+\ell$. At $\ell=0$ the two endpoints are identified, and their exterior branches meet at the resulting vertex. For some exterior factors $X,Y$, the weight sum of $T_\ell$ is $\sum_{i,j}\mu_i (C^\ell)_{ij}X_iY_j$. At $\ell=0$, the identity matrix forces a single common color group and $\mu$ counts that vertex's color once. The path with $n-2+\ell$ vertices has weight sum $\mu C^{n-3+\ell}\mathbf 1$.
+If $T$ has a vertex of degree two, fix its neighbors and consider replacing the two-edge connection by a chain of $\ell$ edges. Keep the exterior branches fixed. Write $T_\ell$ for the resulting tree, so $T=T_2$ and $|V(T_\ell)|=n-2+\ell$. At $\ell=0$ both edges are contracted, and their exterior branches meet at the resulting vertex. For some exterior factors $X,Y$, the weight sum of $T_\ell$ is $\sum_{i,j}\mu_i (C^\ell)_{ij}X_iY_j$. At $\ell=0$, the identity matrix pairs the factors for each color group at the merged vertex, and $\mu$ counts its color weight once. The path with $n-2+\ell$ vertices has weight sum $\mu C^{n-3+\ell}\mathbf 1$.
 
 Since $\operatorname{tr}C=(m_1-1)a+(m_2-1)b>0$, the Cayley–Hamilton identity gives
 
@@ -106,7 +106,7 @@ $$
 
 Thus the branch through $v$ contributes a factor of ratio $\phi(r_v)$ at $u$. Each move below reconnects detached components by one edge per component, producing a tree of the same order.
 
-**Move one leaf to another leaf.** If $r_v>t$, delete $ux_2$ and add $x_1x_2$. Apply (2) at $u,x_1$ with moved factor $H$ and fixed factors of ratios $h^{k-2}\phi(r_v)$ and $1$. By (1) and strict decrease of $\phi$, $\phi(r_v)<1$. The sign of the old weight sum minus the new one is the sign of
+**Move one leaf to another leaf.** If $r_v>t$, delete $ux_2$ and add $x_1x_2$. Apply (2) at $u,x_1$ with moved factor $H$ and fixed factors of ratios $h^{k-2}\phi(r_v)$ and $1$. By (1) and strict decrease of $\phi$, $\phi(r_v)<1$. The old weight sum exceeds the new one because
 
 $$
 (h-1)\bigl(h^{k-2}\phi(r_v)-1\bigr)>0.
@@ -115,14 +115,14 @@ $$
 
 It remains to consider $r_v\le t$. Since $t<1$, some $r_i<1$. For this index put $W=\prod_{\ell\ne i}r_\ell$.
 
-**Move a whole branch when $W<1$.** Delete $vz_i$ and add $x_1z_i$. In (2) the path is $v,u,x_1$. The intervening factor is $H^{k-1}$ from the other leaves at $u$. The moved factor is $CU_i$, and the fixed factors at the endpoints have ratios $W$ and $1$. The sign is the sign of
+**Move a whole branch when $W<1$.** Delete $vz_i$ and add $x_1z_i$. In (2) the path is $v,u,x_1$. The intervening factor is $H^{k-1}$ from the other leaves at $u$. The moved factor is $CU_i$, and the fixed factors at the endpoints have ratios $W$ and $1$. The old weight sum exceeds the new one because
 
 $$
 (r_i-1)(W-1)>0.
 \tag{5}
 $$
 
-**Move the other leaves of $u$ when $W\ge1$.** Keep $x_1$ at $u$. For $\ell=2,\ldots,k$, delete $ux_\ell$ and add $z_ix_\ell$. Use the path $u,v,z_i$ in (2). The intervening factor comes from the branches at $v$ other than those through $u$ and $z_i$. The moved factor is $H^{k-1}$, the fixed factor at $u$ is $H$, and the fixed factor at $z_i$ is $U_i$. Since $r_iW=r_v\le t<h=\phi(1)$ and $W\ge1$, we have $\phi(R_i)=r_i<h$. Strict decrease of $\phi$ gives $R_i>1$. The sign is the sign of
+**Move the other leaves of $u$ when $W\ge1$.** Keep $x_1$ at $u$. For $\ell=2,\ldots,k$, delete $ux_\ell$ and add $z_ix_\ell$. Use the path $u,v,z_i$ in (2). The intervening factor comes from the branches at $v$ other than those through $u$ and $z_i$. The moved factor is $H^{k-1}$, the fixed factor at $u$ is $H$, and the fixed factor at $z_i$ is $U_i$. Since $r_iW=r_v\le t<h=\phi(1)$ and $W\ge1$, we have $\phi(R_i)=r_i<h$. Strict decrease of $\phi$ gives $R_i>1$. The old weight sum exceeds the new one because
 
 $$
 (h^{k-1}-1)(h-R_i)>0.
