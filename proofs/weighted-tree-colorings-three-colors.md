@@ -87,16 +87,16 @@ If the chosen tree has a length $\ell\ge3$, the shortening to $\ell-2\ge1$ prese
 
 Any of the next moves preserves the number of vertices, creates no new branching vertex, and decreases $D(T)$ by one. The resulting tree is either a path or has strictly greater total weight than the path by the choice of $T$. A move that strictly decreases $Z_T$ will therefore give the required contradiction.
 
-**A leaf is adjacent to a branching vertex.** Suppose $u$ has a leaf $\xi$ and its neighboring branching vertex $v$ has an arm whose first vertex is $z_0$. Delete $vz_0$ and add $\xi z_0$. Now $\xi$ has degree two and $v$ loses one incident edge. Write $U(c)$ for the product of the other external arm messages at $u$, and write $F_i$ and $G_i$ for the moved arm's message and the product of the other external arm messages at $v$, respectively, evaluated at color $i$. There is at least one factor in $G$ since $v$ had at least two external arms. At fixed color $c$ of $u$, both $v$ and $\xi$ can use any color other than $c$. With respective colors $i,j$, the moved factor changes from $F_i$ to $F_j$ while $G_i$ stays at $v$. Pairing the two assignments of $i,j$ gives
+**A leaf is adjacent to a branching vertex.** Let $\xi$ be a leaf at $u$. Move an arm of length $b$ from the neighboring branching vertex $v$ to $\xi$ by reattaching its first edge. Now $\xi$ has degree two and $v$ loses one incident edge. Write $F(c)$ and $G(i)$ for the products of the remaining arm messages at $u$ and $v$. Given color $c$ at $u$, let $i,j\ne c$ be the colors of $v,\xi$. The moved arm contributes $M_b(i)$ before the move and $M_b(j)$ after it. Averaging over the two orders of $i,j$ gives
 
 $$
 Z_{\mathrm{old}}-Z_{\mathrm{new}}
-=\frac12\sum_c w_c U(c)
-  \sum_{i,j\ne c} w_iw_j(F_i-F_j)(G_i-G_j).
+=\frac12\sum_c w_c F(c)
+  \sum_{i,j\ne c} w_iw_j\bigl(G(i)-G(j)\bigr)\bigl(M_b(i)-M_b(j)\bigr).
 \tag{4}
 $$
 
-Both $F$ and $G$ decrease strictly across unequal weights. Thus all summands are nonnegative, and an unequal pair $i,j$ together with the third color $c$ gives a positive term.
+At least one arm remains at $v$, so $G$ and $M_b$ both decrease strictly across unequal color weights. All summands are nonnegative. For a pair $i,j$ of unequal weights, any third color $c$ gives a positive term. This move works for every $q\ge3$.
 
 **All external arms have length two.** Let $u,v$ have $m,k$ external arms with $m\ge k\ge2$. Merge two arms at $u$. The remaining factor in (1) is $J=M_2^{m-2}A(M_2^k)$, where powers and products of vectors are taken entrywise. For $x=w_i>y=w_j$, let $h$ be the third color and $z=w_h$. The two-edge messages satisfy
 
@@ -106,17 +106,16 @@ r=\frac{M_2(i)}{M_2(j)}>\frac{1+y/x}{2}\ge\sqrt{y/x}.
 \tag{5}
 $$
 
-The strict bound follows because $r$ is a convex combination of $1$ and $y/x$ with weight $e_2/(e_2+xz)>1/2$ on $1$. We also have $r<1$. Set $S=zM_2(h)^k$ and $B=xM_2(i)^k$, both positive. Then
+The first inequality follows from $e_2>xz$. Put $g=M_2^k$, so $g(i)=r^k g(j)$. By (5), $y<xr^2$, and $r^{k-2}\le1$ since $0<r<1$ and $k\ge2$. Comparing the two terms in $Ag$ gives
 
 $$
-\frac{J(i)}{J(j)}
-=r^{m-2}\frac{S+yM_2(j)^k}{S+xM_2(i)^k}
-=\frac{S}{S+B}\,r^{m-2}
-+\frac{B}{S+B}\,\frac{y}{x}r^{m-2-k}.
+r^{k-2}(Ag)(i)
+=r^{k-2}\bigl(y g(j)+z g(h)\bigr)
+<x g(i)+z g(h)=(Ag)(j).
 \tag{6}
 $$
 
-The first value in this convex combination is at most one. Since $m\ge k$ and $r<1$, the second is at most $(y/x)r^{-2}<1$ by (5). Thus $J(i)<J(j)$, and exchanging equal-weight colors gives equal entries when their weights tie. Applying (1) proves a strict decrease. This also covers the case $m=2$, in which the merge leaves $u$ with degree two.
+Multiplying by $r^{m-k}$ gives $J(i)/J(j)<r^{m-k}\le1$. The strict inequality in (6) also covers $m=k=2$. At tied weights the entries agree by color symmetry. The arm merge therefore strictly decreases the total weight by (1).
 
 The two cases exhaust the reduced tree and contradict the minimal choice for unequal weights. If the three weights are all $c$, each coloring contributes $c^n$. Starting from a root, there are three choices at the root and two for each remaining vertex given its parent's color, yielding the asserted equality for every tree.
 
