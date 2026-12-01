@@ -13,7 +13,7 @@
 | 加权树染色 | 路径何时使合法染色总权重最小？固定颜色数 $q\ge3$，在色权全等的某个邻域，结论对所有树成立。给定任意一组不全相等的正权，利用叶数界可将问题归约到有限棵树。 | 阶段成果 · [叶数界与有限判据](proofs/weighted-tree-colorings-leaf-bound.zh-CN.md) · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [三色定理](proofs/weighted-tree-colorings-three-colors.zh-CN.md) · [奇距双三度](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) · [等长与重复臂长](proofs/weighted-tree-colorings-equal-arms.zh-CN.md) · [四色、分叉度数为 4 和 3](proofs/weighted-tree-colorings-four-colors.zh-CN.md) |
 | 半距离球面游走 | 每一步的长度取当前点到边界距离的一半，首次抵达边界薄层所需的步数何时具有高斯波动？ | 研究中 |
 | 重复实验的 Blackwell 支配 | 两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。 | 已证明 · [判据与证明](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md) |
-| 多边形的随机宽度 | 固定周长和边数后，哪些凸多边形能使均匀随机方向下的宽度同时最小化所有凸损失？ | 阶段成果 · [凸序界](proofs/polygon-width-convex-order.zh-CN.md) |
+| 多边形的随机宽度 | 固定周长和边数后，存在使均匀随机方向宽度的每一种凸损失期望都最小的凸多边形，当且仅当边数有大于 1 的奇因子。共同最优形恰为 Reinhardt 多边形。 | 已证明 · [完整分类与证明](https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md) |
 | 偶环快慢时钟 | 在快慢指数时钟各半的偶环上，交替布置使随机贪心选点的期望入选数最大。 | 已证明 · [证明与证书](https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md) |
 | 二进制单通配符环 | 每窗一个通配符、每词恰匹配一次的二进制环，其大于等于二的可行阶数恰为 $4,8,16,\ldots$。 | 已证明 · [分类与构造](https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md) |
 | 排列版 Penney 游戏 | 将先手排列模式的末项移到开头作为应对，此策略的最小胜率优势有精确的渐近公式。 | 已证明 · [渐近公式与证明](https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md) |
