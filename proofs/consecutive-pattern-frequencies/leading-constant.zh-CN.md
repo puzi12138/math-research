@@ -167,3 +167,5 @@ N_{321}=S-\mathbf1_{\{\text{首段是单元素段}\}}
 ```
 
 式 (8) 还给出 $`N_{321}\log n/(n-2)\to1`$ 在 $`L^1`$ 中成立。
+
+带权递推进一步给出均值的精细估计。两份 Python 3.8 及以上版本的脚本分别按段序列穷举核对权重至 10 阶，以两套独立递推逐系数比较单点数分布至 30 阶。在 checks 目录分别运行脚本，并启用断言。[Lambert W 估计](lambert-estimate.zh-CN.md) · [段权穷举](checks/verify_leading_weights.py) · [单点分布核验](checks/check_singleton_leading.py)

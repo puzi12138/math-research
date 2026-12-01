@@ -167,3 +167,5 @@ For $`n\ge3`$, normalization by the actual number $`n-2`$ of windows gives
 ```
 
 Equation (8) also yields $`N_{321}\log n/(n-2)\to1`$ in $`L^1`$.
+
+The weighted recurrence gives a more precise estimate of the mean. Two Python 3.8+ scripts check the run-word weights by direct enumeration through length 10 and the singleton distributions by independent recurrences through length 30. Run each script from the checks directory with assertions enabled. [Lambert W estimate](lambert-estimate.md) · [Run-word check](checks/verify_leading_weights.py) · [Singleton distribution check](checks/check_singleton_leading.py)
