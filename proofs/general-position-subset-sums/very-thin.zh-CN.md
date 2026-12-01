@@ -1,6 +1,6 @@
 # 很薄固定大小层
 
-[English](very-thin.md) · **简体中文** · [固定大小层证明](sparse-layer.zh-CN.md) · [六次根至平方根层](sixth-root-layer.md)
+[English](very-thin.md) · **简体中文** · [固定大小层证明](sparse-layer.zh-CN.md) · [六次根至平方根层](sixth-root-layer.zh-CN.md)
 
 设 $`P\subset\mathbb R^2`$ 是一个 $`n`$ 点集，任三点不共线。记
 
