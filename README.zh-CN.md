@@ -10,7 +10,7 @@
 | Toeplitz 带宽与平方和 | 实 Toeplitz 矩阵的半带宽有多大时，Böttcher–Wenzel 型仍能表示成平方和？ | 阶段成果 · [充分带宽](proofs/banded-toeplitz-bw.zh-CN.md) · [非平方和上界](proofs/laguerre-band-obstruction.zh-CN.md) · [连续极限](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [条件收敛](proofs/toeplitz-fixed-band-order.zh-CN.md) |
 | 四点均匀卷积 | 两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？ | 阶段成果 · [中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) |
 | 树上共同最优运输 | 树的最大度数至多为四时，共同实现各对 $W_1$ 距离有精确的子族检验规模，从五度起不存在统一的有限检验规模。 | 已证明 · [分类与证明](https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md) |
-| 加权树染色 | 路径何时使合法染色总权重最小？已覆盖至少三色且仅两种权值的所有树、任意三色正权下至多两个分叉点的树，以及任意多色正权下的若干双分叉树。 | 阶段成果 · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [三色定理](proofs/weighted-tree-colorings-three-colors.zh-CN.md) · [奇距双三度](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) · [等长与重复臂长](proofs/weighted-tree-colorings-equal-arms.zh-CN.md) |
+| 加权树染色 | 路径何时使合法染色总权重最小？固定颜色数 $q\ge3$，在色权全等的某个邻域，结论对所有树成立。给定任意一组不全相等的正权，利用叶数界可将问题归约到有限棵树。 | 阶段成果 · [叶数界与有限判据](proofs/weighted-tree-colorings-leaf-bound.zh-CN.md) · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [三色定理](proofs/weighted-tree-colorings-three-colors.zh-CN.md) · [奇距双三度](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) · [等长与重复臂长](proofs/weighted-tree-colorings-equal-arms.zh-CN.md) · [四色、分叉度数为 4 和 3](proofs/weighted-tree-colorings-four-colors.zh-CN.md) |
 | 半距离球面游走 | 每一步的长度取当前点到边界距离的一半，首次抵达边界薄层所需的步数何时具有高斯波动？ | 研究中 |
 | 重复实验的 Blackwell 支配 | 两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。 | 已证明 · [判据与证明](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md) |
 | 多边形的随机宽度 | 固定周长和边数后，哪些凸多边形能使均匀随机方向下的宽度同时最小化所有凸损失？ | 阶段成果 · [凸序界](proofs/polygon-width-convex-order.zh-CN.md) |
@@ -22,7 +22,7 @@
 | 三数和为平方数 | 五个互异整数的任意三数和均为平方数时，总和的最小值为 306,618，且取等的集合唯一。 | 五元素已证明 · [最小值与证明](proofs/square-triples.zh-CN.md) |
 | 六格数字方程 | 在恰用三种数字的条件下，构造了具有唯一填法的六格方程，其解使用数字 $1,8,9$。 | 构造已证明 · [唯一性证明](proofs/unique-digit-equation.zh-CN.md) |
 | 用少量数字逼近 $e$ | 两个表达式改进了 $e$ 的数字逼近表中的五位和六位条目。 | 误差已核验 · [表达式与误差界](proofs/compound-interest.zh-CN.md) |
-| 方格棋盘中的最长蛇形 | 按平移、旋转和反射去重后，$11\times11$ 棋盘上有 297 种最长蛇形，$12\times12$ 棋盘上有 144 种。 | 计数已核验 · [计数证明](proofs/grid-snakes.zh-CN.md) |
+| 方格棋盘中的最长蛇形 | 按平移、旋转和反射去重后， $11\times11$ 棋盘上有 297 种最长蛇形， $12\times12$ 棋盘上有 144 种。 | 计数已核验 · [计数证明](proofs/grid-snakes.zh-CN.md) |
 | 连续排列模式的极限频率 | 在连续回避 $123,132,312$ 的均匀随机排列中，随机三项窗口呈现 $213,231,321$ 的概率分别趋于 $1/2,1/2,0$，其中 $321$ 的概率为 $1/\log n$ 量级。 | 已证明 · [定理与证明](proofs/consecutive-pattern-frequencies/proof.zh-CN.md) |
 | 树的零强制集单峰性 | 固定叶数上界时，非单峰树至多有有限个同构类型。任意固定有限简单图的充分大细分都弱单峰，双扫帚的计数经二项式归一化后对数凹。任意树的单峰性仍待解决。 | 阶段成果 · [结果与证明](proofs/zero-forcing-trees/README.zh-CN.md) |
 | 三维一般位置向量的子集和 | $\mathbb R^3$ 中的 $n\ge3$ 个向量任意三个线性无关时，不同子集和至少有 $\Omega(n^5)$ 个，且五次方指数最优。 | 已证明 · [定理与证明](proofs/general-position-subset-sums/proof.zh-CN.md) |
