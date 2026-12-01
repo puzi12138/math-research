@@ -6,11 +6,11 @@
 
 | 课题 | 问题或结论 | 状态与证明 |
 | --- | --- | --- |
-| 多标签分配的贪心紧界 | 已求出每个固定标签数和每对曲率下的精确最坏比，以及两标签等容量时的精确极限。 | [固定标签数定理](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md) · [指定容量比例的证明](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-capacity-proportions.zh-CN.md) |
+| 多标签分配的贪心紧界 | 已求出固定标签数的精确最坏比。在 $0\le\beta<\alpha<1$ 时，两标签按任意固定不等比例扩容的渐近最坏比有精确变分公式。 | [固定标签数](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md) · [指定容量比例](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-capacity-proportions.zh-CN.md) · [两标签不等容量](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-fixed-ratio/fixed-ratio.zh-CN.md) |
 | Toeplitz 带宽与平方和 | 实 Toeplitz 矩阵的半带宽有多大时，Böttcher–Wenzel 型仍能表示成平方和？ | 阶段成果 · [充分带宽](proofs/banded-toeplitz-bw.zh-CN.md) · [非平方和上界](proofs/laguerre-band-obstruction.zh-CN.md) · [连续极限](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [条件收敛](proofs/toeplitz-fixed-band-order.zh-CN.md) |
 | 四点均匀卷积 | 两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？ | 阶段成果 · [中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) |
 | 树上共同最优运输 | 树的最大度数至多为四时，共同实现各对 $W_1$ 距离有精确的子族检验规模，从五度起不存在统一的有限检验规模。 | 已证明 · [分类与证明](https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md) |
-| 加权树染色 | 至少三种颜色时，若颜色权重至多取两个正值，则路径在所有同阶树中最小化合法染色总权重。对任意正权，另证恰有两个三度分叉点且两点相距奇数的情形。 | 阶段成果 · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [奇距双分叉](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) |
+| 加权树染色 | 至少三种颜色且权重至多取两个正值时，路径在所有同阶树中最小化合法染色总权重。三种颜色可取任意正权重，此时已覆盖至多两个分叉点的所有树。 | 阶段成果 · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [任意权重的三色定理](proofs/weighted-tree-colorings-three-colors.zh-CN.md) · [奇距双三度分叉](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) |
 | 半距离球面游走 | 每一步的长度取当前点到边界距离的一半，首次抵达边界薄层所需的步数何时具有高斯波动？ | 研究中 |
 | 重复实验的 Blackwell 支配 | 两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。 | 已证明 · [判据与证明](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md) |
 | 多边形的随机宽度 | 固定周长和边数后，哪些凸多边形能使均匀随机方向下的宽度同时最小化所有凸损失？ | 阶段成果 · [凸序界](proofs/polygon-width-convex-order.zh-CN.md) |
