@@ -1,0 +1,25 @@
+# When does the path minimize weighted proper colorings?
+
+**English** · [简体中文](weighted-tree-colorings.zh-CN.md)
+
+Give each of $`q\ge3`$ colors a positive weight $`w_i`$. A proper coloring assigns different colors to adjacent vertices. Its weight is the product of the weights of the assigned colors, one factor per vertex. Write $`Z_T`$ for the sum of these products over all proper colorings of a tree $`T`$. The question asks whether $`Z_T\ge Z_{P_n}`$ for every tree on $`n`$ vertices. For positive integer weights, this counts homomorphisms to the complete multipartite graph with part sizes $`w_1,\ldots,w_q`$. The inequality for all positive real weights follows from the integer case by homogeneity and continuity. The general question remains open in these results. [Galvin et al., Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
+
+## Two branching vertices
+
+A branching vertex has degree at least three. When there are exactly two, the path between them is the connector. Each path from a branching vertex to a leaf away from the connector is an external arm. All lengths count edges.
+
+| Assumptions | Path comparison |
+| --- | --- |
+| Any number of colors. The connector has odd length, each external arm length occurs at least twice across the two ends combined, and the sum of all external arm lengths is even. | The inequality holds for any allocation of these arms between the two ends. [Endpoint association and proof](weighted-tree-colorings-endpoint-association.md) |
+| At most four **distinct values** among the color weights, with any positive number of colors having each value. The branching degrees are $`(3,D)`$ for any $`D\ge3`$, or $`(4,4)`$. | The inequality holds for every connector length and all external arm lengths. [Analytic proof](weighted-tree-colorings-four-values.md) |
+| Exactly **four colors**, and at most fourteen leaves. | The inequality holds for every tree with at most two branching vertices, of any order. [Reduction and integer certificate](weighted-tree-colorings-fourteen-leaves.md) |
+
+In each row every covered nonpath has strictly larger $`Z_T`$ than its path when the weights are not all equal. When all colors have the same weight $`c`$, every tree has value $`q(q-1)^{n-1}c^n`$. The distinction between the last two rows matters, for example, if five colors have weights $`1,1,2,3,4`$. The degree theorem applies at these weights, whereas the fourteen-leaf certificate computes with four individual colors.
+
+For exactly four distinct weight values, any smallest nonpath failure among trees with at most two branching vertices would have adjacent centers, one carrying $`m\ge4`$ arms of length two and the other carrying an odd number $`k\ge3`$ of arms of length three, with $`\gcd(m,k)=1`$. Here one first minimizes the number of vertices and then the number of leaves. Removing common arms and dividing out a common multiplicity give the reduction to two connector lengths. A strict graft to a leaf eliminates the three-edge connector. [Arm reductions](weighted-tree-colorings-fourteen-leaves.md) · [Three-edge graft](weighted-tree-colorings-three-edge-graft.md)
+
+## Other proved cases
+
+- At fixed positive unequal weights, a leaf bound and a recurrence reduce the all-tree question to a finite set of trees. For fixed $`q`$, the path strictly minimizes throughout an order-independent punctured neighborhood of equality. [Leaf bound and finite criterion](weighted-tree-colorings-leaf-bound.md)
+- With at most two distinct weight values, the path minimizes over all trees. With three colors, it minimizes over all trees having at most two branching vertices. [Two weight values](weighted-tree-colorings-two-levels.md) · [Three colors](weighted-tree-colorings-three-colors.md)
+- Earlier two-center arguments cover two trivalent centers, uniform arm lengths under the stated parity condition, and a four-color certificate for degrees $`(4,3)`$. [Trivalent centers](weighted-tree-colorings-odd-bridge.md) · [Equal arms and adjacent centers](weighted-tree-colorings-equal-arms.md) · [Four colors and degrees 4 and 3](weighted-tree-colorings-four-colors.md)
