@@ -349,7 +349,7 @@ For fixed real $`z`$, take $`t=z/\sigma_n`$. By (4),
 U_n(t)-U_n(0)=O(|t|\log n)=o(1).
 ```
 
-Taylor expansion of $`T_n`$ at zero has remainder $`O(n|t|^3)=o(1)`$. Combining this with (10)--(13) and Lemma 2 gives
+Taylor expansion of $`T_n`$ at zero has remainder $`O(n|t|^3)=o(1)`$. Combining this with (11) through (13) and Lemma 2 gives
 
 ```math
 \log\mathbb E\exp\!\left(z\frac{S-m_n}{\sigma_n}\right)
