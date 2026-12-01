@@ -22,7 +22,7 @@ Indeed, ascending coefficient comparison places each $b_j=[x^j]B$ in the coeffic
 1-\sigma(p_d)\mathcal S\ \subseteq\ \sum_{e\in E\setminus\{d\}}\sigma(p_e)\mathcal S .
 ```
 
-For the element zero of $\mathcal S$, the inclusion follows by taking $1$ in the summand at $e=0$ and zero in the other summands. Since $\mathcal S$ contains both $0$ and $1$, its diameter is positive. The diameter of a sum of sets is at most the sum of their diameters, giving $A\le R$ upon division by $\operatorname{diam}(\mathcal S)$. Reversal also exchanges the two inner coefficients. For $N=\deg B$, the reversal of the product is the product of $x^wP(1/x)$ and $x^NB(1/x)$. The latter has constant term $1$ because the leading coefficient of $C$ is $1$ and $P$ is monic.
+For the element zero of $\mathcal S$, the inclusion follows by taking $1$ in the summand at $e=0$ and zero in the other summands. Since $\mathcal S$ contains both $0$ and $1$, its diameter is positive. The diameter of a sum of sets is at most the sum of their diameters, giving $A\le R$ upon division by $\mathrm{diam}(\mathcal S)$. Reversal also exchanges the two inner coefficients. For $N=\deg B$, the reversal of the product is the product of $x^wP(1/x)$ and $x^NB(1/x)$. The latter has constant term $1$ because the leading coefficient of $C$ is $1$ and $P$ is monic.
 
 ## Family 1
 

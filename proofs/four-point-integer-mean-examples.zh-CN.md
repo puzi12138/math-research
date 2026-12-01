@@ -22,7 +22,7 @@ A=|\sigma(p_d)|,\qquad R=\sum_{e\in E\setminus\{d\}}|\sigma(p_e)|.
 1-\sigma(p_d)\mathcal S\ \subseteq\ \sum_{e\in E\setminus\{d\}}\sigma(p_e)\mathcal S .
 ```
 
-对 $\mathcal S$ 中的零，在右边的 $e=0$ 项取 $1$，其余项取零即可。集合 $\mathcal S$ 含有 $0$ 和 $1$，所以直径为正。集合和的直径至多为各直径之和，除以 $\operatorname{diam}(\mathcal S)$ 即得 $A\le R$。倒序也会交换两个内权。记 $N=\deg B$，乘积倒序后是 $x^wP(1/x)$ 与 $x^NB(1/x)$ 的乘积。由于 $C$ 的首项系数为 $1$ 且 $P$ 首一，后者的常数项为 $1$。
+对 $\mathcal S$ 中的零，在右边的 $e=0$ 项取 $1$，其余项取零即可。集合 $\mathcal S$ 含有 $0$ 和 $1$，所以直径为正。集合和的直径至多为各直径之和，除以 $\mathrm{diam}(\mathcal S)$ 即得 $A\le R$。倒序也会交换两个内权。记 $N=\deg B$，乘积倒序后是 $x^wP(1/x)$ 与 $x^NB(1/x)$ 的乘积。由于 $C$ 的首项系数为 $1$ 且 $P$ 首一，后者的常数项为 $1$。
 
 ## 第一族
 
