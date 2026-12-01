@@ -6,9 +6,9 @@ For positive color weights $`w_1,\dots,w_4`$, let $`Z_T(w)`$ be the sum of $`\pr
 
 **Theorem.** Let $`T`$ be an $`n`$-vertex tree with at most two branching vertices and at most fourteen leaves. For four colors of arbitrary positive weights,
 
-$$
+```math
 Z_T(w)\ge Z_{P_n}(w).
-$$
+```
 
 If at least two color weights differ, equality holds exactly for paths. If all four weights equal $`c`$, every $`n`$-vertex tree has value $`4\cdot 3^{n-1}c^n`$. The theorem allows arbitrary positive segment lengths and repeated weight values among the four colors.
 
@@ -20,49 +20,49 @@ Set $`A_{ij}=w_j\mathbf1_{i\ne j}`$, $`M_a=A^a\mathbf1`$, and $`\langle f,g\rang
 
 For $`x=w_i>y=w_j`$, the recursions
 
-$$
+```math
 \begin{aligned}
-M_{a+1}(j)-M_{a+1}(i)&=xM_a(i)-yM_a(j),\\
+M_{a+1}(j)-M_{a+1}(i)&=xM_a(i)-yM_a(j),\\[0pt]
 xM_{a+1}(i)-yM_{a+1}(j)
 &=(x-y)\sum_{h\ne i,j}w_hM_a(h)+xy\bigl(M_a(j)-M_a(i)\bigr)
 \end{aligned}
-$$
+```
 
 show by induction from $`M_0=\mathbf1`$ that $`M_a(i)<M_a(j)`$ for $`a\ge1`$ and $`xM_a(i)>yM_a(j)`$ for $`a\ge0`$. Equal weights give equal message coordinates. Products of arm messages therefore decrease with the color weight.
 
 If two arms of lengths $`a,b`$ meet at a center, delete the first edge of the $`b`$-arm and reattach its first vertex to the tip of the $`a`$-arm. They become one arm of length $`a+b`$ on the same vertices. If $`J`$ is the remaining factor at that center, the change is
 
-$$
+```math
 Z_{\rm old}-Z_{\rm new}
 =\tfrac12\sum_{i,j}w_i(A^a)_{ij}(J_i-J_j)\bigl(M_b(i)-M_b(j)\bigr).
 \tag{1}
-$$
+```
 
 This follows by expanding $`M_aM_b-A^aM_b`$ and swapping $`i,j`$ in half the terms by detailed balance. A spider is a tree with just one branching vertex. In a spider, $`J`$ is a product of arm messages, so (1) allows repeated merging into a path. The first merge for a nonpath spider is strict at unequal weights because another arm remains and $`(A^a)_{ij}>0`$ for $`i\ne j`$. Indeed $`A`$ has positive off-diagonal entries and $`A^2`$ has all entries positive.
 
 For a nonnegative vector $`H`$ that is nonincreasing with the weight, the difference identity
 
-$$
+```math
 (A^2H)_i-(A^2H)_j
 =xy(H_i-H_j)-(x-y)\sum_{h\ne i,j}w_hH_h
-$$
+```
 
 shows that $`A^2H`$ has the same order and preserves strict inequalities across unequal weights. When a connector between two branching vertices has even length $`d`$, the factor transmitted by it is $`A^dG`$, with $`G`$ the product of the opposite arm messages. It has the required order for (1), so the first merge is strict at unequal weights and further merges reduce to a spider.
 
 For exactly four colors, the determinant lemma applied to $`A=\mathbf1w^{\mathsf T}-\mathrm{diag}(w)`$ gives
 
-$$
+```math
 \det(tI-A)=t^4-e_2(w)t^2-2e_3(w)t-3e_4(w),
-$$
+```
 
 where $`e_j(w)`$ is the elementary symmetric polynomial of degree $`j`$ in the four weights. Fix all segments except one, and let $`\Delta_\ell`$ be the tree value minus its same-order path value when that segment has length $`\ell`$. Both values are linear forms in $`A^\ell`$. A segment of length zero identifies its endpoints, counting the merged vertex once. By Cayley–Hamilton,
 
-$$
+```math
 \Delta_\ell=e_2(w)\Delta_{\ell-2}
 +2e_3(w)\Delta_{\ell-3}
 +3e_4(w)\Delta_{\ell-4}\qquad(\ell\ge4).
 \tag{2}
-$$
+```
 
 The coefficients are positive. Shortening or contracting a segment never increases the number of leaves or branching vertices in this family. Shortening by two edges in (2) preserves a positive segment length and every branching vertex.
 
@@ -74,39 +74,39 @@ Fix an odd connector length $`d`$. Allow the arm collection at either marked end
 
 Let $`\lambda`$ be the Perron eigenvalue of $`A`$. With $`W=\mathrm{diag}(w)`$ and $`v_i=\sqrt{w_i}`$, the similar symmetric matrix $`W^{1/2}AW^{-1/2}=vv^{\mathsf T}-W`$ has one positive eigenvalue and all others negative. This follows by restricting its quadratic form to $`v^\perp`$. Since $`A^2`$ is positive, each negative eigenvalue $`\theta`$ has $`|\theta|<\lambda`$. The normalized path values satisfy
 
-$$
+```math
 N_j=\frac{L_j}{\lambda^j}
-=C+(-1)^j\sum_{\theta<0}c_\theta\bigl(|\theta|/\lambda\bigr)^j,
+=C+(-1)^j\sum_{\theta\lt 0}c_\theta\bigl(|\theta|/\lambda\bigr)^j,
 \tag{3}
-$$
+```
 
 where $`C>0`$ and $`c_\theta\ge0`$ are squared weighted projection norms of $`\mathbf1`$. Some $`c_\theta>0`$ at unequal weights, since the row sums of $`A`$ vary. Then $`N_j`$ decreases strictly to $`C`$ along even indices and increases strictly to $`C`$ along odd ones. The odd-index formula in (3) also gives a positive, increasing, strictly concave function of a real exponent $`j\ge1`$. Taking its logarithm and adding $`j\log\lambda`$ gives a strictly concave extension of $`\log L_j`$ from odd indices.
 
 If $`T^+`$ adds an arm of length $`b`$ at each end, define
 
-$$
+```math
 H(i,j)=\tfrac12(F_iG_j+F_jG_i),\qquad Y(i,j)=M_b(i)M_b(j).
-$$
+```
 
 Order the colors by weight. Both functions are coordinatewise nonincreasing in the sorted endpoint colors. Positive association of the sorted endpoints of an odd connector, proved in the companion note, gives the first inequality below. [Odd-connector association](weighted-tree-colorings-endpoint-association.md)
 
-$$
+```math
 \frac{Z_{T^+}}{Z_T}
 =\frac{\mathbb E_\pi[HY]}{\mathbb E_\pi H}
 \ge\mathbb E_\pi Y
 =\frac{L_{d+2b}}{L_d}
 \ge\frac{L_{r+2b}}{L_r}.
 \tag{4}
-$$
+```
 
 The equality for $`\mathbb E_\pi Y`$ follows from self-adjointness of $`A`$. If $`r`$ is odd, the final inequality follows from concavity of the odd-index extension, with strictness when $`r>d`$ and the weights are unequal. If $`r`$ is even and the weights are unequal, the left and right ratios in that final inequality are respectively above and below $`\lambda^{2b}`$ by (3). If $`r=d`$, both trees are paths. In particular, a comparison proved after removing one common arm from each end transfers back through (4).
 
 Let $`T^{(g)}`$ multiply the number of occurrences of every arm at its own endpoint by an integer $`g\ge2`$, with $`S>0`$. The ordered endpoint integrand $`F_iG_j`$ is raised to the power $`g`$, so Jensen's inequality gives
 
-$$
+```math
 \frac{Z_{T^{(g)}}}{L_d}
 \ge\left(\frac{Z_T}{L_d}\right)^g.
-$$
+```
 
 At unequal weights, $`L_{d+gS}/L_d<(L_{d+S}/L_d)^g`$. For even $`S`$ this is strict concavity at $`d,d+S,d+gS`$. For odd $`S`$, (3) gives $`N_d<C<N_{d+S}`$ and $`N_{d+gS}\le N_{d+S}`$, whether $`g`$ is even or odd. Apply these to $`N_d(N_{d+S}/N_d)^g>N_{d+S}`$ and restore the powers of $`\lambda`$. Thus whenever $`Z_T\ge L_{d+S}`$, the tree $`T^{(g)}`$ is strictly above its own path at unequal weights.
 
@@ -120,23 +120,23 @@ If $`k`$ is even, the total external length is even and each length occurs at le
 
 The case $`m\le3`$ follows from a direct message inequality. For $`x=w_i>y=w_j`$, put $`R=\sum_{h\ne i,j}w_h`$ and $`C_0=xy+2e_2((w_h)_{h\ne i,j})>0`$. The two messages are $`M_2(i)=C_0+(x+2y)R`$ and $`M_2(j)=C_0+(2x+y)R`$. If $`\tau=(y/x)^{1/3}`$, then
 
-$$
+```math
 \frac{M_2(i)}{M_2(j)}
 >\frac{x+2y}{2x+y}>\tau,\qquad
 \frac{1+2\tau^3}{2+\tau^3}-\tau
 =\frac{(1-\tau)^3(1+\tau)}{2+\tau^3}.
-$$
+```
 
 Consequently $`w_iM_2(i)^m`$ increases with the color weight for $`m\le3`$. For $`H=M_2^m`$, we have $`(AH)_i-(AH)_j=yH_j-xH_i\le0`$. Since $`d`$ is odd, $`A^dH`$ is nonincreasing by the $`A^2`$ difference identity. This gives the required order in (1) for successive merges at the other center until a spider remains. Its branching vertex still has the $`m`$ length-two arms and one arm through the connector, so its path comparison is strict. The same inequality also enters the analytic results for arbitrary multiplicities of color weights. [Four weight values](weighted-tree-colorings-four-values.md)
 
 If $`g=\gcd(m,k)>1`$, a tree with $`m/g`$ and $`k/g`$ arms of the respective lengths has smaller order and satisfies the comparison. The preceding multiplicity argument then gives the strict comparison for the original tree. The remaining profiles have
 
-$$
+```math
 d\in\{1,3\},\qquad
 m\ge4,\qquad k\ge3\text{ odd},\qquad
 \gcd(m,k)=1,\qquad m+k\le14.
 \tag{5}
-$$
+```
 
 The certificate checks both connector lengths. The $`d=3`$ profiles also admit a strict leaf reattachment proof. [Leaf reattachment across a three-edge connector](weighted-tree-colorings-three-edge-graft.md)
 
@@ -146,16 +146,16 @@ The certificate checks both connector lengths. The $`d=3`$ profiles also admit a
 
 For each connector length, the admissible values $`k=3,5,7,9`$ give respectively $`6,5,3,2`$ choices for $`m`$ in (5). For all 32 profiles the script compares $`Z_T-Z_{P_n}`$ under the substitution
 
-$$
+```math
 (w_1,w_2,w_3,w_4)=(x,x+y,x+y+z,x+y+z+t),
 \qquad x>0,\quad y,z,t\ge0.
-$$
+```
 
 The coefficient of a monomial in $`y,z,t`$ determines the exponent of $`x`$ by homogeneity, so the script puts $`x=1`$. It roots the tree and the path and computes their partition functions separately. At each vertex $`v`$, the value with fixed color $`i`$ is
 
-$$
+```math
 f_v(i)=w_i\prod_{u\ {\rm child\ of}\ v}\sum_{j\ne i}f_u(j).
-$$
+```
 
 To encode coefficients, take $`h=n+1`$ and take $`B`$ to be a power of $`256`$ greater than $`16^n`$. Substitute $`y=B`$, $`z=B^h`$, and $`t=B^{h^2}`$. The exponent of $`B`$ records the three gap exponents. Every coefficient in either partition function is bounded by its evaluation at unit gaps, which is at most $`4^n4^n=16^n`$ because each of the at most $`4^n`$ colorings has weight at most $`4^n`$. Each coefficient therefore occupies one base-$`B`$ digit, with no carry. The script reads the two integers separately and compares their digits at every exponent triple with sum at most $`n`$. [Integer certificate](../code/verify_weighted_tree_colorings_fourteen_leaves.py)
 
