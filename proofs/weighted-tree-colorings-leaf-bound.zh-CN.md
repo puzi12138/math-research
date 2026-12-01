@@ -86,7 +86,7 @@ $$
 与 $`A`$ 相似的对称矩阵是
 
 $$
-vv^{\mathsf T}-\operatorname{diag}(w),\qquad v_i=\sqrt{w_i}.
+vv^{\mathsf T}-\mathrm{diag}(w),\qquad v_i=\sqrt{w_i}.
 $$
 
 它在 $`v^\perp`$ 上负定。因此 $`P`$ 除特征值 $`1`$ 外的其他特征值都在 $`[-1,0)`$ 内。对 $`n\ge2`$，每个这样的特征值 $`\theta`$ 都满足 $`\theta^{n-1}\le\theta^2`$。谱定理给出

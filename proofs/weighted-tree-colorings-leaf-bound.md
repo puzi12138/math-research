@@ -86,7 +86,7 @@ $$
 The symmetric matrix similar to $`A`$ is
 
 $$
-vv^{\mathsf T}-\operatorname{diag}(w),\qquad v_i=\sqrt{w_i}.
+vv^{\mathsf T}-\mathrm{diag}(w),\qquad v_i=\sqrt{w_i}.
 $$
 
 It is negative definite on $`v^\perp`$. Hence $`P`$ has one positive eigenvalue $`1`$, while all its other eigenvalues lie in $`[-1,0)`$. For $`n\ge2`$, $`\theta^{n-1}\le\theta^2`$ for every such eigenvalue. The spectral theorem therefore gives
