@@ -10,7 +10,7 @@
 | Toeplitz 带宽与平方和 | 实 Toeplitz 矩阵的半带宽有多大时，Böttcher–Wenzel 型仍能表示成平方和？ | 阶段成果 · [充分带宽](proofs/banded-toeplitz-bw.zh-CN.md) · [非平方和上界](proofs/laguerre-band-obstruction.zh-CN.md) · [连续极限](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [条件收敛](proofs/toeplitz-fixed-band-order.zh-CN.md) |
 | 四点均匀卷积 | 两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？ | 阶段成果 · [中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) |
 | 树上共同最优运输 | 树的最大度数至多为四时，共同实现各对 $W_1$ 距离有精确的子族检验规模，从五度起不存在统一的有限检验规模。 | 已证明 · [分类与证明](https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md) |
-| 加权树染色 | 至少三种颜色且权重至多取两个正值时，路径在所有同阶树中最小化合法染色总权重。三种颜色可取任意正权重，此时已覆盖至多两个分叉点的所有树。 | 阶段成果 · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [任意权重的三色定理](proofs/weighted-tree-colorings-three-colors.zh-CN.md) · [奇距双三度分叉](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) |
+| 加权树染色 | 路径何时使合法染色总权重最小？已覆盖至少三色且仅两种权值的所有树、任意三色正权下至多两个分叉点的树，以及任意多色正权下的若干双分叉树。 | 阶段成果 · [两种权值](proofs/weighted-tree-colorings-two-levels.zh-CN.md) · [三色定理](proofs/weighted-tree-colorings-three-colors.zh-CN.md) · [奇距双三度](proofs/weighted-tree-colorings-odd-bridge.zh-CN.md) · [等长与重复臂长](proofs/weighted-tree-colorings-equal-arms.zh-CN.md) |
 | 半距离球面游走 | 每一步的长度取当前点到边界距离的一半，首次抵达边界薄层所需的步数何时具有高斯波动？ | 研究中 |
 | 重复实验的 Blackwell 支配 | 两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。 | 已证明 · [判据与证明](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md) |
 | 多边形的随机宽度 | 固定周长和边数后，哪些凸多边形能使均匀随机方向下的宽度同时最小化所有凸损失？ | 阶段成果 · [凸序界](proofs/polygon-width-convex-order.zh-CN.md) |
