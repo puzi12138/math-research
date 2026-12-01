@@ -41,3 +41,13 @@ This command compares the structural formulas and double-broom formula with dire
 The finite comparisons are checks of implementations and examples. General statements follow from the accompanying proofs.
 
 有限比较用于核对实现及例子。一般性结论由配套证明给出。
+
+## Double-broom ultra-log-concavity / 双扫帚的超对数凹证书
+
+With Python 3 and SymPy installed, run the exact symbolic expansion from this directory. 在此目录使用装有 SymPy 的 Python 3 运行以下命令。
+
+```sh
+python -B verify_double_broom_ulc.py
+```
+
+The substitution covers all interior parameter choices. The expanded polynomial has 3,325 nonzero positive integer coefficients. The proof treats the endpoints and restores normalization to the total vertex count. 代换覆盖所有内部参数，展开式的 3,325 个非零整系数全部为正。证明另外处理端点，并恢复按总顶点数的二项式归一化。[English](../broom-ulc.md) · [中文](../broom-ulc.zh-CN.md)
