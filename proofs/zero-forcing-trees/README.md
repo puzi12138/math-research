@@ -16,3 +16,9 @@ Newton and Brimkov asked whether the ordinary zero forcing counts are weakly uni
 The general tree question and the unimodality question for arbitrary caterpillars remain open. A theorem about connected initial sets concerns a different counting problem. [Mukherjee–Ray, *On the connected zero forcing polynomial of finite trees*](https://arxiv.org/abs/2611.10985)
 
 The [reproducibility guide](checks/README.md) describes finite checks. The proofs establish the stated infinite families.
+
+## Further results
+
+- [Long chains with bounded gaps](bounded-gaps.md)
+- [Large leaf clusters](large-leaf-clusters.md)
+- [Computer-assisted proof for short segments](fourteen-vertex-segments.md)

@@ -16,3 +16,9 @@ Newton 与 Brimkov 问，每棵树的普通零强制集计数是否都弱单峰�
 任意树以及任意毛虫树的单峰性仍待解决。已有的连通初始集定理统计的是另一类集合。[Mukherjee–Ray，树的连通零强制多项式](https://arxiv.org/abs/2611.10985)
 
 [复现说明](checks/README.md) 介绍有限核验。上述无限树族的结论由证明给出。
+
+## 后续成果
+
+- [有界间隔长链](bounded-gaps.zh-CN.md)
+- [大叶簇](large-leaf-clusters.zh-CN.md)
+- [短段的计算机辅助证明](fourteen-vertex-segments.zh-CN.md)
