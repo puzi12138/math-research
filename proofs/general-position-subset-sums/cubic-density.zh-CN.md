@@ -17,7 +17,7 @@ H_g=\{(X,z,[Q(X)+g(z)]_p):X\in P^2,\ z\in P\}\subset\mathbb R^4.
 \tag{1}
 ```
 
-其中 $`C`$ 为绝对常数。特别地，对每个 $`\varepsilon>0`$，存在 $`p_0(\varepsilon)`$，使得对于每个素数 $`p\ge p_0(\varepsilon)`$ 和每种上述 $`d,g`$，从图中任取至少 $`\varepsilon p^3`$ 个点，其中必有分处三个不同 $`z`$ 层的实共线三点。各系数均可随 $`p`$ 改变，每层都可逐点任意选取。密度趋于零由 Roth 定理 $`r_3(k)=o(k)`$ 得出。[K. F. Roth，《On Certain Sets of Integers》（1953）](https://doi.org/10.1112/jlms/s1-28.1.104)
+其中 $`C`$ 为绝对常数。特别地，对每个 $`\varepsilon>0`$，存在 $`p_0(\varepsilon)`$，使得对于每个素数 $`p\ge p_0(\varepsilon)`$ 和每种上述 $`d,g`$，从图中任取至少 $`\varepsilon p^3`$ 个点，其中必有分处三个不同 $`z`$ 层的实共线三点。各系数均可随 $`p`$ 改变，每层都可逐点任意选取。密度趋于零由 Roth 定理 $`r_3(k)=o(k)`$ 得出。[K. F. Roth，《On Certain Sets of Integers》（1953），出版记录](https://api.crossref.org/works/10.1112/jlms/s1-28.1.104)
 
 ## 1. 通过两个已选端点的整数弧
 
@@ -70,12 +70,14 @@ D\equiv 2B(A,u)+g'(Z)e,\qquad W\equiv Q(A)+g(Z)\pmod p.
 **落入短区间的立方值。** 对循环区间 $`I\subset\mathbb F_p`$ 及 $`\lambda\ne0`$，置 $`K(y)=1_I(\lambda y^3)`$。它在频率 $`\xi`$ 的傅里叶系数为 $`1_{\xi=0}|I|+O(p^{3/4}\log p)`$。将 $`1_I`$ 作特征展开，等比求和给出其归一化系数的绝对值之和为 $`O(\log p)`$。对 $`m\ne0`$，把 $`\sum_y e_p(my^3+\xi y)`$ 的模平方按两个自变量之差分组。差为零的一组贡献 $`p`$，差非零时每组是模长 $`\sqrt p`$ 的二次 Gauss 和。因此原三次和为 $`O(p^{3/4})`$，上述系数界随即成立。对非负权 $`n_z`$ 用 Parseval 恒等式，再对另一个循环区间 $`J`$ 作傅里叶展开，分别得到
 
 ```math
-\begin{aligned}
-\sum_{z,z'}n_zn_{z'}K(z-z')&=\frac{|I|}{p}\Big(\sum_z n_z\Big)^2+
- O\!\left(p^{3/4}\log p\sum_z n_z^2\right),\\
-\#\{e\in J:\lambda e^3\in I\}&=\frac{|I|\,|J|}{p}+O(p^{3/4}\log^2p).
-\end{aligned}
-\tag{5}
+\sum_{z,z'}n_zn_{z'}K(z-z')=\frac{|I|}{p}\Big(\sum_z n_z\Big)^2+
+ O\!\left(p^{3/4}\log p\sum_z n_z^2\right)
+\tag{5a}
+```
+
+```math
+\#\{e\in J:\lambda e^3\in I\}=\frac{|I|\,|J|}{p}+O(p^{3/4}\log^2p).
+\tag{5b}
 ```
 
 ## 3. 端点对和整数弧的计数
@@ -86,7 +88,7 @@ D\equiv 2B(A,u)+g'(Z)e,\qquad W\equiv Q(A)+g(Z)\pmod p.
 Q(X_1-X_2)=-\big(a(2z_1+z_2)+b\big)(z_1-z_2)^2\pmod p.
 ```
 
-保留满足 $`\lambda(z_1-z_2)^3\in I`$ 的层对，其中 $`\lambda=a/(3t)^3`$ 在域中计算。排除 $`z_1=z_2`$ 及 $`a(2z_1+z_2)+b=0`$ 后，其余层对的半径均非零，可用 (4)。距离计数的总误差至多为 $`O(p^{3/4}(\sum_z\sqrt{n_z})^2)=O(p^{7/4}M)`$。主项中被排除的层对总权至多 $`2p^2M`$，因为给定第一层后被排除的第二层最多两个，且 $`n_z\le p^2`$。将 (5) 首式乘以 $`(p+1)/p^2`$，用 $`\sum_z n_z^2\le p^2M`$，得到该组的贡献至少为
+保留满足 $`\lambda(z_1-z_2)^3\in I`$ 的层对，其中 $`\lambda=a/(3t)^3`$ 在域中计算。排除 $`z_1=z_2`$ 及 $`a(2z_1+z_2)+b=0`$ 后，其余层对的半径均非零，可用 (4)。距离计数的总误差至多为 $`O(p^{3/4}(\sum_z\sqrt{n_z})^2)=O(p^{7/4}M)`$。主项中被排除的层对总权至多 $`2p^2M`$，因为给定第一层后被排除的第二层最多两个，且 $`n_z\le p^2`$。将 (5a)乘以 $`(p+1)/p^2`$，用 $`\sum_z n_z^2\le p^2M`$，得到该组的贡献至少为
 
 ```math
 \frac{(p+1)|I|}{p^3}M^2-O(p^{7/4}\log p\,M).
@@ -99,7 +101,7 @@ N_t\ge c_0\delta^2p^5/k^7-C_0p^{19/4}\log p .
 \tag{6}
 ```
 
-所有 $`t`$ 共用同一族有标号的弧。由 (5) 次式，满足 $`|e|\le2p/k`$ 且 $`ae^3\in I\bmod p`$ 的整数 $`e`$ 至多有 $`O(p/k^4+p^{3/4}\log^2p)=O(p/k^4)`$ 个，每个 $`e`$ 都确定 $`s`$。水平步 $`u`$ 有 $`O(p^2/k^2)`$ 种。给定 $`e,u`$，由于 $`3ae^2\ne0\bmod p`$，(2) 唯一确定 $`Z\in P`$。又有 $`u\ne0\bmod p`$。当 $`A`$ 取遍 $`P^2`$ 时，$`2B(A,u)+g'(Z)e`$ 的每个剩余类恰出现 $`p`$ 次。因此 (3) 与 $`|D|\le3p/k`$ 只允许 $`O(p^2/k)`$ 种 $`A`$。每个 $`A`$ 确定唯一的短代表 $`D`$，而给定范围内的整数提升 $`W`$ 至多两个。弧的总数因而为 $`O(p^5/k^7)`$。
+所有 $`t`$ 共用同一族有标号的弧。由 (5b)，满足 $`|e|\le2p/k`$ 且 $`ae^3\in I\bmod p`$ 的整数 $`e`$ 至多有 $`O(p/k^4+p^{3/4}\log^2p)=O(p/k^4)`$ 个，每个 $`e`$ 都确定 $`s`$。水平步 $`u`$ 有 $`O(p^2/k^2)`$ 种。给定 $`e,u`$，由于 $`3ae^2\ne0\bmod p`$，(2) 唯一确定 $`Z\in P`$。又有 $`u\ne0\bmod p`$。当 $`A`$ 取遍 $`P^2`$ 时，$`2B(A,u)+g'(Z)e`$ 的每个剩余类恰出现 $`p`$ 次。因此 (3) 与 $`|D|\le3p/k`$ 只允许 $`O(p^2/k)`$ 种 $`A`$。每个 $`A`$ 确定唯一的短代表 $`D`$，而给定范围内的整数提升 $`W`$ 至多两个。弧的总数因而为 $`O(p^5/k^7)`$。
 
 若 $`\delta\ge p^{-1/100}`$，(6) 中正项为 $`\gg p^{5-9/100}`$，在 $`p`$ 充分大时吸收误差。共有 $`\gg k`$ 个可选 $`t`$，每个都贡献 $`\gg\delta^2p^5/k^7`$ 个端点对。固定 $`t`$ 时，一条有标号的弧唯一确定其有序端点对。对 $`t`$ 求和，有
 
@@ -116,6 +118,6 @@ k\,\delta^2 p^5/k^7\ll\sum_t N_t
 |S|\le C_1p^3\exp\!\left[-c_1\left(\frac{\log p}{\log\log p}\right)^{1/6}\right].
 ```
 
-这里在 (1) 中代入 Raghavan 预印本定理 1.4 的整数等差列上界。取平方根及用 $`\log k\sim(\log p)/100`$ 替换尺度，只会改变绝对常数。[R. Raghavan，《Improved Bounds for 3-Progressions》，v3，定理 1.4](https://arxiv.org/html/2603.27045v3#S1)
+这里在 (1) 中代入 Raghavan 预印本定理 1.4 的整数等差列上界。取平方根及用 $`\log k\sim(\log p)/100`$ 替换尺度，只会改变绝对常数。[R. Raghavan，《Improved Bounds for 3-Progressions》，v3，定理 1.4](https://arxiv.org/html/2603.27045v3#S1.Thmlemma4)
 
 该三次图族能否容纳 $`p^{3-o(1)}`$ 个点的实帽集，仍有待确定。

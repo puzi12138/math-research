@@ -17,7 +17,7 @@ A *real cap* is a set containing no three distinct points on a real affine line.
 \tag{1}
 ```
 
-where $`C`$ is absolute. In particular, for every $`\varepsilon>0`$ there is a $`p_0(\varepsilon)`$ such that for every prime $`p\ge p_0(\varepsilon)`$, every choice of $`d,g`$ above, and every subset of at least $`\varepsilon p^3`$ graph points, three of its points in distinct $`z`$-layers are collinear over $`\mathbb R`$. The coefficients may vary with $`p`$, and points may be chosen individually in every layer. The density conclusion uses Roth's theorem $`r_3(k)=o(k)`$. [K. F. Roth, *On Certain Sets of Integers* (1953)](https://doi.org/10.1112/jlms/s1-28.1.104)
+where $`C`$ is absolute. In particular, for every $`\varepsilon>0`$ there is a $`p_0(\varepsilon)`$ such that for every prime $`p\ge p_0(\varepsilon)`$, every choice of $`d,g`$ above, and every subset of at least $`\varepsilon p^3`$ graph points, three of its points in distinct $`z`$-layers are collinear over $`\mathbb R`$. The coefficients may vary with $`p`$, and points may be chosen individually in every layer. The density conclusion uses Roth's theorem $`r_3(k)=o(k)`$. [K. F. Roth, *On Certain Sets of Integers* (1953), publication record](https://api.crossref.org/works/10.1112/jlms/s1-28.1.104)
 
 ## 1. An integer arc through two selected endpoints
 
@@ -70,12 +70,14 @@ Indeed, $`C_R=\{Q=R\}`$ is a norm fiber in $`\mathbb F_{p^2}^\times`$ and has $`
 **Short cubic residues.** For a cyclic interval $`I\subset\mathbb F_p`$ and $`\lambda\ne0`$ put $`K(y)=1_I(\lambda y^3)`$. Its Fourier coefficient at $`\xi`$ is $`1_{\xi=0}|I|+O(p^{3/4}\log p)`$. To see this, expand $`1_I`$ in characters. The sum of the absolute values of its normalized coefficients is $`O(\log p)`$ by the geometric-series formula. For $`m\ne0`$, squaring the magnitude of $`\sum_y e_p(my^3+\xi y)`$ and grouping by the difference of the two arguments gives $`p`$ from difference zero. Each nonzero difference gives a quadratic Gauss sum of magnitude $`\sqrt p`$, so the cubic sum is $`O(p^{3/4})`$. Parseval gives the first estimate below for nonnegative weights $`n_z`$. Expanding the indicator of a second cyclic interval $`J`$ gives the second.
 
 ```math
-\begin{aligned}
-\sum_{z,z'}n_zn_{z'}K(z-z')&=\frac{|I|}{p}\Big(\sum_z n_z\Big)^2+
- O\!\left(p^{3/4}\log p\sum_z n_z^2\right),\\
-\#\{e\in J:\lambda e^3\in I\}&=\frac{|I|\,|J|}{p}+O(p^{3/4}\log^2p).
-\end{aligned}
-\tag{5}
+\sum_{z,z'}n_zn_{z'}K(z-z')=\frac{|I|}{p}\Big(\sum_z n_z\Big)^2+
+ O\!\left(p^{3/4}\log p\sum_z n_z^2\right)
+\tag{5a}
+```
+
+```math
+\#\{e\in J:\lambda e^3\in I\}=\frac{|I|\,|J|}{p}+O(p^{3/4}\log^2p).
+\tag{5b}
 ```
 
 ## 3. Counting endpoint pairs and arcs
@@ -86,7 +88,7 @@ Write $`\delta=|S|/p^3`$ and $`I=[-\lfloor p/k^3\rfloor,\lfloor p/k^3\rfloor]\bm
 Q(X_1-X_2)=-\big(a(2z_1+z_2)+b\big)(z_1-z_2)^2\pmod p.
 ```
 
-Keep the layers with $`\lambda(z_1-z_2)^3\in I`$, where $`\lambda=a/(3t)^3`$ in the field. Exclude $`z_1=z_2`$ and $`a(2z_1+z_2)+b=0`$. The remaining radii are nonzero, so (4) applies. Its errors sum to at most $`O(p^{3/4}(\sum_z\sqrt{n_z})^2)=O(p^{7/4}M)`$. In the main term the excluded layer pairs have total weight at most $`2p^2M`$, since every first layer specifies at most two excluded second layers and $`n_z\le p^2`$. Multiplying the first line of (5) by $`(p+1)/p^2`$ and using $`\sum_z n_z^2\le p^2M`$, the group contributes at least
+Keep the layers with $`\lambda(z_1-z_2)^3\in I`$, where $`\lambda=a/(3t)^3`$ in the field. Exclude $`z_1=z_2`$ and $`a(2z_1+z_2)+b=0`$. The remaining radii are nonzero, so (4) applies. Its errors sum to at most $`O(p^{3/4}(\sum_z\sqrt{n_z})^2)=O(p^{7/4}M)`$. In the main term the excluded layer pairs have total weight at most $`2p^2M`$, since every first layer specifies at most two excluded second layers and $`n_z\le p^2`$. Multiplying (5a) by $`(p+1)/p^2`$ and using $`\sum_z n_z^2\le p^2M`$, the group contributes at least
 
 ```math
 \frac{(p+1)|I|}{p^3}M^2-O(p^{7/4}\log p\,M).
@@ -99,7 +101,7 @@ N_t\ge c_0\delta^2p^5/k^7-C_0p^{19/4}\log p .
 \tag{6}
 ```
 
-All $`t`$ use the same pool of labelled arcs. By the second line of (5), the number of possible integers $`e`$ with $`|e|\le2p/k`$ and $`ae^3\in I\bmod p`$ is $`O(p/k^4+p^{3/4}\log^2p)=O(p/k^4)`$. Each fixes $`s`$. There are $`O(p^2/k^2)`$ choices for $`u`$. Given $`e,u`$, (2) fixes $`Z\in P`$ uniquely since $`3ae^2\ne0\bmod p`$. Also $`u\ne0\bmod p`$. As $`A`$ runs over $`P^2`$, each residue of $`2B(A,u)+g'(Z)e`$ occurs exactly $`p`$ times. The restriction $`|D|\le3p/k`$ in (3) thus permits $`O(p^2/k)`$ choices of $`A`$. Each fixes the short representative $`D`$ and leaves at most two lifts $`W`$ in its stated range. The total number of arcs is $`O(p^5/k^7)`$.
+All $`t`$ use the same pool of labelled arcs. By (5b), the number of possible integers $`e`$ with $`|e|\le2p/k`$ and $`ae^3\in I\bmod p`$ is $`O(p/k^4+p^{3/4}\log^2p)=O(p/k^4)`$. Each fixes $`s`$. There are $`O(p^2/k^2)`$ choices for $`u`$. Given $`e,u`$, (2) fixes $`Z\in P`$ uniquely since $`3ae^2\ne0\bmod p`$. Also $`u\ne0\bmod p`$. As $`A`$ runs over $`P^2`$, each residue of $`2B(A,u)+g'(Z)e`$ occurs exactly $`p`$ times. The restriction $`|D|\le3p/k`$ in (3) thus permits $`O(p^2/k)`$ choices of $`A`$. Each fixes the short representative $`D`$ and leaves at most two lifts $`W`$ in its stated range. The total number of arcs is $`O(p^5/k^7)`$.
 
 For $`\delta\ge p^{-1/100}`$ the positive term in (6) is $`\gg p^{5-9/100}`$, which absorbs the error for all sufficiently large $`p`$. Each of the $`\gg k`$ choices of $`t`$ therefore contributes $`\gg\delta^2 p^5/k^7`$ pairs. At fixed $`t`$ the arc uniquely recovers its ordered pair. Summing over $`t`$ gives
 
@@ -116,6 +118,6 @@ This proves (1). When $`\delta<p^{-1/100}`$, the same conclusion follows from $`
 |S|\le C_1p^3\exp\!\left[-c_1\left(\frac{\log p}{\log\log p}\right)^{1/6}\right].
 ```
 
-This uses the integer progression bound in Theorem 1.4 of Raghavan's preprint. Taking the square root in (1) and using $`\log k\sim(\log p)/100`$ changes the absolute constants. [R. Raghavan, *Improved Bounds for 3-Progressions*, v3, Theorem 1.4](https://arxiv.org/html/2603.27045v3#S1)
+This uses the integer progression bound in Theorem 1.4 of Raghavan's preprint. Taking the square root in (1) and using $`\log k\sim(\log p)/100`$ changes the absolute constants. [R. Raghavan, *Improved Bounds for 3-Progressions*, v3, Theorem 1.4](https://arxiv.org/html/2603.27045v3#S1.Thmlemma4)
 
 Whether this family admits caps of size $`p^{3-o(1)}`$ remains open.

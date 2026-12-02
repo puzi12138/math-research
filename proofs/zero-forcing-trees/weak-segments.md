@@ -46,14 +46,11 @@ Convexity of $`\log Q(e^v)`$ gives $`\mu(t)\ge d-m\log C_D/\log t`$ for $`t>1`$,
 
 Use the caterpillar transfer in the white variable. At a site with $`a`$ leaves, replace each local blue weight $`B(x)`$ by $`y^{a+1}B(1/y)`$. The state $`(U_0,V_0,R_0)`$ starts at $`(1,0,0)`$ and the final count is $`P=U_0+V_0`$. The rows below are simultaneous updates. [Caterpillar counting recurrence](caterpillar.md)
 
-```math
-\begin{array}{c|ccc}
-a & U_0'&V_0'&R_0'\\ \hline
-0 & R_0 & P+yV_0 & y(U_0+R_0)\\
-1 & yP+y^2V_0+(1+y)R_0 &(1+y)P & y^2U_0\\
-a\ge2 &(1+y)(ayP+R_0)&(1+y)P&0
-\end{array}
-```
+| $`a`$ | $`U_0'`$ | $`V_0'`$ | $`R_0'`$ |
+| --- | --- | --- | --- |
+| $`0`$ | $`R_0`$ | $`P+yV_0`$ | $`y(U_0+R_0)`$ |
+| $`1`$ | $`yP+y^2V_0+(1+y)R_0`$ | $`(1+y)P`$ | $`y^2U_0`$ |
+| $`a\ge2`$ | $`(1+y)(ayP+R_0)`$ | $`(1+y)P`$ | $`0`$ |
 
 Each hub resets the last state to zero. Reading a whole weak segment from $`(U_0,V_0,0)`$ therefore produces $`P'=\beta_U U_0+\beta_V V_0`$ and $`R_0'=\gamma_U U_0+\gamma_V V_0`$. These four coefficients are nonnegative polynomials, and $`\beta_U,\beta_V\ge1`$ on the positive real axis because a weak update has $`P'\ge P`$. Write $`b_i=1/a_i`$ and let $`x_i=U_0/(a_iV_0)`$ just after hub $`i`$. If $`P_{\rm L},R_{\rm L}`$ are the outputs of the left end segment, then
 
