@@ -15,7 +15,7 @@ Moreover, the following assertions are equivalent.
 1. There is a constant $`K>0`$ such that $`M(n,\lfloor n^{1/10}\rfloor)\le K n^{26/15}`$ for every sufficiently large $`n`$.
 2. There is a constant $`c_0>0`$ such that $`C_4(L)\ge c_0L^3`$ for every sufficiently large $`L`$.
 
-The upper bound $`C_4(L)=O(L^3)`$ follows by partitioning the box into axis-parallel lines. The source below gives $`C_4(L)=\Omega(L^{12/5})`$ from a strictly convex surface. [Ghosal–Goenka–Keevash, Section 5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7)
+The upper bound $`C_4(L)=O(L^3)`$ follows by partitioning the box into axis-parallel lines. The source below gives $`C_4(L)=\Omega(L^{12/5})`$ from a strictly convex surface. [Ghosal–Goenka–Keevash, Section 5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7) The coloring construction gives a lower bound of order $`L^{8/3}`$ at every sufficiently large side length. [Coloring proof](grid-capacity.md)
 
 ## 1. Repeated sums
 
@@ -187,4 +187,4 @@ Q(x+tv)=Q(x)+tB_Q(x,v)+t^2Q(v)=Q(x)+tB_Q(x,v).
 
 The graph above each base line is a full affine line in $`\mathbb F_p^4`$. Their standard representatives partition $`\Gamma_Q`$. The lemma in dimension four gives $`O(p^{3/4})`$ retained points on each line, hence $`|A|\ll p^2p^{3/4}=p^{11/4}`$.
 
-For unrestricted real caps in four-dimensional integer boxes, the strictly convex surface construction gives $`C_4(L)\gg L^{12/5}`$, and coordinate lines give $`C_4(L)\le2L^3`$. Determining the growth of $`C_4(L)`$ within this range remains open. The unconditional tenth-root bounds are $`n^{26/15}\ll M_n\ll n^{9/5}`$. [Ghosal–Goenka–Keevash, Section 5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7)
+For unrestricted real caps in four-dimensional integer boxes, a coloring gives $`(2^{4/3}-o(1))L^{8/3}\le C_4(L)`$, and coordinate lines give $`C_4(L)\le2L^3`$. The exact growth remains open, and the unconditional tenth-root bounds are $`n^{26/15}\ll M_n\ll n^{9/5}`$. [Four-dimensional lattice caps](grid-capacity.md)
