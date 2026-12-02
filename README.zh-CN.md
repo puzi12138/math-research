@@ -190,7 +190,7 @@
 
 在 13 的奇数部件分拆中，钩长为 10 的格子有 5 个，钩长为 11 的格子有 6 个。取 $`(k,n)=(10,13)`$ 即得反例。
 
-[偶数钩长 8 至 20 的精确符号与末次负差界](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.zh-CN.md) · [Qu–Zang，猜想 1.7（v1）](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
+[偶数钩长 8 至 20 的精确符号与末次负差界](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.zh-CN.md) · [末次负差位置的增长阶](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/growth.zh-CN.md) · [Qu–Zang，猜想 1.7（v1）](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
 
 </details>
 

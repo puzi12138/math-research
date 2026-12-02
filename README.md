@@ -190,7 +190,7 @@ Proved for $`K=1`$.
 
 The partitions of 13 into odd parts contain five cells of hook length 10 and six of hook length 11, reversing the proposed inequality for $`k=10`$.
 
-[Exact signs for even lengths 8–20 and bounds for the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.md) · [Qu–Zang, Conjecture 1.7 (v1)](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
+[Exact signs for even lengths 8–20 and bounds for the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.md) · [Growth order of the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/growth.md) · [Qu–Zang, Conjecture 1.7 (v1)](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
 
 </details>
 
