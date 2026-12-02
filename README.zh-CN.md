@@ -29,4 +29,4 @@
 | 四维整数格盒中的帽集 | 八个对角方向给出的下界系数为 $`15\cdot2^{5/3}/16`$。帽容量除以 $`L^{8/3}`$ 的极限等于所有有限盒比值的上确界。 | [定理、证明及相关篇目](proofs/general-position-subset-sums/affine-caps.zh-CN.md) |
 | 凸六边形的外接四边形面积 | 给定有六个极点的凸六边形，是否存在包含它的凸多边形，至多四边，各边平行于六边形的边或对角线，且面积严格小于六边形面积的 $`3/\sqrt{5}`$ 倍？ | 研究中 · [Vígh，猜想 2.2](https://arxiv.org/html/2610.08168v1#S2) |
 | [整数线上最近前驱树的原点度数](https://github.com/puzi12138/nearest-predecessor-root-degree/blob/main/README.zh-CN.md) | 各整数独立均匀到达，每点连接最近的较早点，等距取左。原点度数 $`D`$ 满足 $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$，其中 $`B>0`$。 | 已证明 $`K=1`$ 的情形 · [Huang，猜想 4.11](https://arxiv.org/html/2611.29929v1#S4.Thmtheorem11) |
-| 奇数分拆中的钩长偏差 | 记 $`H_k(n)`$ 为 $`n`$ 的所有奇数部件分拆中钩长为 $`k`$ 的格子总数。当 $`k\ge8`$ 为偶数、$`n\ge0`$ 且 $`n\ne k+1`$ 时，是否总有 $`H_k(n)\ge H_{k+1}(n)`$？ | 研究中 · [Qu–Zang，猜想 1.7](https://arxiv.org/html/2501.13753v1#S1) |
+| [奇数分拆中的钩长偏差](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/README.zh-CN.md) | 在 13 的奇数部件分拆中，钩长为 10 的格子有 5 个，钩长为 11 的格子有 6 个。取 $`(k,n)=(10,13)`$ 即得反例。 | 原表述已有反例 · [Qu–Zang，猜想 1.7（v1）](https://arxiv.org/html/2501.13753v1#S1.Thmthm7) |
