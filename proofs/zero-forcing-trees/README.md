@@ -20,5 +20,6 @@ The [reproducibility guide](checks/README.md) describes finite checks. The proof
 ## Further results
 
 - [Long chains with bounded gaps](bounded-gaps.md)
+- [Caterpillars with bounded weak segments](weak-segments.md)
 - [Large leaf clusters](large-leaf-clusters.md)
 - [Computer-assisted proof for short segments](fourteen-vertex-segments.md)

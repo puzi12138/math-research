@@ -79,6 +79,23 @@ W_n\le\prod_{i=1}^{J}(1-\delta_{3i})
 \le (1+J)^{-1/6}.
 ```
 
+### How many steps force strict contraction?
+
+Write $`I_t=[\ell_t,u_t]`$ for $`t\ge3`$. Each rank row of length $`v\ge2`$ contains two different ratios among its nonempty cells. If all its nonempty cells had ratio $`c`$ for some $`v\ge4`$, columns $`j=3,\ldots,v`$ would give $`\sum_{i=1}^{j-2}(B_{v-2,i}-cA_{v-2,i})=0`$. Successive differences would force the same ratio throughout row $`v-2`$. This contradicts the initial pairs $`(1,0)`$ and $`(1/2,1)`$ at lengths two and three. Thus both row averages $`p_{t-1},p_t`$ lie strictly inside $`I_t`$. [Rank recurrence in §1](#1-two-rank-rows-control-all-later-lengths)
+
+Every nonempty cell of rows $`t+2,t+3`$ receives weight at least $`\delta_t=A_{t-1}/A_{t+1}`$ from cell $`(t,1)`$, whose ratio is $`p_{t-1}`$. Removing this common weight gives
+
+```math
+\begin{aligned}
+\ell_{t+3}&\ge\ell_t+\delta_t(p_{t-1}-\ell_t)>\ell_t,\\
+u_{t+3}&\le u_t-\delta_t(u_t-p_{t-1})\lt u_t .
+\end{aligned}
+```
+
+Since $`p\in I_{t+3}`$, it lies strictly inside every $`I_t`$. An endpoint of $`I_t`$ survives in $`I_{t+2}`$ exactly when it equals $`p_{t-2}`$. Indeed, row $`t+2`$ is strictly inside $`I_t`$. The first cell in row $`t+1`$ has ratio $`p_t`$. Every other nonempty cell averages a prefix of row $`t-1`$ containing the first-cell ratio $`p_{t-2}`$, and column three copies this ratio exactly. Thus at most one endpoint survives, giving $`W_{t+2}\lt W_t`$.
+
+Both step counts are sharp. Row four has ratios $`2/3,1,1/2`$ and contains both ends of $`I_4=[1/2,1]`$, so $`I_5=I_4`$. Column three of row five still has ratio $`p_2=1/2`$, giving $`\ell_6=\ell_4`$. With $`p_3=2/3`$ and $`\delta_4=3/13`$, the lower-end inequality gives $`p>\ell_7\ge1/2+(3/13)(1/6)=7/13`$. Each prefix has at most $`n`$ one-entry extensions at length $`n`$, so $`r_n\ge1/n`$. The theorem's decay bound gives $`R_n=o(r_n)`$, whence $`Q_n-p\sim-(2p-1)r_n\lt0`$ for all sufficiently large $`n`$.
+
 ## 2. A certificate at length 1000
 
 For a fixed length $`n`$, set $`h_n=p_n-2r_np_{n-1}`$. For **any** $`T\ge3`$, including $`T>n`$, $`R_n`$ is bracketed by $`h_n+(2r_n-1)\ell_T`$ and $`h_n+(2r_n-1)u_T`$ after sorting the two endpoints. Here the interval of order $`T`$ is used only to bound $`p`$. The following rational bounds have been rounded outward. The $`W_t`$ column also bounds all $`|R_n|`$ for $`n\ge t`$ in every row shown.

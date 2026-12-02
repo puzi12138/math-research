@@ -20,5 +20,6 @@ Newton 与 Brimkov 问，每棵树的普通零强制集计数是否都弱单峰�
 ## 后续成果
 
 - [有界间隔长链](bounded-gaps.zh-CN.md)
+- [弱段长度有界的毛虫树](weak-segments.zh-CN.md)
 - [大叶簇](large-leaf-clusters.zh-CN.md)
 - [短段的计算机辅助证明](fourteen-vertex-segments.zh-CN.md)

@@ -132,3 +132,5 @@ n^{26/15}\ll M(n,\lfloor n^{1/10}\rfloor)\ll n^{9/5}.
 ```
 
 More generally, if $`F_4(L)\gg L^\sigma`$ for a fixed $`\sigma>0`$ at every sufficiently large integer side length, the same argument with $`L\asymp n^{1/\sigma}`$ gives exponent $`2/5+4/\sigma`$. This four-coordinate count improves on $`9/5`$ when $`\sigma>20/7`$ and reaches $`26/15`$ at $`\sigma=3`$. The converse at the matching order and the corresponding equivalence of growth exponents are proved in the tenth-root article. [The tenth-root layer and four-dimensional lattice caps, Sections 3 and 4](tenth-root-layer.md)
+
+For the integer representatives of separated cubic graphs, a three-term progression forces a real collinear triple. This gives a uniform zero-density bound for cap subsets. [Separated cubic graphs](cubic-density.md)
