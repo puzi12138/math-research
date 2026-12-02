@@ -64,6 +64,15 @@
 
 </details>
 
+<details>
+<summary><strong>可逆随机游走的首次命中时间</strong> · 待解 · Open</summary>
+
+在有限连通简单图上，连续时间随机游走从顶点 $`u`$ 跳到邻点 $`v`$ 的速率为 $`q_{uv}=c_{uv}/m_u`$，其中 $`c_{uv}=c_{vu}>0`$ 是边电导，$`m_u>0`$ 是顶点质量。在哪些图上，任取这些权重和有序顶点对 $`(x,y)`$（$`x\ne y`$），从 $`x`$ 出发首次命中 $`y`$ 的时间分布都无限可分？
+
+[Fill 关于生灭链的论文](https://arxiv.org/abs/0707.4042) · [Miclo 关于吸收时间的论文](https://numdam.org/articles/10.1051/ps:2008037/)
+
+</details>
+
 ### 已有定理与反例
 
 <details>

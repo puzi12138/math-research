@@ -64,6 +64,15 @@ The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3
 
 </details>
 
+<details>
+<summary><strong>Infinite divisibility of hitting times for reversible random walks</strong> · Open</summary>
+
+On a finite connected simple graph, a continuous-time walk jumps from a vertex $`u`$ to a neighbor $`v`$ at rate $`q_{uv}=c_{uv}/m_u`$, where $`c_{uv}=c_{vu}>0`$ is the edge conductance and $`m_u>0`$ is the vertex mass. For which graphs does the first hitting time from $`x`$ to $`y`$ have an infinitely divisible law for every choice of these weights and every ordered pair of distinct vertices?
+
+[Fill on birth-and-death chains](https://arxiv.org/abs/0707.4042) · [Miclo on absorption times](https://numdam.org/articles/10.1051/ps:2008037/)
+
+</details>
+
 ### Theorems and counterexamples
 
 <details>
