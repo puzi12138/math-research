@@ -215,11 +215,7 @@
 </details>
 
 <details>
-<summary>
-
-**用少量数字逼近 $e$** · 误差界已证明 · Proved (error bounds) · 最优性待解
-
-</summary>
+<summary><strong>用少量数字逼近 $e$</strong> · 误差界已证明 · Proved (error bounds) · 最优性待解</summary>
 
 两个表达式改进了 $e$ 的数字逼近表中的五位和六位条目。
 

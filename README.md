@@ -215,11 +215,7 @@ A six-slot equation has a unique filling under the constraint of exactly three d
 </details>
 
 <details>
-<summary>
-
-**Approximating $e$ with few digits** · Proved (error bounds) · Optimality open
-
-</summary>
+<summary><strong>Approximating $e$ with few digits</strong> · Proved (error bounds) · Optimality open</summary>
 
 Two expressions improve the five- and six-digit entries in a table of approximations to $e$.
 
