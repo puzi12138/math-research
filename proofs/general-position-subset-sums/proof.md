@@ -153,7 +153,7 @@ For $`h_j\ge3`$, select a subset $`B\subset A`$ of size $`h_j`$. Its subset sums
 
 If $`P\subset\mathbb R^2`$ has no three collinear points, the lifted vectors $`A=\{(p,1):p\in P\}`$ satisfy the theorem's hypothesis. In each fixed-size layer their third coordinate is constant, so projection onto the first two coordinates is injective on the layer. Thus for each fixed $`0<\alpha<1/2`$, all layers with $`\alpha n\le j\le(1-\alpha)n`$ have $`\Omega_\alpha(n^4)`$ different planar sums. The set of planar subset sums of all sizes also has $`\Omega(n^4)`$ elements.
 
-For matching upper bounds, use Erdős's modular parabola and choose by Bertrand's postulate a prime $`n<p<2n`$. [Roth, *On a problem of Heilbronn*](https://doi.org/10.1112/jlms/s1-26.3.198) · [Nagy–Nagy–Woodroofe, Section 1](https://real.mtak.hu/173480/1/the_extensible_no_three-in-line.pdf)
+For matching upper bounds, use Erdős's modular parabola and choose by Bertrand's postulate a prime $`n<p<2n`$. [Roth, *On a Problem of Heilbronn* (1951), bibliographic record](https://api.crossref.org/works/10.1112/jlms/s1-26.3.198) · [Nagy–Nagy–Woodroofe, Section 1](https://real.mtak.hu/173480/1/the_extensible_no_three-in-line.pdf)
 
 Define
 

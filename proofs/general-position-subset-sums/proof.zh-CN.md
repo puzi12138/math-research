@@ -153,7 +153,7 @@ k=\lfloor n/100\rfloor,\quad\eta=40/n.
 
 设 $`P\subset\mathbb R^2`$ 无三点共线，提升集 $`A=\{(p,1):p\in P\}`$ 满足定理的假设。固定大小的一层内，第三坐标相同，因此投影到前两个坐标在该层的和值上单射。对每个固定 $`0<\alpha<1/2`$，凡 $`\alpha n\le j\le(1-\alpha)n`$ 的层，都有 $`\Omega_\alpha(n^4)`$ 个不同的平面和。混合全部大小的平面子集和也至少有 $`\Omega(n^4)`$ 个元素。
 
-为构造匹配上界，使用 Erdős 的模素数抛物线，并由伯特兰定理选择素数 $`n<p<2n`$。[Roth，《On a problem of Heilbronn》](https://doi.org/10.1112/jlms/s1-26.3.198) · [Nagy–Nagy–Woodroofe，第 1 节](https://real.mtak.hu/173480/1/the_extensible_no_three-in-line.pdf)
+为构造匹配上界，使用 Erdős 的模素数抛物线，并由伯特兰定理选择素数 $`n<p<2n`$。[Roth，《On a Problem of Heilbronn》出版记录（1951）](https://api.crossref.org/works/10.1112/jlms/s1-26.3.198) · [Nagy–Nagy–Woodroofe，第 1 节](https://real.mtak.hu/173480/1/the_extensible_no_three-in-line.pdf)
 
 取
 

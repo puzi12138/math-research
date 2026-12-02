@@ -100,7 +100,7 @@ c_*=\frac{3b}{5}\min\left\{\frac{1}{200^2\,4^2},\frac{1}{200^4\,4}\right\}.
 
 ## 4. 模素数抛物线
 
-对每个 $`n\ge3`$，由伯特兰定理选取素数 $`n<p<2n`$。对 $`0\le x<n`$，令 $`r_x\in\{0,\ldots,p-1\}`$ 表示 $`x^2\bmod p`$ 的整数代表，取 Erdős 的模素数抛物线 $`P_n=\{(x,r_x):0\le x<n\}`$。任意三个不同点所对应的矩阵以 $`(1,x,r_x)`$ 为行，其行列式模 $`p`$ 是范德蒙德行列式。三个横坐标差模 $`p`$ 都非零，所以整数行列式非零。[Roth，《On a problem of Heilbronn》](https://doi.org/10.1112/jlms/s1-26.3.198) · [相关证明，第 4 节](proof.zh-CN.md)
+对每个 $`n\ge3`$，由伯特兰定理选取素数 $`n<p<2n`$。对 $`0\le x<n`$，令 $`r_x\in\{0,\ldots,p-1\}`$ 表示 $`x^2\bmod p`$ 的整数代表，取 Erdős 的模素数抛物线 $`P_n=\{(x,r_x):0\le x<n\}`$。任意三个不同点所对应的矩阵以 $`(1,x,r_x)`$ 为行，其行列式模 $`p`$ 是范德蒙德行列式。三个横坐标差模 $`p`$ 都非零，所以整数行列式非零。[Roth，《On a Problem of Heilbronn》出版记录（1951）](https://api.crossref.org/works/10.1112/jlms/s1-26.3.198) · [相关证明，第 4 节](proof.zh-CN.md)
 
 任意 $`h`$ 点和的两个坐标分别是 $`[0,h(n-1)]`$ 和 $`[0,h(p-1)]`$ 内的整数。因此
 
@@ -119,4 +119,4 @@ c_*=\frac{3b}{5}\min\left\{\frac{1}{200^2\,4^2},\frac{1}{200^4\,4}\right\}.
 
 相关证明给出固定层的 $`\Omega((1+h)^4)`$ 下界。取一个在各点上取值互异的线性泛函，将点按其值排序，再将每个连续的完整 $`2h`$ 点块取 $`h`$ 层。共有 $`\lfloor n/(2h)\rfloor`$ 个完整块，不同块的和值投影落在互不相交的区间内，因此合计可得 $`\Omega(nh^3)`$。在平方根层，这两项估计依次为 $`\Omega(n^2)`$ 和 $`\Omega(n^{5/2})`$。[相关证明，第 4 节](proof.zh-CN.md)
 
-Stanchescu 关于无三点共线平面格点集的结论处理二项和与差。Wang 的受限和集下界用到归一化整数集的直径，其定理给出的下界至多为 $`2j(n-j)-n+2`$。Szemerédi 和 Vu 的受限和集结构定理以 $`A\subseteq[1,N]`$ 为整数集，对固定正整数 $`d`$ 假设 $`j^d|A|\ge C_dN`$，所得广义等差数列允许秩为一。本文的平方根层估计适用于任意实平面无三点共线点集。[Stanchescu，《Planar sets containing no three collinear points and non-averaging sets of integers》](https://www.sciencedirect.com/science/article/pii/S0012365X01004411) · [Wang，预印本](https://arxiv.org/abs/2610.25073) · [Szemerédi–Vu，定理 7.1](https://arxiv.org/pdf/math/0507539#page=31)
+Stanchescu 关于无三点共线平面格点集的结论处理二项和与差。Wang 的受限和集下界用到归一化整数集的直径，其定理给出的下界至多为 $`2j(n-j)-n+2`$。Szemerédi 和 Vu 的受限和集结构定理以 $`A\subseteq[1,N]`$ 为整数集，对固定正整数 $`d`$ 假设 $`j^d|A|\ge C_dN`$，所得广义等差数列允许秩为一。本文的平方根层估计适用于任意实平面无三点共线点集。[Stanchescu，《Planar sets containing no three collinear points and non-averaging sets of integers》](https://api.crossref.org/works/10.1016/S0012-365X%2801%2900441-1) · [作者讲稿，定理 6，第 15 页](https://www.fields.utoronto.ca/programs/scientific/07-08/harmonic_analysis/combinatorics/Stanchescu.pdf#page=15) · [Wang，预印本](https://arxiv.org/abs/2610.25073) · [Szemerédi–Vu，定理 7.1](https://arxiv.org/pdf/math/0507539#page=31)

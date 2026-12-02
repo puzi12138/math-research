@@ -70,7 +70,7 @@ m^{5/4}\ll\sum_F\|u_F\|_2\le6\sum_F A_F\ll L^3,
 \ll L^2m^{1/6}\ll L^{12/5}.
 ```
 
-为得匹配的例子，置 $`R=\lfloor(L-1)/2\rfloor`$，取以原点为心、半径 $`R`$ 的欧氏球，令 $`P_R`$ 为其中格点的凸包。据 Bárány 与 Larman 的定理 1，在四维且 $`R`$ 充分大时，$`P_R`$ 有 $`\gg R^{12/5}`$ 个顶点。三个共线点的中间一点不能是极点，所以这些顶点构成帽集。把 $`P_R`$ 沿 $`(R,R,R,R)`$ 平移，取平移后的多面体为 $`K`$，其顶点都在 $`B_4(L)\cap\partial K`$ 中。有界的 $`L`$ 可通过调整常数覆盖，得 (1)。严格凸情形及其与全盒无三点共线问题的关系，也见 Ghosal、Goenka 与 Keevash 的讨论。[I. Bárány 与 D. G. Larman，定理 1（1998）](https://www.renyi.hu/~barany/cikkek/73.pdf#page=1) · [A. Ghosal、R. Goenka 与 P. Keevash，引言及第 5.3 节](https://link.springer.com/article/10.1007/s00454-026-00853-7)
+为得匹配的例子，置 $`R=\lfloor(L-1)/2\rfloor`$，取以原点为心、半径 $`R`$ 的欧氏球，令 $`P_R`$ 为其中格点的凸包。据 Bárány 与 Larman 的定理 1，在四维且 $`R`$ 充分大时，$`P_R`$ 有 $`\gg R^{12/5}`$ 个顶点。三个共线点的中间一点不能是极点，所以这些顶点构成帽集。把 $`P_R`$ 沿 $`(R,R,R,R)`$ 平移，取平移后的多面体为 $`K`$，其顶点都在 $`B_4(L)\cap\partial K`$ 中。有界的 $`L`$ 可通过调整常数覆盖，得 (1)。严格凸情形及其与全盒无三点共线问题的关系，也见 Ghosal、Goenka 与 Keevash 的讨论。[I. Bárány 与 D. G. Larman，定理 1（1998）](https://users.renyi.hu/~barany/cikkek/73.pdf#page=1) · [A. Ghosal、R. Goenka 与 P. Keevash，引言及第 5.3 节](https://link.springer.com/article/10.1007/s00454-026-00853-7)
 
 ## 3. 薄片中的帽集
 
