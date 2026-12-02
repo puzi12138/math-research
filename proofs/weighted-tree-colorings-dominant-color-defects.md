@@ -35,7 +35,7 @@ B_{gh}=(m_h-\mathbf1_{g=h})a_h,\qquad
 c_j=\sum_{|J|=j}\left(\sum_{g\in J}m_g-1\right)\prod_{g\in J}a_g .
 ```
 
-Indeed, $`B=\mathbf1(m_g a_g)_g^{\mathsf T}-\operatorname{diag}(a_g)`$, so its determinant follows by a rank-one expansion. All $`c_j`$ are nonnegative, $`c_2>0`$, and $`c_1>0`$ when $`r=2`$ since $`q\ge3`$.
+Indeed, $`B=\mathbf1(m_g a_g)_g^{\mathsf T}-\mathrm{diag}(a_g)`$, so its determinant follows by a rank-one expansion. All $`c_j`$ are nonnegative, $`c_2>0`$, and $`c_1>0`$ when $`r=2`$ since $`q\ge3`$.
 
 A segment is a maximal path whose internal vertices have degree two. Fix all branches attached to its endpoints and vary its edge length $`\ell`$. The tree has partition function $`\sum_g m_ga_gF_g(B^\ell G)_g`$, where $`F,G`$ count the exterior branches conditional on the corresponding endpoint color and exclude that endpoint's weight. At length zero the endpoints are identified and the formula counts the resulting vertex weight once. The comparison path has the same dependence on $`\ell`$, with its other $`n-1-\ell`$ edges held fixed. Thus the difference $`\Delta_\ell`$ between the tree and its equal-order path satisfies
 
@@ -77,7 +77,7 @@ The last inequality uses $`(1+x)^k-1\le(2^k-1)x\le3^{k-1}x`$ for $`0\le x\le1`$.
 Z_T/t^n\ge \exp(\alpha L\rho). \tag{2}
 ```
 
-For the path use the symmetric transfer matrix $`H`$ with entries $`\sqrt{w_iw_j}`$ for $`i\ne j`$ and zeros on the diagonal, using the normalized weights. With $`v_i=\sqrt{p_i}`$ and $`K=vv^{\mathsf T}-\operatorname{diag}(p_i)`$ it has the form
+For the path use the symmetric transfer matrix $`H`$ with entries $`\sqrt{w_iw_j}`$ for $`i\ne j`$ and zeros on the diagonal, using the normalized weights. With $`v_i=\sqrt{p_i}`$ and $`K=vv^{\mathsf T}-\mathrm{diag}(p_i)`$ it has the form
 
 ```math
 H=\begin{pmatrix}0&t v^{\mathsf T}\\ t v&K\end{pmatrix}.
@@ -118,7 +118,7 @@ f_1=\rho,\qquad \rho^2\le f_2\le\rho,\qquad f_2\ge\rho/2,\qquad f_3\ge\rho/4. \t
 Jensen's inequality with probabilities $`p_i`$ gives $`f_2\ge\rho^2`$. For every integer $`j\ge2`$,
 
 ```math
-f_j=\sum_{i<k}p_i p_k\bigl[(1-p_i)^{j-1}+(1-p_k)^{j-1}\bigr]
+f_j=\sum_{i\lt k}p_i p_k\bigl[(1-p_i)^{j-1}+(1-p_k)^{j-1}\bigr]
 \ge 2^{1-j}\rho.
 ```
 

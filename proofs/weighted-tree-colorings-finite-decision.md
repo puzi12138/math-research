@@ -94,7 +94,7 @@ The last inequality uses $`\lambda\le2t`$ and $`\lambda+1\le3t`$. For a witness 
 
 ```math
  L\le\frac{2304\sqrt M\log(1+\sqrt M)}{\rho}
- <2304\cdot10^{10}\cdot24\cdot(10^{67}+1)<10^{82}.
+ \lt 2304\cdot10^{10}\cdot24\cdot(10^{67}+1)\lt 10^{82}.
 ```
 
 This holds for every witness, before choosing one of minimum order or grouping equal weights.
@@ -108,7 +108,7 @@ Fix the weights and choose a witness of minimum order for the specified kind of 
  c_j=\sum_{|J|=j}\left(\sum_{i\in J}m_i-1\right)\prod_{i\in J}b_i .
 ```
 
-Indeed, the principal minor indexed by $`J`$ is a rank-one update of $`-\operatorname{diag}(b_i)_{i\in J}`$. The determinant lemma gives $`(-1)^{|J|}(1-\sum_{i\in J}m_i)\prod_{i\in J}b_i`$ for this minor.
+Indeed, the principal minor indexed by $`J`$ is a rank-one update of $`-\mathrm{diag}(b_i)_{i\in J}`$. The determinant lemma gives $`(-1)^{|J|}(1-\sum_{i\in J}m_i)\prod_{i\in J}b_i`$ for this minor.
 
 Choose a maximal path segment whose internal vertices have degree two, and let $`T_\ell`$ be the tree obtained by making its length $`\ell`$. Conditional on a given color at an endpoint, all branches off the segment contribute a factor depending only on its weight group. If $`F`$ and $`G`$ are the two endpoint factors excluding the endpoint weights, then $`Z_{T_\ell}=\sum_i m_i b_i F_i(B^\ell G)_i`$. At $`\ell=0`$, this identifies the endpoints and counts the weight of their common vertex once. The value of the path of order $`|T_\ell|`$ is also linear in $`B^\ell`$, since its edge count changes by the same amount. With $`\Delta_\ell=Z_{T_\ell}-Z_{P_{|T_\ell|}}`$, Cayley–Hamilton gives
 

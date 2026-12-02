@@ -14,7 +14,7 @@
 ```
 独立按 $`p`$ 取样时，$`\rho`$ 是一条边两端异色的概率，$`f_j`$ 是一个 $`j`$ 边星合法的概率。特别地，$`\rho>0`$，而且 $`\rho^2\le f_2\le\rho`$。对 $`j\ge2`$，有
 ```math
- f_j=\sum_{i<k}p_i p_k\big[(1-p_i)^{j-1}+(1-p_k)^{j-1}\big]
+ f_j=\sum_{i\lt k}p_i p_k\big[(1-p_i)^{j-1}+(1-p_k)^{j-1}\big]
        \ge 2^{1-j}\rho .
 ```
 这是因为 $`p_i+p_k\le1`$，且在和给定时，两项幂之和在两数相等时最小。
@@ -44,7 +44,7 @@
 \tag{1}
 ```
 
-路径的对称转移矩阵为 $`H=\left(\begin{smallmatrix}0&t v^{\mathsf T}\\t v&G\end{smallmatrix}\right)`$，其中 $`v_i=\sqrt{p_i}`$，$`G=vv^{\mathsf T}-\operatorname{diag}(p)`$。有 $`\|v\|=1,\ \|G\|\le1`$，后者由其非负相似矩阵的行和至多一可得。另外 $`v^{\mathsf T}Gv=\rho,\ \|Gv\|^2=f_2\le\rho`$。令 $`\lambda`$ 为 $`H`$ 的 Perron 根；试向量 $`(1,v)/\sqrt2`$ 给 $`\lambda\ge t`$。对 $`t\ge2`$，特征向量方程消去尾部坐标后，将逆矩阵按级数展开，得到
+路径的对称转移矩阵为 $`H=\left(\begin{smallmatrix}0&t v^{\mathsf T}\\t v&G\end{smallmatrix}\right)`$，其中 $`v_i=\sqrt{p_i}`$，$`G=vv^{\mathsf T}-\mathrm{diag}(p)`$。有 $`\|v\|=1,\ \|G\|\le1`$，后者由其非负相似矩阵的行和至多一可得。另外 $`v^{\mathsf T}Gv=\rho,\ \|Gv\|^2=f_2\le\rho`$。令 $`\lambda`$ 为 $`H`$ 的 Perron 根；试向量 $`(1,v)/\sqrt2`$ 给 $`\lambda\ge t`$。对 $`t\ge2`$，特征向量方程消去尾部坐标后，将逆矩阵按级数展开，得到
 ```math
  \lambda^2=t^2\lambda v^{\mathsf T}(\lambda I-G)^{-1}v
  \le t^2\left(1+\frac{\rho}{\lambda-1}\right),\qquad \lambda\le t+\rho.
@@ -132,7 +132,7 @@
 由第 1 节，最小失败树有 $`z\le J\log t`$，且 $`L\ge3,\ n/(L-2)\le3D`$。记 $`x=J\log t`$。若
 ```math
 \begin{aligned}
- &t^2-2-2(2+x)-2(1+x)-5/4\ge0,\\  &6D[1+x+12x(1+x)^2e^{2x/t}]<t^2,\\  &144D x(1+x)^2e^{2x/t}<t^2 ,
+ &t^2-2-2(2+x)-2(1+x)-5/4\ge0,\\  &6D[1+x+12x(1+x)^2e^{2x/t}]\lt t^2,\\  &144D x(1+x)^2e^{2x/t}\lt t^2 ,
 \end{aligned}
 ```
 则 (7) 中 $`W`$ 的系数非负，(4) 严格小于 $`\rho(L-2)/2`$，而奇阶的 (3) 严格小于 $`\rho(L-2)/(4t)`$。这与两个奇偶情形的最小失败假设均矛盾。

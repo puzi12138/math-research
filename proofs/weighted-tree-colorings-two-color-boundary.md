@@ -169,12 +169,12 @@ Indeed $`KuW_B+K\varepsilon |B|\le K(D+3)\varepsilon S`$. Finally $`L-2=\sum_{d_
 
 ## 4. Uniformity in order
 
-Let $`b_i=\sqrt{w_i}`$, $`H_{ij}=b_i b_j\mathbf1_{i\ne j}`$, $`\lambda`$ be its largest eigenvalue, and $`M=H/\lambda`$. In this section the matrix $`H`$ and the vector entries $`b_i`$ are separate from the degree notation in Section 3. The heavy two-by-two principal matrix has off-diagonal entries one, so $`1\le\lambda\le 2K+1`$. The representation $`H=bb^{\mathsf T}-\operatorname{diag}(w)`$ gives exactly one positive eigenvalue. Its most negative normalized eigenvalue $`h_*`$ lies in $`(-1,0)`$ by positivity of $`H^2`$.
+Let $`b_i=\sqrt{w_i}`$, $`H_{ij}=b_i b_j\mathbf1_{i\ne j}`$, $`\lambda`$ be its largest eigenvalue, and $`M=H/\lambda`$. In this section the matrix $`H`$ and the vector entries $`b_i`$ are separate from the degree notation in Section 3. The heavy two-by-two principal matrix has off-diagonal entries one, so $`1\le\lambda\le 2K+1`$. The representation $`H=bb^{\mathsf T}-\mathrm{diag}(w)`$ gives exactly one positive eigenvalue. Its most negative normalized eigenvalue $`h_*`$ lies in $`(-1,0)`$ by positivity of $`H^2`$.
 
 Suppose $`\varepsilon<1/K`$. Every eigenvalue of $`M`$ other than $`1`$ and $`h_*`$ has modulus at most $`\eta=2\varepsilon`$. To see this, let $`-h`$ be a negative eigenvalue of the unnormalized $`H`$ other than its smallest. Eigenvalue interlacing for a positive rank-one update gives $`h\le 1/x`$. The endpoint $`h=1/x`$ cannot occur when $`x>1`$, because $`1/x`$ is a simple weight and $`b`$ has no zero coordinates. Indeed an eigenvector at a diagonal pole must be orthogonal to $`b`$ and supported on the coordinates of that weight. When $`x=1`$, the eigenspace at $`-1`$ consists of the difference of the two heavy coordinates and gives the smallest eigenvalue. Thus only $`\varepsilon<h<1/x`$ requires an estimate. The eigenvalue equation there gives
 
 ```math
- 1<\frac{x}{x-h}+\frac{x^{-1}}{x^{-1}-h}-1
+ 1\lt \frac{x}{x-h}+\frac{x^{-1}}{x^{-1}-h}-1
    =\sum_{i\ge3}\frac{w_i}{h-w_i}
    \le\frac{\varepsilon}{h-\varepsilon}.
 ```
@@ -206,7 +206,7 @@ For the corollary take $`K=2\cdot10^{10}`$, $`D=256`$ and $`\delta=10^{-67}`$. I
 
 ```math
  a_K=\frac1{3DK(K+1)}>3\cdot10^{-24},\qquad
- C_0<2\cdot10^{41},\qquad C_1<5\cdot10^{54}.
+ C_0\lt 2\cdot10^{41},\qquad C_1\lt 5\cdot10^{54}.
 ```
 
 In particular $`32C_0\delta\le a_K`$ and $`24C_1\delta^3\le a_K`$, which give the required error budgets for the shortened and original trees, respectively. The preliminary conditions $`D\delta\le1`$, $`A_D\delta\le(\log2)/4`$, $`\delta<1/K`$, $`2\delta<1`$ and $`C_1\delta^4\le1/2`$ also hold.

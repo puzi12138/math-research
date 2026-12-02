@@ -29,7 +29,7 @@ Put $`b_i=\sqrt{w_i}`$, $`v=(\sqrt{p_i})_{i\ge1}`$, and use the symmetric matrix
 H_{ij}=\sqrt{w_iw_j}\,\mathbf1_{\{i\ne j\}},
 \qquad
 H=\begin{pmatrix}0&t v^{\mathsf T}\\t v&G\end{pmatrix},
-\qquad G=vv^{\mathsf T}-\operatorname{diag}(p_i).
+\qquad G=vv^{\mathsf T}-\mathrm{diag}(p_i).
 ```
 
 Let $`\lambda`$ be its Perron eigenvalue. We use
@@ -74,7 +74,7 @@ Assume for the rest of this section that $`n\le28L`$. If $`y\ge72\log t`$, then 
 It remains to consider
 
 ```math
-y<72\log t,\qquad x\le U=2016\log t. \tag{5}
+y\lt 72\log t,\qquad x\le U=2016\log t. \tag{5}
 ```
 
 At $`t_*=10^{10}`$ we have $`U<47000`$. Since $`\log(t)/t`$ decreases for $`t\ge t_*`$, throughout (5) we have $`x/t<4.7\cdot10^{-6}`$, $`e^{2x/t}<2`$ and $`Z_{P_n}/t^n<2t`$. If the two bipartition sizes differ by at least two, assigning the designated color to the larger class gives $`Z_T/t^n\ge t^2`$. In that case $`\log(Z_T/Z_{P_n})\ge\log(t/2)\ge y/(384t^2)`$ by (5).
@@ -114,7 +114,7 @@ At $`t=t_*`$, substituting $`47000`$ for $`U`$ puts the right sides below $`5\cd
 
 ## 2. A relative entry estimate for long path segments
 
-Put $`K=H/\lambda`$ and $`\eta=\sqrt{\rho}/t`$. The largest eigenvalue of $`K`$ is $`1`$. Write $`\zeta`$ for the smallest. The rank-one representation $`H=bb^{\mathsf T}-\operatorname{diag}(w_i)`$ is negative definite on $`b^\perp`$, so $`\zeta<0`$. Also $`H^2`$ is entrywise positive for $`q\ge3`$, which gives $`-1<\zeta`$. Interlacing with $`G`$, whose spectral norm is at most $`\sqrt{\rho}`$, puts every eigenvalue of $`K`$ between these two extreme ones in $`[-\eta,\eta]`$.
+Put $`K=H/\lambda`$ and $`\eta=\sqrt{\rho}/t`$. The largest eigenvalue of $`K`$ is $`1`$. Write $`\zeta`$ for the smallest. The rank-one representation $`H=bb^{\mathsf T}-\mathrm{diag}(w_i)`$ is negative definite on $`b^\perp`$, so $`\zeta<0`$. Also $`H^2`$ is entrywise positive for $`q\ge3`$, which gives $`-1<\zeta`$. Interlacing with $`G`$, whose spectral norm is at most $`\sqrt{\rho}`$, puts every eigenvalue of $`K`$ between these two extreme ones in $`[-\eta,\eta]`$.
 
 Fix an integer $`d>14`$. The number $`\zeta^d`$ lies between $`\zeta^{13}`$ and $`\zeta^{14}`$. Choose $`\theta_d\in[0,1]`$ with
 
