@@ -83,7 +83,7 @@ f_i g_i-f_j g_j=(f_i-f_j)g_i+f_j(g_i-g_j).
 
 ## 4. 长连接段的显式阈值
 
-令 $`W=\operatorname{diag}(w_1,\ldots,w_q)`$ 和 $`v_i=\sqrt{w_i}`$。与 $`A`$ 相似的对称矩阵为
+令 $`W=\mathrm{diag}(w_1,\ldots,w_q)`$ 和 $`v_i=\sqrt{w_i}`$。与 $`A`$ 相似的对称矩阵为
 
 ```math
 S=W^{1/2}AW^{-1/2}=vv^{\mathsf T}-W.

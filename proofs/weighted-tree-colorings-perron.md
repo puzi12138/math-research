@@ -30,10 +30,10 @@ h(z)=z-\log(1+z),\qquad H(z)=\mathbb E h(z).
 Both $`u,v`$ have mean zero. Write $`\langle f,g\rangle_\pi=\sum_i\pi_i f_i g_i`$ and $`\|f\|_\pi^2=\langle f,f\rangle_\pi`$. Their values and differences satisfy
 ```math
 \begin{aligned}
-1+u_i&=D(1+t_i),\\
+1+u_i&=D(1+t_i),\\[1pt]
 1+v_i&=D(1+t_i)(S-t_i)
-      =D\bigl(S+t_i(\beta-t_i)\bigr),\\
-v_i-v_j&=(\beta-t_i-t_j)(u_i-u_j),\\
+      =D\bigl(S+t_i(\beta-t_i)\bigr),\\[1pt]
+v_i-v_j&=(\beta-t_i-t_j)(u_i-u_j),\\[1pt]
 DS&=1+\mathbb E u^2.
 \end{aligned}
 \tag{1}
@@ -57,14 +57,14 @@ If $`n\ge3`$, root at a nonleaf and condition on all nonleaf colors. The leaf fa
 ```
 where $`L`$ is the number of leaves. Indeed the sum of the nonleaf exponents is $`2-L`$, and each leaf contributes $`\mathbb E\log(1+v)`$ to the expected logarithm. At unequal weights $`c\gt 0`$ by strict conditional Jensen for $`-\log`$, since one of the rows of $`P`$ sees two distinct $`u`$-values when $`q\ge3`$. [A related leaf count bound at fixed weights](weighted-tree-colorings-leaf-bound.md)
 
-The operator $`P`$ is similar to $`A/\lambda`$, whose symmetric representation is $`(\sqrt{t_i t_j})_{ij}-\operatorname{diag}(t_i)`$. This matrix is negative definite on the orthogonal complement of $`(\sqrt{t_i})_i`$, so its eigenvalues other than $`1`$ are negative. They have magnitude strictly less than one because $`A^2`$ is entrywise positive. Write $`\eta`$ for their largest magnitude. For the path with $`r=n-1\ge1`$ edges, the same identity gives $`D Z_{P_n}(t)=1+\langle u,P^r u\rangle_\pi`$. If $`r`$ is odd or $`r\ge6`$, then $`\rho^r\le\rho^6`$ for every negative eigenvalue $`\rho`$ of $`P`$. Consequently the logarithm of $`D Z_{P_n}(t)`$ is at most $`\log(1+\|P^3u\|_\pi^2)`$. Set
+The operator $`P`$ is similar to $`A/\lambda`$, whose symmetric representation is $`(\sqrt{t_i t_j})_{ij}-\mathrm{diag}(t_i)`$. This matrix is negative definite on the orthogonal complement of $`(\sqrt{t_i})_i`$, so its eigenvalues other than $`1`$ are negative. They have magnitude strictly less than one because $`A^2`$ is entrywise positive. Write $`\eta`$ for their largest magnitude. For the path with $`r=n-1\ge1`$ edges, the same identity gives $`D Z_{P_n}(t)=1+\langle u,P^r u\rangle_\pi`$. If $`r`$ is odd or $`r\ge6`$, then $`\rho^r\le\rho^6`$ for every negative eigenvalue $`\rho`$ of $`P`$. Consequently the logarithm of $`D Z_{P_n}(t)`$ is at most $`\log(1+\|P^3u\|_\pi^2)`$. Set
 ```math
 D_6=2H(u)+\log(1+\|P^3u\|_\pi^2).
 ```
 We have
 ```math
 D_6-5c
-\le -3H(u)+5H(v)+\eta^4\operatorname{Var}(v).
+\le -3H(u)+5H(v)+\eta^4\mathrm{Var}(v).
 \tag{2}
 ```
 Every tree with at least five leaves has $`r\ge5`$, so either $`r`$ is odd or $`r\ge6`$. Proving (2) strictly negative therefore proves the theorem for trees with at least five leaves. The nonpaths with at most four leaves have one branching vertex or two trivalent branching vertices, by $`L=2+\sum_{\deg(v)\ge3}(\deg(v)-2)`$. These cases are treated below. [Small leaf counts](#small-leaf-counts)
@@ -94,14 +94,14 @@ If $`z\le M`$ with $`M\ge0`$, Jensen using density $`2s`$ gives $`h(z)\ge z^2/[2
 h(z)\le z^2\left(\frac12+\frac{\gamma}{3(1-\gamma)}\right).
 \tag{4}
 ```
-In particular, let $`L_u,U_v`$ be these quadratic lower and upper coefficients for $`u,v`$. With $`\alpha=\operatorname{Var}(v)/\operatorname{Var}(u)`$, the right side of (2), divided by $`\operatorname{Var}(u)`$, is bounded by
+In particular, let $`L_u,U_v`$ be these quadratic lower and upper coefficients for $`u,v`$. With $`\alpha=\mathrm{Var}(v)/\mathrm{Var}(u)`$, the right side of (2), divided by $`\mathrm{Var}(u)`$, is bounded by
 ```math
 -3L_u+(5U_v+\eta^4)\alpha .
 \tag{5}
 ```
-At unequal weights $`\operatorname{Var}(u)\gt 0`$.
+At unequal weights $`\mathrm{Var}(u)\gt 0`$.
 
-The variance of $`u`$ can be decomposed into a sum over unordered color pairs using $`\operatorname{Var}(u)=\sum_{i\lt j}\pi_i\pi_j(u_i-u_j)^2`$. By (1), the variance of $`v`$ uses the same terms multiplied by $`(\beta-t_i-t_j)^2`$. A useful bound for a pair of colors $`i,j`$ is $`t_i+t_j-\beta\le a_i+a_j`$, since $`t_k-a_k t_k=a_k`$. When $`i`$ is one of the first two colors and $`j\gt 2`$, the absolute slope is at most $`1-y`$. For the slope with negative sign, for example,
+The variance of $`u`$ can be decomposed into a sum over unordered color pairs using $`\mathrm{Var}(u)=\sum_{i\lt j}\pi_i\pi_j(u_i-u_j)^2`$. By (1), the variance of $`v`$ uses the same terms multiplied by $`(\beta-t_i-t_j)^2`$. A useful bound for a pair of colors $`i,j`$ is $`t_i+t_j-\beta\le a_i+a_j`$, since $`t_k-a_k t_k=a_k`$. When $`i`$ is one of the first two colors and $`j\gt 2`$, the absolute slope is at most $`1-y`$. For the slope with negative sign, for example,
 ```math
 x+t_j-\beta
 \le p-by+a_j
@@ -113,7 +113,7 @@ At the second color the analogous bound is $`1-x`$. For the positive sign, $`\be
 Let $`\mathcal D=\{3,\ldots,q\}`$ and $`R=1-p-b`$. We use $`V_A,V_C,V_B`$ for the pair variance contributions of the first two colors together, pairs crossing from those colors to $`\mathcal D`$, and pairs within $`\mathcal D`$, respectively. All ratios computed with $`u`$ agree with those computed with $`t`$. Let $`\Pi_{\mathcal D}=\sum_{i\in\mathcal D}\pi_i`$. The unnormalized $`\mathcal D`$ mass $`\sum_{\mathcal D}a_i(1-a_i)`$ is between $`R(1-R)`$ and $`R`$. Also, comparing differences in $`\mathcal D`$ to their deviations from $`y`$ gives
 ```math
 \begin{aligned}
-V_B &\le \Pi_{\mathcal D}\sum_{\mathcal D}\pi_i(t_i-y)^2,\\
+V_B &\le \Pi_{\mathcal D}\sum_{\mathcal D}\pi_i(t_i-y)^2,\\[1pt]
 V_C &\ge (1-\Pi_{\mathcal D})\sum_{\mathcal D}\pi_i(t_i-y)^2,
 \end{aligned}
 \tag{7}
@@ -181,15 +181,15 @@ Fix one color of weight $`x\le1`$, and let $`\mathcal B=\{2,\ldots,q\}`$. The co
 Set $`B=1-p,\ s_i=a_i/B`$ for $`i\in\mathcal B`$, and $`Q=\sum_{\mathcal B}s_i^2`$. Then
 ```math
 U=p-BQ,\qquad r=\frac{p}{1-BQ},\qquad
-\frac{V}{U}=\frac{p-\operatorname{Var}(u)/U}{B}.
+\frac{V}{U}=\frac{p-\mathrm{Var}(u)/U}{B}.
 \tag{9}
 ```
-For the last equality, $`v_i=(1+t_i)\sum_j a_j u_j-t_i u_i`$ and $`\sum_j a_j u_j=\mathbb E[(1+u)u]=\operatorname{Var}(u)`$. We show
+For the last equality, $`v_i=(1+t_i)\sum_j a_j u_j-t_i u_i`$ and $`\sum_j a_j u_j=\mathbb E[(1+u)u]=\mathrm{Var}(u)`$. We show
 ```math
 \kappa=\frac{V}{U}\le \min\left(\frac{2p}{1+p},r\right).
 \tag{10}
 ```
-Put $`T=\sum_{\mathcal B}s_i/(1-Bs_i)`$. Then $`S=p/B+BT,\ D=B(1+p-BQ)`$, giving $`\operatorname{Var}(u)=(1+p-BQ)(p+B^2T)-1`$. Define
+Put $`T=\sum_{\mathcal B}s_i/(1-Bs_i)`$. Then $`S=p/B+BT,\ D=B(1+p-BQ)`$, giving $`\mathrm{Var}(u)=(1+p-BQ)(p+B^2T)-1`$. Define
 ```math
 G(T)=(1+p-BQ)(p+B^2T)-1
      -(p-BQ)\frac{p(3p-1)}{1+p}.
@@ -249,7 +249,7 @@ It remains to treat $`2/3\lt x\le1,\ y\le2/3`$. First dispose of the part with $
 =-\frac{31955686369}{14129225233830}\lt 0.
 ```
 
-For the other parts, combine the strictly negative group-mean contribution from §5 with the conditional variances. Let $`\sigma=\pi_1`$ and $`V_z^B=(1-\sigma)\operatorname{Var}(z\mid\mathcal B)`$ for $`z=u,v`$. Then $`\operatorname{Var}(z)=V_z^G+V_z^B`$. If $`1+u\le K`$ and $`1+v\ge M\gt 0`$ on $`\mathcal B`$, Taylor's theorem with $`h''(z)=(1+z)^{-2}`$ bounds
+For the other parts, combine the strictly negative group-mean contribution from §5 with the conditional variances. Let $`\sigma=\pi_1`$ and $`V_z^B=(1-\sigma)\mathrm{Var}(z\mid\mathcal B)`$ for $`z=u,v`$. Then $`\mathrm{Var}(z)=V_z^G+V_z^B`$. If $`1+u\le K`$ and $`1+v\ge M\gt 0`$ on $`\mathcal B`$, Taylor's theorem with $`h''(z)=(1+z)^{-2}`$ bounds
 ```math
 H(u)-H_u^G\ge\frac{V_u^B}{2K^2},
 \qquad

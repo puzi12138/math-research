@@ -17,7 +17,7 @@ M_j=A^j\mathbf1,\qquad U=M_2,\qquad W=M_4,\qquad
  N_j=\sum_i w_iM_j(i),\qquad P_i=w_iM_1(i).
 ```
 
-The inner product is $`\langle f,g\rangle_w=\sum_iw_if_ig_i`$. The matrix $`A`$ is self-adjoint and has one positive eigenvalue, while all others are negative with $`0\lt |\theta|\lt 1`$. Indeed, its symmetric form is $`vv^\mathsf T-\operatorname{diag}(w)`$, $`v_i=\sqrt{w_i}`$, which is negative definite on $`v^\perp`$, and $`A^2`$ is positive. Write $`C`$ for the squared norm of the projection of $`\mathbf1`$ on the Perron eigenspace and $`c_\theta`$ for the corresponding quantities on the negative eigenspaces. Then
+The inner product is $`\langle f,g\rangle_w=\sum_iw_if_ig_i`$. The matrix $`A`$ is self-adjoint and has one positive eigenvalue, while all others are negative with $`0\lt |\theta|\lt 1`$. Indeed, its symmetric form is $`vv^\mathsf T-\mathrm{diag}(w)`$, $`v_i=\sqrt{w_i}`$, which is negative definite on $`v^\perp`$, and $`A^2`$ is positive. Write $`C`$ for the squared norm of the projection of $`\mathbf1`$ on the Perron eigenspace and $`c_\theta`$ for the corresponding quantities on the negative eigenspaces. Then
 
 ```math
 N_j=C+(-1)^jB_j,\qquad
@@ -29,7 +29,7 @@ For unequal weights, $`A\mathbf1`$ is nonconstant, so at least one $`c_\theta>0`
 We prove, at unequal weights,
 
 ```math
-\min\left\{\sum_i P_i\,\frac{U_i}{W_i},\
+\min\left\{\sum_i P_i\,\frac{U_i}{W_i},
              \sum_i P_i\,\frac{W_i}{U_i}\right\}\lt C. \tag{1}
 ```
 

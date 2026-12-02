@@ -24,7 +24,7 @@ The left side is the partition function of the tree with two adjacent branching 
 
 ## Path moments and reduced profiles
 
-The matrix $`A`$ is self-adjoint in $`\langle\cdot,\cdot\rangle_w`$. Its symmetric form is $`vv^{\mathsf T}-\operatorname{diag}(w)`$, with $`v_i=\sqrt{w_i}`$, so its Perron eigenvalue is its only nonnegative eigenvalue. Since $`A^2`$ is positive, each negative eigenvalue $`\theta`$ has $`0\lt |\theta|\lt 1`$ in the normalization above. The spectral theorem gives
+The matrix $`A`$ is self-adjoint in $`\langle\cdot,\cdot\rangle_w`$. Its symmetric form is $`vv^{\mathsf T}-\mathrm{diag}(w)`$, with $`v_i=\sqrt{w_i}`$, so its Perron eigenvalue is its only nonnegative eigenvalue. Since $`A^2`$ is positive, each negative eigenvalue $`\theta`$ has $`0\lt |\theta|\lt 1`$ in the normalization above. The spectral theorem gives
 
 ```math
 N_j=C+(-1)^jB_j,\qquad

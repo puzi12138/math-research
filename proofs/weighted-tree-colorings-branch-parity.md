@@ -83,7 +83,7 @@ Both differences in each summand of (3) therefore have nonnegative coefficients 
 
 ## 4. An explicit threshold for long connectors
 
-Let $`W=\operatorname{diag}(w_1,\ldots,w_q)`$ and $`v_i=\sqrt{w_i}`$. The symmetric matrix similar to $`A`$ is
+Let $`W=\mathrm{diag}(w_1,\ldots,w_q)`$ and $`v_i=\sqrt{w_i}`$. The symmetric matrix similar to $`A`$ is
 
 ```math
 S=W^{1/2}AW^{-1/2}=vv^{\mathsf T}-W.

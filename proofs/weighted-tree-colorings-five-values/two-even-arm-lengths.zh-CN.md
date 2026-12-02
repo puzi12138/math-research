@@ -15,7 +15,7 @@ M_j=A^j\mathbf1,\qquad N_j=\sum_iw_iM_j(i)=Z_{P_{j+1}},
 \qquad U=M_2,\qquad W=M_4,\qquad P_i=w_iM_1(i).
 ```
 
-$`M_j(i)`$ 是固定起点颜色为 $`i`$ 时的 $`j`$ 边路径贡献，省略起点权。矩阵 $`A`$ 关于加权内积 $`\langle f,g\rangle_w=\sum_i w_i f_i g_i`$ 自伴。设 $`v_i=\sqrt{w_i}`$，其对称矩阵形式为 $`vv^\mathsf{T}-\operatorname{diag}(w)`$，在 $`v^\perp`$ 上负定。因而 $`A`$ 的其余 $`q-1`$ 个特征值都为负。又因 $`A^2`$ 的元素全为正，Perron–Frobenius 定理给出每个负特征值 $`\theta`$ 都满足 $`0\lt |\theta|\lt 1`$。
+$`M_j(i)`$ 是固定起点颜色为 $`i`$ 时的 $`j`$ 边路径贡献，省略起点权。矩阵 $`A`$ 关于加权内积 $`\langle f,g\rangle_w=\sum_i w_i f_i g_i`$ 自伴。设 $`v_i=\sqrt{w_i}`$，其对称矩阵形式为 $`vv^\mathsf{T}-\mathrm{diag}(w)`$，在 $`v^\perp`$ 上负定。因而 $`A`$ 的其余 $`q-1`$ 个特征值都为负。又因 $`A^2`$ 的元素全为正，Perron–Frobenius 定理给出每个负特征值 $`\theta`$ 都满足 $`0\lt |\theta|\lt 1`$。
 
 设 $`C`$ 为 $`\mathbf1`$ 在 Perron 特征空间上正交投影的加权平方范数，$`c_\theta`$ 为其在负特征值 $`\theta`$ 的特征空间上的相应平方范数。则
 
@@ -30,7 +30,7 @@ N_j=C+(-1)^jB_j,\qquad B_j=\sum_{\theta\lt 0}c_\theta|\theta|^j. \tag{1}
 以下证明，权重不全相等时有
 
 ```math
-\min\left\{\sum_i P_i\frac{U_i}{W_i},\
+\min\left\{\sum_i P_i\frac{U_i}{W_i},
            \sum_i P_i\frac{W_i}{U_i}\right\}\lt C. \tag{2}
 ```
 

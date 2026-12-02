@@ -24,7 +24,7 @@ Z_T\ge Z_{P_n}.
 
 ## 路径矩与树型归约
 
-矩阵 $`A`$ 在 $`\langle\cdot,\cdot\rangle_w`$ 下自伴。其对称形式为 $`vv^{\mathsf T}-\operatorname{diag}(w)`$，其中 $`v_i=\sqrt{w_i}`$。该形式在 $`v^\perp`$ 上为负定，所以 Perron 特征值为唯一非负特征值。由于 $`A^2`$ 各项为正，归一化后各负特征值 $`\theta`$ 都有 $`0\lt |\theta|\lt 1`$。由谱定理，
+矩阵 $`A`$ 在 $`\langle\cdot,\cdot\rangle_w`$ 下自伴。其对称形式为 $`vv^{\mathsf T}-\mathrm{diag}(w)`$，其中 $`v_i=\sqrt{w_i}`$。该形式在 $`v^\perp`$ 上为负定，所以 Perron 特征值为唯一非负特征值。由于 $`A^2`$ 各项为正，归一化后各负特征值 $`\theta`$ 都有 $`0\lt |\theta|\lt 1`$。由谱定理，
 
 ```math
 N_j=C+(-1)^j B_j,\qquad B_j=\sum_{\theta\lt 0}c_\theta|\theta|^j ,

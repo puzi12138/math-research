@@ -23,7 +23,7 @@ $`P`$ 的各行和为一，且 $`i\ne j`$ 时 $`\pi_iP_{ij}=a_i a_j/D`$，故 $`
 
 令 $`Y_i=1+t_i`$、$`\mu=\mathbb E_\pi Y=1/D`$、$`u=Y/\mu-1`$、$`v=Pu`$。$`u,v`$ 在 $`\pi`$ 下的均值都为零。对均值为零的向量 $`z\gt -1`$，写 $`H(z)=\mathbb E_\pi h(z)`$，其中 $`h(s)=s-\log(1+s)`$。
 
-令 $`\eta`$ 为 $`P`$ 的非 Perron 特征值的最大模。$`P`$ 相似于 $`A/\lambda`$，后者的对称表示为 $`(\sqrt{t_it_j})_{ij}-\operatorname{diag}(t_i)`$。该对称矩阵在向量 $`(\sqrt{t_i})_i`$ 的正交补上负定。又因 $`q\ge3`$ 时 $`A^2`$ 所有元素为正，除 $`1`$ 外的特征值全在 $`(-1,0)`$。记 $`\langle\cdot,\cdot\rangle_\pi`$ 为以 $`\pi`$ 加权的内积。
+令 $`\eta`$ 为 $`P`$ 的非 Perron 特征值的最大模。$`P`$ 相似于 $`A/\lambda`$，后者的对称表示为 $`(\sqrt{t_it_j})_{ij}-\mathrm{diag}(t_i)`$。该对称矩阵在向量 $`(\sqrt{t_i})_i`$ 的正交补上负定。又因 $`q\ge3`$ 时 $`A^2`$ 所有元素为正，除 $`1`$ 外的特征值全在 $`(-1,0)`$。记 $`\langle\cdot,\cdot\rangle_\pi`$ 为以 $`\pi`$ 加权的内积。
 
 从任意根按分布 $`\pi`$ 抽取颜色，再按 $`P`$ 给各子点染色，各分支在给定父点时独立。每个顶点 $`v_0`$ 的颜色 $`X_{v_0}`$ 都有边际分布 $`\pi`$。把根概率与所有边的转移概率相乘，得到合法染色 $`\sigma`$ 的概率
 ```math
@@ -49,25 +49,25 @@ D_6=2H(u)+\log(1+\|P^3 u\|_\pi^2).
 由谱界 $`\|P^3u\|_\pi^2\le\eta^4\|v\|_\pi^2`$ 和 $`\log(1+s)\le s`$，以下只需对所设权域证明右侧严格为负。
 ```math
 D_6-5c\ \le\ \mathcal E
-:=-3H(u)+5H(v)+\eta^4\operatorname{Var}_\pi(v)\lt 0 .
+:=-3H(u)+5H(v)+\eta^4\mathrm{Var}_\pi(v)\lt 0 .
 \tag{1}
 ```
 若 $`u\le M`$、$`v\ge-\gamma`$，其中 $`M\ge0`$、$`0\le\gamma\lt 1`$，标量积分 $`h(s)=s^2\int_0^1 z/(1+zs)\,dz`$ 给出
 ```math
-\frac{\mathcal E}{\operatorname{Var}_\pi(u)}
+\frac{\mathcal E}{\mathrm{Var}_\pi(u)}
 \le -\frac3{2(1+2M/3)}
 +\left[5\left(\frac12+\frac{\gamma}{3(1-\gamma)}\right)+\eta^4\right]\alpha,
 \qquad
-\alpha=\frac{\operatorname{Var}_\pi(v)}{\operatorname{Var}_\pi(u)} .
+\alpha=\frac{\mathrm{Var}_\pi(v)}{\mathrm{Var}_\pi(u)} .
 \tag{2}
 ```
 另有以下恒等式，最后一条来自 $`\mathbb E_\pi Y^2=S/D`$。
 ```math
 \begin{aligned}
-1+u_i&=D(1+t_i),\\
-1+v_i&=D(1+t_i)(S-t_i)=D\bigl[S+t_i(\beta-t_i)\bigr],\\
-v_i-v_j&=(\beta-t_i-t_j)(u_i-u_j),\\
-DS&=1+\operatorname{Var}_\pi(u).
+1+u_i&=D(1+t_i),\\[1pt]
+1+v_i&=D(1+t_i)(S-t_i)=D\bigl[S+t_i(\beta-t_i)\bigr],\\[1pt]
+v_i-v_j&=(\beta-t_i-t_j)(u_i-u_j),\\[1pt]
+DS&=1+\mathrm{Var}_\pi(u).
 \end{aligned}
 \tag{3}
 ```
@@ -86,7 +86,7 @@ DS&=1+\operatorname{Var}_\pi(u).
 \tag{4}
 ```
 
-利用 $`\operatorname{Var}_\pi(u)=\sum_{i\lt j}\pi_i\pi_j(u_i-u_j)^2`$，可把 $`\alpha`$ 写成各颜色对的斜率平方 $`(\beta-t_i-t_j)^2`$ 的加权平均。取 $`\mathcal D=\{3,\ldots,q\}`$、$`R=1-p-b`$，记 $`V_A,V_C,V_B`$ 分别为头两色之间、头两色与 $`\mathcal D`$ 之间、$`\mathcal D`$ 内部的方差贡献。计算这些贡献及其比例时可统一用 $`t`$，因为 $`u_i-u_j=D(t_i-t_j)`$。令 $`\Pi_{\mathcal D}=\sum_{i\in\mathcal D}\pi_i`$。$`\mathcal D`$ 的未归一质量介于 $`R(1-R)`$ 和 $`R`$ 之间。把 $`\mathcal D`$ 中各 $`t_i`$ 与 $`y`$ 比较，有
+利用 $`\mathrm{Var}_\pi(u)=\sum_{i\lt j}\pi_i\pi_j(u_i-u_j)^2`$，可把 $`\alpha`$ 写成各颜色对的斜率平方 $`(\beta-t_i-t_j)^2`$ 的加权平均。取 $`\mathcal D=\{3,\ldots,q\}`$、$`R=1-p-b`$，记 $`V_A,V_C,V_B`$ 分别为头两色之间、头两色与 $`\mathcal D`$ 之间、$`\mathcal D`$ 内部的方差贡献。计算这些贡献及其比例时可统一用 $`t`$，因为 $`u_i-u_j=D(t_i-t_j)`$。令 $`\Pi_{\mathcal D}=\sum_{i\in\mathcal D}\pi_i`$。$`\mathcal D`$ 的未归一质量介于 $`R(1-R)`$ 和 $`R`$ 之间。把 $`\mathcal D`$ 中各 $`t_i`$ 与 $`y`$ 比较，有
 ```math
 V_B\le\Pi_{\mathcal D}\sum_{i\in\mathcal D}\pi_i(t_i-y)^2,\qquad
 V_C\ge(1-\Pi_{\mathcal D})\sum_{i\in\mathcal D}\pi_i(t_i-y)^2 .
@@ -208,7 +208,7 @@ U(1-r)\le f,\qquad rU^2\le f/2 .
 =-\frac{31955686369}{14129225233830}\lt 0 .
 ```
 
-对剩余区域，记 $`V_z^B=(1-\pi_1)\operatorname{Var}(z\mid\mathcal B)`$，其中 $`z=u`$ 或 $`z=v`$，于是 $`\operatorname{Var}_\pi(z)=V_z^G+V_z^B`$。若在 $`\mathcal B`$ 上 $`1+u\le K`$、$`1+v\ge M_0\gt 0`$，由 $`h''(s)=(1+s)^{-2}`$ 对组内均值作 Taylor 展开，得
+对剩余区域，记 $`V_z^B=(1-\pi_1)\mathrm{Var}(z\mid\mathcal B)`$，其中 $`z=u`$ 或 $`z=v`$，于是 $`\mathrm{Var}_\pi(z)=V_z^G+V_z^B`$。若在 $`\mathcal B`$ 上 $`1+u\le K`$、$`1+v\ge M_0\gt 0`$，由 $`h''(s)=(1+s)^{-2}`$ 对组内均值作 Taylor 展开，得
 ```math
 H(u)-H_u^G\ge \frac{V_u^B}{2K^2},\qquad
 H(v)-H_v^G\le \frac{V_v^B}{2M_0^2}.
