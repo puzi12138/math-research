@@ -15,8 +15,7 @@ Here binary means that each coefficient is zero or one, and unfair means that so
 Write $`n=\deg B`$, $`q_j=[x^j]B`$, $`c_j=[x^j]C`$, and extend all coefficient sequences by zero. Both factors have coefficients at most one because the other constant term is one. Their leading coefficients are one. In particular $`q_0=q_n=1`$. Since $`P`$ is a monic divisor of the monic integer polynomial $`C`$, its roots and hence $`a,b`$ are algebraic integers. A rational algebraic integer is an integer. We use throughout
 
 ```math
-c_j=q_j+a q_{j-u}+b q_{j-v}+q_{j-w}.
-\tag{1}
+c_j=q_j+a q_{j-u}+b q_{j-v}+q_{j-w}.\qquad (1)
 ```
 
 If $`a=b=1`$, induction in (1) makes $`B`$ binary. Assume at least one inner weight is fractional. Put $`s=w-v`$, $`d=v-u`$, $`T=u+v`$. Reversing both factors means $`q_j^*=q_{n-j}`$ and exchanges $`u,s`$ and $`a,b`$ while preserving $`d`$. Before degree $`u`$ the coefficients $`q_j`$ are integral. After degree $`n-s`$ they are integral by reversal. At degree $`w`$, the contribution $`q_0=1`$ gives $`q_w=q_{w-u}=q_s=0`$.
@@ -24,8 +23,7 @@ If $`a=b=1`$, induction in (1) makes $`B`$ binary. Assume at least one inner wei
 The equations at $`u,v`$ give $`q_u=1-a`$, $`q_v\le1-b`$. For $`h=a q_v+bq_u`$ we have $`h\le1-ab-(1-a)(1-b)\lt1`$. If $`h=0`$ then $`q_u=q_v=0`$, so $`a=1`$. The recurrence is integral below $`v`$ and $`1=c_v=b+q_d`$ forces $`b=1`$. Thus $`0\lt h\lt1`$. The term $`q_{T-w}`$ is integral since $`T-w=u-s\lt u`$. Degree $`T`$ forces it to vanish. In particular $`u\ne s`$, since otherwise $`q_{T-w}=q_0`$. Degrees $`T`$ and $`w+T`$ now give
 
 ```math
-q_T=1-h\in(0,1),\qquad h=q_{w+T}+a q_{w+v}+b q_{w+u}.
-\tag{2}
+q_T=1-h\in(0,1),\qquad h=q_{w+T}+a q_{w+v}+b q_{w+u}.\qquad (2)
 ```
 
 We need $`n\gt w+u+s`$. If $`n\lt w+u+s`$, the three cofactor entries on the right of (2) are integral, and $`q_{w+T}=0`$. If $`q_{w+u}=1`$, (1) at $`w+u`$ gives $`q_u=0`$ and $`a=1`$. Then $`b\lt1`$, $`q_v=1-b`$ by integrality below $`v`$, and (2) gives $`q_{w+v}=0`$ and $`h=b`$. But $`h=q_v=1-b`$ would give $`b=1/2`$. Hence $`q_{w+u}=0`$ and $`q_{w+v}=1`$. Equation (1) at $`w+v`$ gives $`q_v=0`$, so $`a=h=b(1-a)\lt b`$. Reversal gives $`b\lt a`$.
@@ -35,8 +33,7 @@ If $`n=w+u+s`$, then $`q_{w+u}=q_s^*=1-b`$. Degree $`n`$ gives $`q_{n-w}=q_{u+s}
 Set $`T^*=2w-T=2s+d`$, $`J=n-T^*`$, and $`K=n-s`$. By (2) in both directions, $`q_T,q_J\in(0,1)`$. The strict span inequality implies
 
 ```math
-u\lt2u\lt\min(T,J)\le\max(T,J)\lt n-2s\lt K\lt n.
-\tag{3}
+u\lt2u\lt\min(T,J)\le\max(T,J)\lt n-2s\lt K\lt n.\qquad (3)
 ```
 
 Suppose henceforth that $`B`$ has at most seven positive coefficients, leaving at most five interior positions.
@@ -46,8 +43,7 @@ Suppose henceforth that $`B`$ has at most seven positive coefficients, leaving a
 After reversal take $`a=1`$, $`b=t\in(0,1)`$. Write $`\ell=1-t`$ and $`p=1-t+t^2`$. Integrality below $`v`$ gives $`q_v=\ell`$ as its first fractional coefficient. We have $`q_T=t`$ and $`q_K=\ell`$. For the reverse factor $`1+t x^s+x^{s+d}+x^w`$, saturation at $`s+d`$ gives $`q^*_{s+d}=0`$. The reverse of (2) gives $`q_J=t`$. Hence $`J\gt v`$, since equality would force $`t=\ell=1/2`$. At reverse degree $`2s`$, the two unit-shifted entries have indices $`s-d,s-d-u\lt s`$. They are integers and must vanish alongside the positive contribution $`t\ell`$. Thus
 
 ```math
-q^*_{2s}=p\gt\max(t,\ell),\qquad d\ne s,\quad d+u\ne s .
-\tag{4}
+q^*_{2s}=p\gt\max(t,\ell),\qquad d\ne s,\quad d+u\ne s .\qquad (4)
 ```
 
 If $`n\ne2w`$, then $`T\ne J`$ and the five interior positions $`v,T,J,K,n-2s`$ exhaust the budget. In the reverse sequence only $`0,s`$ occur below $`2s`$. At reverse degree $`3s`$ the two unit-shifted indices $`2s-d,2s-d-u`$ cannot hit zero alongside $`t p\gt0`$, or $`s`$ by (4). Thus $`q^*_{3s}=1-tp`$. Its value lies strictly between $`\ell`$ and $`p`$ and hence must be $`t`$. This gives $`t^3-t^2+2t-1=0`$. The cubic has no rational root, so $`1,t,t^2`$ are linearly independent over $`\mathbb Q`$. At degree $`4s`$ the term $`t q^*_{3s}=t^2`$ has positive $`t^2`$ coefficient, while the other entries belong to $`\{0,1,t,\ell,p\}`$ and have nonnegative $`t^2`$ coefficient. Their sum cannot be the integer $`c^*_{4s}`$.
@@ -65,8 +61,7 @@ Again inspect the two unit-shifted indices at reverse degree $`3s`$. Besides $`0
 At $`2u`$, the term $`a(1-a)\gt0`$ forces the integral entry $`q_{2u-w}`$ to vanish. Equation (1) becomes
 
 ```math
-q_{2u}=1-a+a^2-bI,\qquad I=q_{u-d}\in\{0,1\}.
-\tag{5}
+q_{2u}=1-a+a^2-bI,\qquad I=q_{u-d}\in\{0,1\}.\qquad (5)
 ```
 
 Any positive $`q_{2u}`$ is fractional. If it is zero, $`I=1`$ and $`b=1-a+a^2\gt a`$. Reversal gives $`a\gt b`$ if $`q^*_{2s}=0`$, so these two entries cannot both vanish.
