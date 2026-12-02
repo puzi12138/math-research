@@ -97,3 +97,94 @@ W\ll_K t^{-4}|tX|\ll_K n^{4/3},
 ```
 
 The unique parameter vectors of the $`m\ge n/4`$ points of $`X`$ form a four-dimensional integer cap. Indeed, three collinear parameter points would have collinear images under the progression's linear map, while properness keeps the images distinct. Their coordinate box has side $`O_K(n^{1/3})`$. For every sufficiently large $`L`$, choose $`n=\lfloor(L/B)^3\rfloor`$ with a sufficiently large constant $`B=B(K)`$. The parameter box fits in the $`L`$-box and gives $`C_4(L)\gg_K L^3`$, proving assertion 2.
+
+## 4. Equivalence of the growth exponents
+
+Write $`h_n=\lfloor n^{1/10}\rfloor`$, $`M_n=M(n,h_n)`$, and $`e=26/15`$. Here $`M_n`$ is the minimum number of distinct sums of exactly $`h_n`$ different points of $`P`$, over all planar $`n`$-point sets $`P`$ with no three collinear. As in Section 3, $`C_4(L)`$ is the largest size of a subset of $`\{0,\ldots,L-1\}^4`$ with no three points on a real affine line.
+
+**Theorem.** The following limits, taken over all positive integer scales, are equivalent.
+
+```math
+\lim_{n\to\infty}\frac{\log M_n}{\log n}=\frac{26}{15}
+\quad\Longleftrightarrow\quad
+\lim_{L\to\infty}\frac{\log C_4(L)}{\log L}=3.
+```
+
+**From a lattice cap to a fixed layer.** Suppose the limit on the right equals $`3`$. Fix $`\varepsilon>0`$ and take $`L=\lceil n^{1/3+\varepsilon}\rceil`$. Choose $`\delta>0`$ so that $`(1/3+\varepsilon)(3-\delta)>1`$. For all sufficiently large $`n`$, the box contains a cap of size $`C_4(L)\ge L^{3-\delta}\ge n`$. Select $`n`$ of its points and project linearly to the plane. For each triple, its two independent difference vectors have independent images for some projection. Their projected determinant is therefore a nonzero polynomial in the projection coefficients. A single choice outside the finitely many zero sets preserves every triple.
+
+Each coordinate of an $`h_n`$-point sum before projection takes at most $`h_n(L-1)+1`$ integer values. Projection can only decrease the number of distinct sums. Thus
+
+```math
+M_n\le \bigl(h_n(L-1)+1\bigr)^4
+    \ll_\varepsilon n^{26/15+4\varepsilon}.
+```
+
+Letting $`\varepsilon`$ decrease to zero and using $`M_n\gg n^{26/15}`$ from Section 2 gives the limit on the left.
+
+**From a fixed layer to a lattice cap.** Suppose $`M_n=n^{e+o(1)}`$ and choose a minimizing set $`P`$ for each sufficiently large $`n`$. Put $`h=h_n`$, $`s=\lfloor h/2\rfloor`$, and choose $`P_0\subset P`$ of size $`\lfloor n/2\rfloor`$. The bound of Section 2 applied to $`S_0=\Sigma_s(P_0)`$ gives $`|S_0|\ge a n^e`$ for an absolute $`a>0`$, since $`s`$ and $`|P_0|`$ are within constant factors of $`h`$ and $`n`$.
+
+Start with $`S=S_0`$ and put $`D=100\log n`$, using the natural logarithm. Choose unused pairs $`a',b'`$ outside $`P_0`$ whenever $`d_S(a'-b')>(D/h)|S|`$, where $`d_S(x)=|(S+x)\setminus S|`$. Replace $`S`$ by $`(S+a')\cup(S+b')`$ and remove both candidates. After $`\ell\le s`$ steps, each sum uses $`s`$ seed points and one point from each pair. At least $`n/4\ge h`$ points remain available, so a fixed choice of $`h-s-\ell`$ of them translates $`S`$ into $`\Sigma_h(P)`$. In particular, $`|S|\le M_n`$ at every step.
+
+Since $`D/h\to0`$ and $`s\ge h/3`$, completing $`s`$ steps would multiply the seed size by at least
+
+```math
+(1+D/h)^s\ge \exp(D/6)=n^{100/6}.
+```
+
+Here $`\log(1+D/h)\ge D/(2h)`$ for large $`n`$. This would give $`|S|\ge a n^{e+100/6}>M_n`$. The process therefore stops early. Let $`E`$ be the unused pool, $`m=|E|\ge n/4`$, and $`X=E-p_0`$ for any $`p_0\in E`$. Put $`t=\lfloor h/(2D)\rfloor=n^{1/10+o(1)}`$, which is at least two for large $`n`$. At stopping, $`d_S(x)\le(D/h)|S|`$ for every $`x\in X`$. By subadditivity of $`d_S`$, each $`y\in tX`$ has $`|S\cap(S+y)|\ge |S|/2`$. Summing over these differences counts at most $`|S|^2`$ ordered pairs. Hence
+
+```math
+|tX|\le 2|S|\le 2M_n=n^{e+o(1)},
+\qquad t^8m=n^{9/5+o(1)}.
+```
+
+Thus $`|tX|\le t^8m`$ for all sufficiently large $`n`$. The long-range inverse theorem applies with exponent eight because $`0\in X\subset\mathbb R^2`$ and the additive group is torsion-free. It puts $`X`$ in a proper generalized arithmetic progression of bounded rank $`r`$ and size $`W\ll t^{-r}|tX|`$. After deleting coordinates of length one, $`r\ge2`$ because $`X`$ spans the plane. Each parameter fiber parallel to the $`i`$th coordinate maps to a line containing at most two points of $`X`$. With coordinate lengths $`W_i`$, this gives $`m\le 2W/W_i`$ and $`W\ge(m/2)^{r/(r-1)}`$. [Nguyen–Vu, Theorem 3.2](https://arxiv.org/html/1004.3967#S3)
+
+For $`2\le r\le7`$, we consequently have $`|tX|\gg t^r m^{r/(r-1)}`$. For $`r\ge8`$, we have $`|tX|\gg t^8m`$ since $`W\ge m`$. In order of ranks $`2,3,4,5,6,7,\ge8`$, these give lower bounds of the form $`n^{\alpha+o(1)}`$ with
+
+```math
+\alpha=\frac{11}{5},\quad\frac95,\quad\frac{26}{15},\quad
+       \frac74,\quad\frac95,\quad\frac{28}{15},\quad\frac95,
+```
+
+respectively. For each rank other than four the exponent exceeds $`e`$ by at least $`1/60`$. Thus $`r=4`$, even with the subpower error in $`|tX|`$. It follows that
+
+```math
+W\ll t^{-4}|tX|\le n^{4/3+o(1)},\qquad
+\max_i W_i\le 2W/m\le n^{1/3+o(1)}.
+```
+
+The $`m`$ parameter points above $`X`$ form a four-dimensional integer cap. Three collinear parameters would have collinear images under the real affine parameter map, and properness makes those images distinct. Translate the parameters so that each coordinate starts at zero. Given $`0<\varepsilon<1`$, take $`n=\lfloor L^{3-\varepsilon}\rfloor`$ for each sufficiently large $`L`$. The longest side is at most $`n^{1/3+o(1)}\le L`$, since $`(3-\varepsilon)/3<1`$. We obtain $`C_4(L)\ge n/4\gg L^{3-\varepsilon}`$. The axis-parallel fiber bound $`C_4(L)\le 2L^3`$ now gives the limit on the right.
+
+**Complementary layers and three-dimensional vectors.** Taking a complement sends a sum $`z`$ to $`\sum_{p\in P}p-z`$, so the same theorem holds for $`j=n-h_n`$. It also holds for $`n`$ vectors in $`\mathbb R^3`$ of which any three are linearly independent. Their endpoints have no affinely collinear triple, and a generic linear projection to the plane preserves this property while only decreasing the number of sums. Conversely, lifting a planar point $`p`$ to $`(p,1)`$ gives linear independence of every triple, and the last coordinate of each $`j`$-point sum is $`j`$. These operations give equality of the two minima for each fixed size.
+
+## 5. How many points can a modular quadratic graph retain?
+
+For an odd prime $`p`$, let $`[z]_p`$ denote the representative of $`z\in\mathbb F_p`$ in $`\{0,\ldots,p-1\}`$. For any homogeneous ternary quadratic form $`Q`$ over $`\mathbb F_p`$, form the integer point set
+
+```math
+\Gamma_Q=
+\{([x_1]_p,[x_2]_p,[x_3]_p,[Q(x)]_p):x\in\mathbb F_p^3\}.
+```
+
+**Proposition.** Every subset $`A\subset\Gamma_Q`$ with no three points on a real affine line satisfies $`|A|\ll p^{11/4}`$, with an absolute implied constant. This also covers degenerate $`Q`$. Thus the fraction of the $`p^3`$ graph points that can be retained is $`O(p^{-1/4})`$.
+
+**Lemma.** Let $`p`$ be prime and let $`\ell`$ be a full affine line in $`\mathbb F_p^d`$, where $`d\ge1`$ is fixed. Among its standard integer representatives, every subset with no three real collinear points has size $`O_d(p^{1-1/d})`$.
+
+**Proof.** Write the line as $`a+tv`$, with $`v\ne0`$ and $`t\in\mathbb F_p`$. Set $`k=\lfloor(p-1)^{1/d}\rfloor`$. Dividing each interval $`[0,p)`$ into $`k`$ equal half-open intervals gives $`k^d<p`$ boxes. Two of the $`p`$ representatives lie in the same box. Their parameter difference is some $`s\ne0`$, and their integer difference $`u\ne0`$ satisfies $`u\equiv sv\pmod p`$ coordinatewise and $`|u_i|<p/k`$ for every $`i`$.
+
+Traverse the parameters by repeatedly adding $`s`$. They form one cycle of length $`p`$. Each step adds $`u`$ in integer coordinates except where a coordinate must be adjusted by $`p`$ to return to the standard interval. For $`u_i\ne0`$ the $`i`$th coordinate visits every residue. Exactly $`u_i`$ starting residues cross the upper boundary when $`u_i>0`$, and exactly $`-u_i`$ cross the lower boundary when $`u_i<0`$. A coordinate with $`u_i=0`$ never crosses a boundary.
+
+Delete every edge of the cycle that crosses a boundary in any coordinate. The number $`B`$ of deleted edges satisfies $`1\le B\le\sum_i|u_i|`$. Indeed, an unbroken integer cycle would have total displacement $`pu\ne0`$. The remaining vertices form $`B`$ paths, including isolated vertices, each with constant integer step $`u`$. A real cap meets each path in at most two points. Its size on the full line is therefore at most $`2B<2dp/k\ll_d p^{1-1/d}`$.
+
+**Proof of the proposition.** We first find $`v\ne0`$ with $`Q(v)=0`$. Write $`B_Q(x,y)=Q(x+y)-Q(x)-Q(y)`$. If $`Q`$ is degenerate, take a nonzero vector in the radical of $`B_Q`$ and use $`2Q(v)=B_Q(v,v)=0`$. Otherwise diagonalize over $`\mathbb F_p`$, obtaining $`aX^2+bY^2+cZ^2`$ with $`abc\ne0`$. Both sets $`\{aX^2:X\in\mathbb F_p\}`$ and $`\{-c-bY^2:Y\in\mathbb F_p\}`$ have size $`(p+1)/2`$, so they meet. Taking $`Z=1`$ gives a nonzero zero of the form, hence an isotropic direction $`v`$ in the original coordinates.
+
+Partition $`\mathbb F_p^3`$ into its $`p^2`$ affine lines parallel to $`v`$. On each such line,
+
+```math
+Q(x+tv)=Q(x)+tB_Q(x,v)+t^2Q(v)=Q(x)+tB_Q(x,v).
+```
+
+The graph above each base line is a full affine line in $`\mathbb F_p^4`$. Their standard representatives partition $`\Gamma_Q`$. The lemma in dimension four gives $`O(p^{3/4})`$ retained points on each line, hence $`|A|\ll p^2p^{3/4}=p^{11/4}`$.
+
+For unrestricted real caps in four-dimensional integer boxes, the strictly convex surface construction gives $`C_4(L)\gg L^{12/5}`$, and coordinate lines give $`C_4(L)\le2L^3`$. Determining the growth of $`C_4(L)`$ within this range remains open. The unconditional tenth-root bounds are $`n^{26/15}\ll M_n\ll n^{9/5}`$. [Ghosal–Goenka–Keevash, Section 5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7)
