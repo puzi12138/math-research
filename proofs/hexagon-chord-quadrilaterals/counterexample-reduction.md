@@ -1,10 +1,12 @@
-# A five-dimensional reduction for a possible hexagon counterexample
+# A four-dimensional reduction for a possible hexagon counterexample
 
-**English** · [简体中文](counterexample-reduction.zh-CN.md) · [Local maximum at the affine-regular hexagon](local-maximum.md) · [Topics](../../README.md)
+**English** · [简体中文](counterexample-reduction.zh-CN.md) · [Local maximum at the affine-regular hexagon](local-maximum.md) · [Five-dimensional version](https://github.com/puzi12138/math-research/blob/54b953dcbb09446bc4984c4e5ff8ff6471e0ab19/proofs/hexagon-chord-quadrilaterals/counterexample-reduction.md) · [Topics](../../README.md)
 
 Let $`P`$ be a convex hexagon with exactly six extreme points. A chord joins two of its vertices. Write $`q_{\mathrm{ch}}(P)`$ for the least area of a convex polygon containing $`P`$ with at most four sides, each parallel to a chord of $`P`$. The ratio $`R(P)=q_{\mathrm{ch}}(P)/|P|`$ is affine invariant. Vígh’s chord conjecture predicts $`R(P)\lt\kappa=3/\sqrt5`$ for every such hexagon. [Vígh, Definition 2.1 and Conjecture 2.2](https://arxiv.org/html/2610.08168v1#S2)
 
-**Theorem.** If a hexagon satisfies $`R(P)\ge\kappa`$, then a hexagon maximizing $`R`$ among all six-vertex hexagons exists. One such maximizer has at least one of the following properties.
+**Four-dimensional reduction.** Normalize three ordered vertices, leaving six real coordinates. If any hexagon satisfies $`R(P)\ge\kappa`$, some hexagon attaining the global maximum of $`R`$ lies in the common zero set of two coprime real polynomials of degrees at most $`18`$ and $`36`$, respectively. The polynomials come from a finite list determined by the chord and contact labels. Thus it suffices to test a finite union of sets of dimension at most four. The strict bound on that union remains open.
+
+**Five-dimensional reduction.** If a hexagon satisfies $`R(P)\ge\kappa`$, then a hexagon maximizing $`R`$ among all six-vertex hexagons exists. One such maximizer has at least one of the following properties.
 
 1. Two distinct unoriented chords are parallel.
 2. Two optimal circumscribed quadrilateral candidates have the same area at the maximizer, and their rational area functions are distinct on a neighborhood of it.
@@ -83,3 +85,46 @@ Normalize three ordered vertices of $`P`$ to the reference triangle. The other t
 For a support parallel to $`d`$ through vertex $`P_k`$, the line equation is $`\det(d,X)=\det(d,P_k)`$. Its coefficients on $`X`$ have degree at most one and its right-hand side degree at most two. Each consecutive line intersection therefore has coordinate numerators of degree at most three and a determinant denominator of degree at most two. Use the product of the four determinants as the common denominator in the signed area formula. Each summand uses two intersections, so its numerator has degree at most $`3+3+2+2=10`$. The denominator has degree at most eight. Equating two such areas and clearing denominators gives degree at most $`10+8=18`$.
 
 The nonidentity condition ensures a nonzero polynomial after normalization. Indeed, undoing the affine normalization scales both areas by the same determinant factor. There are finitely many choices of source chords, contact vertices and cyclic orders. Each resulting nonzero polynomial has real zero set of dimension at most five in this six-dimensional chart.
+
+## Finding a second independent polynomial
+
+Fix the chart that sends the first three cyclically labeled vertices to the reference triangle and call the remaining coordinates $`z\in\mathbb R^6`$. Let $`\mathcal M`$ be the set in this chart of all global maximizers, assuming a counterexample exists. This set is compact. In the normalization by a largest vertex triangle, maximizers form a compact set by the boundary argument. The first three labeled vertices stay noncollinear throughout that set, so the absolute determinant defining the change to the fixed chart has a positive minimum. The change of normalization is continuous on this compact set.
+
+**A finite list of hypersurfaces.** Include the parallelism determinants for every pair of distinct chords. For every choice of four oriented source chords, contact vertices and cyclic order, write the signed area $`A=N_0/D_0`$ using consecutive line intersections. Use the order giving positive area for a feasible candidate, allowing both orders in the list. Omit expressions with an identically zero denominator. Include the numerator obtained by clearing the denominators of every pairwise area difference. Discard zero polynomials and constants, factor over $`\mathbb R`$, and keep one representative of each irreducible factor up to a constant multiple. The resulting finite set $`\mathcal H`$ has degrees at most $`18`$ by the preceding calculation. A label need only describe an actual optimal quadrilateral at the point where we use its area. The five-dimensional reduction ensures that
+
+```math
+\mathcal E=\mathcal M\cap\bigcup_{H\in\mathcal H}\{z:H(z)=0\}
+\ne\varnothing .
+```
+
+Choose one nonzero rational vector $`u\in\mathbb Q^6`$ that is parallel to none of the normals of the linear factors in $`\mathcal H`$. This excludes finitely many lines. Maximize $`u\cdot z`$ on the compact set $`\mathcal E`$, and denote a maximizing point by $`z_*`$. It is still a global maximizer of the original area ratio.
+
+If two different factors vanish there, these factors give the required coprime pair. If $`H(z_*)=0`$ and $`\nabla H(z_*)=0`$, choose any partial derivative of $`H`$ that is a nonzero polynomial. It vanishes at $`z_*`$ and has lower degree than the irreducible $`H`$, so the pair is again coprime.
+
+**A smooth point on just one hypersurface.** Suppose exactly one factor $`H`$ vanishes at $`z_*`$ and $`\nabla H(z_*)\ne0`$. Take a small connected smooth patch $`\Sigma`$ of $`H=0`$ around $`z_*`$ in the open chart of genuine hexagons, avoiding all other factors. For a fixed oriented chord $`d`$, the difference of the normal projections of two vertices has the sign of $`\det(d,P_i-P_j)`$, up to the chosen orientation. This polynomial either vanishes identically, vanishes throughout $`\Sigma`$ because it has factor $`H`$, or has constant nonzero sign there. Thus all contacts and all ties in the support values persist along the patch. The parallelisms among the finitely many directions persist in the same way.
+
+At $`z_*`$ each optimal quadrilateral has four effective sides. For every one of its admissible labels the consecutive line intersections remain nonsingular nearby, the four side lengths remain positive, and nonincident inequalities at its corners remain strict. The compactness argument above shows that only labels already optimal at $`z_*`$ can supply minimizers sufficiently nearby. Keep all such labels, including different sources for one geometric side when chords are parallel. Their area functions have nonzero denominators at $`z_*`$. Their order on a sufficiently small $`\Sigma`$ is fixed, since all the nonidentical comparisons were included in the factor list. One fixed candidate therefore gives the optimum throughout $`\Sigma`$.
+
+The signed polygon area $`S(z)=|P_z|`$ has degree at most two on the oriented chart. Put $`N=N_0`$ and $`D=D_0 S`$, so $`D(z_*)\ne0`$. The optimal ratio on $`\Sigma`$ now satisfies
+
+```math
+R(P_z)=\frac{N(z)}{D(z)},\qquad \deg N,\deg D\le10.
+```
+
+**Tangential stationarity.** Write $`H_i=\partial_iH`$ and $`B_i=D\,\partial_iN-N\,\partial_iD`$, so that the gradient of $`N/D`$ has components $`B_i/D^2`$. For $`1\le i\lt j\le6`$ set
+
+```math
+M_{ij}=H_i B_j-H_j B_i.
+```
+
+The ratio is maximal at the interior point $`z_*`$ of $`\Sigma`$. Its tangential derivatives vanish, so every $`M_{ij}(z_*)=0`$. We have $`\deg B_i\le19`$ and $`\deg M_{ij}\le17+19=36`$. If $`H`$ does not divide some $`M_{ij}`$, irreducibility gives a coprime pair $`H,M_{ij}`$ of the stated degrees.
+
+It remains possible that $`H`$ divides every $`M_{ij}`$, including those that are identically zero. Then the tangential derivatives vanish everywhere on $`\Sigma`$. Shrinking the patch if necessary, $`D`$ stays nonzero and $`\nabla H`$ stays nonzero, so $`R`$ is constant on the connected patch. Every point there attains the same global maximum and lies in $`\mathcal E`$. Our choice of $`z_*`$ now makes $`u\cdot z`$ stationary along $`\Sigma`$. Thus
+
+```math
+K_{ij}(z_*)=0,\qquad K_{ij}=H_i u_j-H_j u_i .
+```
+
+At least one $`K_{ij}`$ is a nonzero polynomial. Otherwise the gradient of $`H`$ would be parallel to $`u`$ everywhere, and every directional derivative perpendicular to $`u`$ would vanish identically. In coordinates adapted to $`u`$ this gives $`H(z)=h(u\cdot z)`$ for a univariate polynomial $`h`$. Since $`H`$ is irreducible and has a real zero, $`h`$ must be linear. Its normal would then be parallel to $`u`$, excluded by construction. A nonzero $`K_{ij}`$ has degree less than $`\deg H`$ and is coprime to $`H`$. A nonzero constant could not vanish at $`z_*`$.
+
+**Dimension.** All the choices of factors, rational functions and minors above give a finite list of pairs. To see the dimension bound directly, let $`f,g`$ be any such coprime pair. Make a real linear change of coordinates so that both leading homogeneous parts are nonzero in the last coordinate direction. In coordinates $`(y,t)\in\mathbb R^5\times\mathbb R`$, each polynomial then has a nonzero constant leading coefficient in $`t`$. By Gauss’s lemma they are coprime over the field $`\mathbb R(y)`$. Clearing denominators in a Bézout identity gives a nonzero polynomial $`a(y)`$ in the ideal generated by $`f,g`$. Hence every common real zero projects into $`a(y)=0`$, a set of dimension at most four. Over each $`y`$ the roots in $`t`$ are finite. More explicitly, on the subset where a root of $`f`$ has multiplicity $`m`$, the equation $`\partial_t^{m-1}f=0`$ has nonzero $`t`$-derivative, so this subset lies locally in a smooth graph over $`y`$. The finitely many multiplicities cannot increase the dimension. This proves the four-dimensional reduction.

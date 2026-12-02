@@ -58,9 +58,9 @@ Eight diagonal directions give a lower-bound coefficient of $`15\cdot2^{5/3}/16`
 <details>
 <summary><strong>Circumscribed quadrilateral area for convex hexagons</strong> · Partially proved</summary>
 
-The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3`$ at the affine-regular hexagon. The same sharp bound holds for two pairs of parallel sides. If the open general conjecture fails, some maximizer lies on one of finitely many algebraic sets of dimension at most five.
+The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3`$ at the affine-regular hexagon. The same sharp bound holds for two pairs of parallel sides. If the open general conjecture fails, some maximizer lies on one of finitely many algebraic sets of dimension at most four.
 
-[Five-dimensional reduction](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.md) · [Local maximum and threefold symmetry](proofs/hexagon-chord-quadrilaterals/local-maximum.md) · [Linear stability](proofs/hexagon-chord-quadrilaterals/linear-stability.md) · [Parallel sides and alternating supports](proofs/hexagon-chord-quadrilaterals/parallel-sides.md) · [Original conjecture](https://arxiv.org/html/2610.08168v1#S2)
+[Four-dimensional reduction](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.md) · [Local maximum and threefold symmetry](proofs/hexagon-chord-quadrilaterals/local-maximum.md) · [Linear stability](proofs/hexagon-chord-quadrilaterals/linear-stability.md) · [Parallel sides and alternating supports](proofs/hexagon-chord-quadrilaterals/parallel-sides.md) · [Original conjecture](https://arxiv.org/html/2610.08168v1#S2)
 
 </details>
 

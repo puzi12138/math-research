@@ -58,9 +58,9 @@
 <details>
 <summary><strong>凸六边形的外接四边形面积</strong> · 部分已证明 · Partially proved</summary>
 
-最小外接弦四边形面积与六边形面积之比在仿射正六边形处取得严格局部极大值 $`4/3`$。有两对平行边时也有这一锐上界。一般猜想仍开放。若有反例，则在有限个至多五维的代数集合上可找到达到全局最大比的反例。
+最小外接弦四边形面积与六边形面积之比在仿射正六边形处取得严格局部极大值 $`4/3`$。有两对平行边时也有这一锐上界。一般猜想仍开放。若有反例，则在有限个至多四维的代数集合上可找到达到全局最大比的反例。
 
-[反例的五维归约](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.zh-CN.md) · [局部极大性与三阶对称](proofs/hexagon-chord-quadrilaterals/local-maximum.zh-CN.md) · [双边线性估计](proofs/hexagon-chord-quadrilaterals/linear-stability.zh-CN.md) · [平行边与交替支撑](proofs/hexagon-chord-quadrilaterals/parallel-sides.zh-CN.md) · [原猜想](https://arxiv.org/html/2610.08168v1#S2)
+[反例的四维归约](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.zh-CN.md) · [局部极大性与三阶对称](proofs/hexagon-chord-quadrilaterals/local-maximum.zh-CN.md) · [双边线性估计](proofs/hexagon-chord-quadrilaterals/linear-stability.zh-CN.md) · [平行边与交替支撑](proofs/hexagon-chord-quadrilaterals/parallel-sides.zh-CN.md) · [原猜想](https://arxiv.org/html/2610.08168v1#S2)
 
 </details>
 
