@@ -55,7 +55,7 @@ $$
 \prod_{v\in V(T)}p_{\sigma(v)}^{\,2-\deg_T(v)},
 $$
 
-and the exponents of $`p`$ sum to $`-2`$.
+and the exponents $`2-\deg_T(v)`$ sum to $`2`$. Taking the reciprocal factor in (2) gives exponents $`\deg_T(v)-2`$ with sum $`-2`$.
 
 Define
 

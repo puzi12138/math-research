@@ -31,9 +31,9 @@
 <details>
 <summary><strong>加权树染色</strong> · 部分已证明 · Partially proved</summary>
 
-路径何时使合法染色总权重最小？已有一个仅依赖色权的充分条件，适用于所有树。若色权至多取五个不同值，至多有两个分叉点的树也都满足比较。
+对每个固定颜色数，路径是否在所有正实色权和所有树阶上使合法染色总权重最小，可以作有限判定。任何反例都少于 $`10^{82}`$ 片叶，有限枚举尚未执行。前两大色权以外的总权重足够小时，路径在每个树阶都是唯一极小树。
 
-[课题导读](proofs/weighted-tree-colorings.zh-CN.md) · [任意树的色权条件](proofs/weighted-tree-colorings-perron.zh-CN.md) · [五种不同权值](proofs/weighted-tree-colorings-five-values.zh-CN.md)
+[课题导读](proofs/weighted-tree-colorings.zh-CN.md) · [有限判定与叶数界](proofs/weighted-tree-colorings-finite-decision.zh-CN.md) · [近两色定理](proofs/weighted-tree-colorings-two-color-boundary.zh-CN.md) · [主导色绝对阈值](proofs/weighted-tree-colorings-dominant-color.zh-CN.md) · [Perron 色权条件](proofs/weighted-tree-colorings-perron.zh-CN.md) · [五种不同权值](proofs/weighted-tree-colorings-five-values.zh-CN.md)
 
 </details>
 

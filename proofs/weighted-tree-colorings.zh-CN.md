@@ -6,6 +6,10 @@
 
 ## 哪些树已经可以判定？
 
+**至少有 $`10^{82}`$ 片叶的树。** 对任意 $`q\ge3`$ 和任意不全相等的正色权，每棵这样的树的配分函数都严格大于同阶路径。若固定色权恰取 $`s`$ 个不同值，而且存在违反极小性或严格极小性的树，那么相应的最小阶反例至多有 $`1+(s-1)(2\cdot10^{82}-3)`$ 个顶点。于是对每个固定颜色数 $`q`$，通过有限树表和实闭域量词消去可以分别判定这两个全称命题。有限枚举尚未执行。[叶数界与有限判定的证明](weighted-tree-colorings-finite-decision.zh-CN.md)
+
+**另有两类色权覆盖所有树。** 将色权排为 $`w_1\ge\cdots\ge w_q>0`$。若 $`\sum_{i\ge3}w_i\le10^{-67}w_2`$，或 $`w_1\ge10^{20}\sum_{i\ge2}w_i`$，则路径在每个树阶都是唯一极小树。这两个充分条件均与颜色数无关。[近两色定理](weighted-tree-colorings-two-color-boundary.zh-CN.md) · [主导色绝对阈值与长路径段的证明](weighted-tree-colorings-dominant-color.zh-CN.md) · [短树的计数估计](weighted-tree-colorings-dominant-color-defects.zh-CN.md)
+
 - **只看色权，覆盖任意树。** 设 $`X=\max_i w_i`$。只要 $`\sum_i w_i/(X+w_i)\ge 1`$，路径就在每个树阶取最小值。例如色权为 10、5、2 时，三项分别为二分之一、三分之一和六分之一，恰好达到边界。任何反例都必须有唯一的最大色权，该权值严格超过其余色权之和，而且上述和式严格小于一。[全树定理及证明](weighted-tree-colorings-perron.zh-CN.md)
 - **只看树形，允许任意正色权。** 若树中度数至少为三的顶点都在同一二分部，即任意两个分叉点间的距离均为偶数，则路径取最小值。分叉点可有任意多个。[同一二分部定理](weighted-tree-colorings-branch-parity.zh-CN.md)
 - **至多两个分叉点。** 若所有颜色的权重至多取五个不同值，路径取最小值。每个权值的重数、分叉点度数、它们之间的距离和外臂长度均可任取。[五权值定理](weighted-tree-colorings-five-values.zh-CN.md)
