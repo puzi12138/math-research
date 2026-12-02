@@ -106,7 +106,7 @@ N_v\ll\prod_{i=1}^4\max\{1,\mu_i/q\}.
 **(6)**
 
 ```math
-\limsup_{\substack{p\to\infty\\p\ \mathrm{prime}}}
+\limsup_{p\to\infty,\ p\ \mathrm{prime}}
 \frac{\log G_p(a_p,D_p)}{\log p}
 =2+\frac{\sigma}{4}.
 ```

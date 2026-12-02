@@ -106,7 +106,7 @@ Fix $`c_0>0`$ and, for each sufficiently large prime $`p`$, choose any $`D_p`$ w
 **(6)**
 
 ```math
-\limsup_{\substack{p\to\infty\\p\ \mathrm{prime}}}
+\limsup_{p\to\infty,\ p\ \mathrm{prime}}
 \frac{\log G_p(a_p,D_p)}{\log p}
 =2+\frac{\sigma}{4}.
 ```

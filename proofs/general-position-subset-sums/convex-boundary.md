@@ -34,7 +34,7 @@ Let $`P`$ be an $`r`$-dimensional lattice polytope, $`r\ge2`$. Measure its volum
 |T|\ll_r V^{1-1/r}.
 ```
 
-A translation and a lattice basis identify the affine lattice with $`\mathbb Z^r`$. Any full-dimensional lattice polytope $`Q`$ in these coordinates has at most $`(r+1)r!\operatorname{vol}(Q)`$ lattice points. Indeed, triangulate $`Q`$ and insert each remaining lattice point by subdividing the simplices incident to the face containing it in its relative interior. Every point becomes a vertex. Each full-dimensional simplex has volume at least $`1/r!`$ and has $`r+1`$ vertices.
+A translation and a lattice basis identify the affine lattice with $`\mathbb Z^r`$. Any full-dimensional lattice polytope $`Q`$ in these coordinates has at most $`(r+1)r!\mathrm{vol}(Q)`$ lattice points. Indeed, triangulate $`Q`$ and insert each remaining lattice point by subdividing the simplices incident to the face containing it in its relative interior. Every point becomes a vertex. Each full-dimensional simplex has volume at least $`1/r!`$ and has $`r+1`$ vertices.
 
 The lattice polytope $`P+P-P`$ has volume $`O_r(V)`$. To see this, map a maximum-volume simplex in $`P`$ affinely to the standard simplex. Replacing any one vertex by a point of $`P`$ shows that the corresponding barycentric coordinate has absolute value at most one. The image of $`P`$ lies in $`[-1,1]^r`$, so the image of $`P+P-P`$ lies in $`[-3,3]^r`$. The inverse affine map multiplies volumes by $`r!`$ times the volume of the chosen simplex, at most $`r!V`$.
 
@@ -48,7 +48,7 @@ For a given sum, all contributing points of $`T`$ lie on the same line parallel 
 
 ## 2. Counting points on facets
 
-Take a nonempty cap $`S\subseteq B_4(L)\cap\partial K`$ and put $`P=\operatorname{conv}(S)`$. At each point of $`S`$, a hyperplane supporting $`K`$ also supports $`P`$. If $`P`$ has affine dimension $`1\le r\le3`$, some $`r`$ coordinate functions give an injective projection on its affine span. Its inverse on the image is affine, so the projected points still form a cap. Counting points along one coordinate direction gives $`|S|\le2L^{r-1}`$. In dimension zero there is just one point.
+Take a nonempty cap $`S\subseteq B_4(L)\cap\partial K`$ and put $`P=\mathrm{conv}(S)`$. At each point of $`S`$, a hyperplane supporting $`K`$ also supports $`P`$. If $`P`$ has affine dimension $`1\le r\le3`$, some $`r`$ coordinate functions give an injective projection on its affine span. Its inverse on the image is affine, so the projected points still form a cap. Counting points along one coordinate direction gives $`|S|\le2L^{r-1}`$. In dimension zero there is just one point.
 
 Suppose $`P`$ has dimension four. For a facet $`F`$ let $`A_F`$ be its three-dimensional Euclidean volume and $`u_F`$ its outward primitive integer normal. The lattice perpendicular to $`u_F`$ has covolume $`\|u_F\|_2`$. Indeed, choose an integer vector $`z`$ with $`u_F\cdot z=1`$. Adjoining $`z`$ to a basis of the perpendicular lattice gives a basis of $`\mathbb Z^4`$. The height over the three-dimensional base is $`1/\|u_F\|_2`$, and the four-dimensional volume is one. Thus the relative volume of $`F`$ is $`V_F=A_F/\|u_F\|_2`$. It is at least $`1/6`$ since $`F`$ contains a lattice tetrahedron. This facet area estimate also appears in Andrews's proof for strictly convex bodies. [G. E. Andrews, Lemma 4 (1961)](https://sites.math.rutgers.edu/~zeilberg/akherim/andrews1961.pdf#page=4)
 
@@ -125,7 +125,7 @@ Taking $`r=\min\{L,\sqrt{L(1+W)}\}`$ proves (2).
 
 ## 5. Depth and successive boundary layers
 
-Let $`S\subseteq B_4(L)`$ be any cap of size $`N\ge C_0L^{21/8}`$, with $`C_0`$ a sufficiently large absolute constant. By the lower-dimensional estimate in Section 2, $`K=\operatorname{conv}(S)`$ has nonempty interior. There is an absolute $`c>0`$ such that at least half the points of $`S`$ have distance from $`\partial K`$ greater than
+Let $`S\subseteq B_4(L)`$ be any cap of size $`N\ge C_0L^{21/8}`$, with $`C_0`$ a sufficiently large absolute constant. By the lower-dimensional estimate in Section 2, $`K=\mathrm{conv}(S)`$ has nonempty interior. There is an absolute $`c>0`$ such that at least half the points of $`S`$ have distance from $`\partial K`$ greater than
 
 **(5)**
 
