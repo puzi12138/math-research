@@ -12,9 +12,10 @@ A *real cap* is a set containing no three distinct points on a real affine line.
 
 **Theorem.** For $`k=\lfloor p^{1/100}\rfloor`$ and every real cap $`S\subseteq H_g`$,
 
+**(1)**
+
 ```math
 \left(\frac{|S|}{p^3}\right)^2\le C\,\frac{r_3(k)}{k},
-\tag{1}
 ```
 
 where $`C`$ is absolute. In particular, for every $`\varepsilon>0`$ there is a $`p_0(\varepsilon)`$ such that for every prime $`p\ge p_0(\varepsilon)`$, every choice of $`d,g`$ above, and every subset of at least $`\varepsilon p^3`$ graph points, three of its points in distinct $`z`$-layers are collinear over $`\mathbb R`$. The coefficients may vary with $`p`$, and points may be chosen individually in every layer. The density conclusion uses Roth's theorem $`r_3(k)=o(k)`$. [K. F. Roth, *On Certain Sets of Integers* (1953), publication record](https://api.crossref.org/works/10.1112/jlms/s1-28.1.104)
@@ -30,9 +31,10 @@ A=\frac{2X_1+X_2}{3},\qquad Z=\frac{2z_1+z_2}{3}.
 
 These are integers or integer vectors, with $`A\in P^2`$ and $`Z\in P`$. Let $`s`$ be the representative of $`ae^3\bmod p`$ in $`[-(p-1)/2,(p-1)/2]`$. Count the pair if $`e\ne0`$, $`3aZ+b\ne0\bmod p`$, and
 
+**(2)**
+
 ```math
 Q(u)+(3aZ+b)e^2=0\pmod p,\qquad |s|\le p/k^3.
-\tag{2}
 ```
 
 The actual endpoint heights determine the integers
@@ -44,9 +46,10 @@ W=w_1-tD-t^3s=\frac{2w_1+w_2}{3}+2t^3s.
 
 The arc $`\Gamma(j)=(A+ju,Z+je,W+jD+j^3s)`$ then satisfies $`\Gamma(t)=P_1`$ and $`\Gamma(-2t)=P_2`$ as equalities in $`\mathbb Z^4`$. Expanding $`Q(A+ju)+g(Z+je)`$ modulo $`p`$, condition (2) cancels the quadratic coefficient, and the cubic coefficient is $`s`$. The remaining affine difference vanishes at two distinct field parameters, hence
 
+**(3)**
+
 ```math
 D\equiv 2B(A,u)+g'(Z)e,\qquad W\equiv Q(A)+g(Z)\pmod p.
-\tag{3}
 ```
 
 The endpoint formulas also give $`|e|,\|u\|_\infty\le2p/k`$, $`|D|\le3p/k`$, and $`-p/4\le W\le5p/4`$.
@@ -59,25 +62,28 @@ Use $`e_p(x)=\exp(2\pi i x/p)`$ and unnormalized Fourier transforms. All implici
 
 **Norm circles.** For $`R\ne0`$ and $`U,V\subseteq\mathbb F_p^2`$,
 
+**(4)**
+
 ```math
 \#\{(x,y)\in U\times V:Q(x-y)=R\}
 =\frac{p+1}{p^2}|U|\,|V|+O\!\left(p^{3/4}\sqrt{|U|\,|V|}\right).
-\tag{4}
 ```
 
 Indeed, $`C_R=\{Q=R\}`$ is a norm fiber in $`\mathbb F_{p^2}^\times`$ and has $`p+1`$ elements. Put $`r(v)=|C_R\cap(v+C_R)|`$. For $`v\ne0`$, subtraction gives the line $`2B(x,v)=Q(v)`$. The restriction of $`Q`$ to that line has nonzero quadratic coefficient because $`Q`$ is anisotropic. Thus $`r(v)\le2`$. Since $`r(0)=p+1`$ and $`\sum_v r(v)=(p+1)^2`$, we have $`\sum_v r(v)^2\le3(p+1)^2`$. The sum of fourth powers of the Fourier magnitudes of $`1_{C_R}`$ equals $`p^2\sum_v r(v)^2`$. These magnitudes are constant on dual orbits of the norm-one group. Each nonzero orbit has size $`p+1`$ since multiplication by $`\gamma-1`$ is invertible for $`\gamma\ne1`$. Each nonzero Fourier coefficient is therefore $`O(p^{3/4})`$. Fourier inversion and Cauchy–Schwarz give (4).
 
 **Short cubic residues.** For a cyclic interval $`I\subset\mathbb F_p`$ and $`\lambda\ne0`$ put $`K(y)=1_I(\lambda y^3)`$. Its Fourier coefficient at $`\xi`$ is $`1_{\xi=0}|I|+O(p^{3/4}\log p)`$. To see this, expand $`1_I`$ in characters. The sum of the absolute values of its normalized coefficients is $`O(\log p)`$ by the geometric-series formula. For $`m\ne0`$, squaring the magnitude of $`\sum_y e_p(my^3+\xi y)`$ and grouping by the difference of the two arguments gives $`p`$ from difference zero. Each nonzero difference gives a quadratic Gauss sum of magnitude $`\sqrt p`$, so the cubic sum is $`O(p^{3/4})`$. Parseval gives the first estimate below for nonnegative weights $`n_z`$. Expanding the indicator of a second cyclic interval $`J`$ gives the second.
 
+**(5a)**
+
 ```math
 \sum_{z,z'}n_zn_{z'}K(z-z')=\frac{|I|}{p}\Big(\sum_z n_z\Big)^2+
  O\!\left(p^{3/4}\log p\sum_z n_z^2\right)
-\tag{5a}
 ```
+
+**(5b)**
 
 ```math
 \#\{e\in J:\lambda e^3\in I\}=\frac{|I|\,|J|}{p}+O(p^{3/4}\log^2p).
-\tag{5b}
 ```
 
 ## 3. Counting endpoint pairs and arcs
@@ -96,9 +102,10 @@ Keep the layers with $`\lambda(z_1-z_2)^3\in I`$, where $`\lambda=a/(3t)^3`$ in 
 
 There are at most $`(3t)^4=O(k^4)`$ groups of total size $`\delta p^3`$. Cauchy–Schwarz and $`|I|\asymp p/k^3`$ give
 
+**(6)**
+
 ```math
 N_t\ge c_0\delta^2p^5/k^7-C_0p^{19/4}\log p .
-\tag{6}
 ```
 
 All $`t`$ use the same pool of labelled arcs. By (5b), the number of possible integers $`e`$ with $`|e|\le2p/k`$ and $`ae^3\in I\bmod p`$ is $`O(p/k^4+p^{3/4}\log^2p)=O(p/k^4)`$. Each fixes $`s`$. There are $`O(p^2/k^2)`$ choices for $`u`$. Given $`e,u`$, (2) fixes $`Z\in P`$ uniquely since $`3ae^2\ne0\bmod p`$. Also $`u\ne0\bmod p`$. As $`A`$ runs over $`P^2`$, each residue of $`2B(A,u)+g'(Z)e`$ occurs exactly $`p`$ times. The restriction $`|D|\le3p/k`$ in (3) thus permits $`O(p^2/k)`$ choices of $`A`$. Each fixes the short representative $`D`$ and leaves at most two lifts $`W`$ in its stated range. The total number of arcs is $`O(p^5/k^7)`$.

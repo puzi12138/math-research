@@ -12,9 +12,10 @@ H_g=\{(X,z,[Q(X)+g(z)]_p):X\in P^2,\ z\in P\}\subset\mathbb R^4.
 
 **定理。** 取 $`k=\lfloor p^{1/100}\rfloor`$。对每个实帽集 $`S\subseteq H_g`$，有
 
+**(1)**
+
 ```math
 \left(\frac{|S|}{p^3}\right)^2\le C\,\frac{r_3(k)}{k},
-\tag{1}
 ```
 
 其中 $`C`$ 为绝对常数。特别地，对每个 $`\varepsilon>0`$，存在 $`p_0(\varepsilon)`$，使得对于每个素数 $`p\ge p_0(\varepsilon)`$ 和每种上述 $`d,g`$，从图中任取至少 $`\varepsilon p^3`$ 个点，其中必有分处三个不同 $`z`$ 层的实共线三点。各系数均可随 $`p`$ 改变，每层都可逐点任意选取。密度趋于零由 Roth 定理 $`r_3(k)=o(k)`$ 得出。[K. F. Roth，《On Certain Sets of Integers》（1953），出版记录](https://api.crossref.org/works/10.1112/jlms/s1-28.1.104)
@@ -30,9 +31,10 @@ A=\frac{2X_1+X_2}{3},\qquad Z=\frac{2z_1+z_2}{3}.
 
 这些数或向量均为整数，且 $`A\in P^2`$、$`Z\in P`$。取 $`ae^3\bmod p`$ 在 $`[-(p-1)/2,(p-1)/2]`$ 中的代表 $`s`$。只计满足 $`e\ne0`$、$`3aZ+b\ne0\bmod p`$ 并满足下式的端点对。
 
+**(2)**
+
 ```math
 Q(u)+(3aZ+b)e^2=0\pmod p,\qquad |s|\le p/k^3.
-\tag{2}
 ```
 
 由两个端点的实际整数高度确定
@@ -44,9 +46,10 @@ W=w_1-tD-t^3s=\frac{2w_1+w_2}{3}+2t^3s.
 
 于是整数弧 $`\Gamma(j)=(A+ju,Z+je,W+jD+j^3s)`$ 满足 $`\Gamma(t)=P_1`$、$`\Gamma(-2t)=P_2`$，这两个等式在 $`\mathbb Z^4`$ 中成立。再将 $`Q(A+ju)+g(Z+je)`$ 按 $`j`$ 展开。由 (2)，二次项系数模 $`p`$ 为零，三次项系数模 $`p`$ 等于 $`s`$。与弧高相减只余仿射式，而该式在两个互异的域参数处为零，故
 
+**(3)**
+
 ```math
 D\equiv 2B(A,u)+g'(Z)e,\qquad W\equiv Q(A)+g(Z)\pmod p.
-\tag{3}
 ```
 
 端点公式还给出 $`|e|,\|u\|_\infty\le2p/k`$、$`|D|\le3p/k`$ 和 $`-p/4\le W\le5p/4`$。
@@ -59,25 +62,28 @@ D\equiv 2B(A,u)+g'(Z)e,\qquad W\equiv Q(A)+g(Z)\pmod p.
 
 **范数圆。** 对 $`R\ne0`$ 和 $`U,V\subseteq\mathbb F_p^2`$，有
 
+**(4)**
+
 ```math
 \#\{(x,y)\in U\times V:Q(x-y)=R\}
 =\frac{p+1}{p^2}|U|\,|V|+O\!\left(p^{3/4}\sqrt{|U|\,|V|}\right).
-\tag{4}
 ```
 
 事实上，$`C_R=\{Q=R\}`$ 是 $`\mathbb F_{p^2}^\times`$ 中范数为 $`R`$ 的纤维，含 $`p+1`$ 个点。令 $`r(v)=|C_R\cap(v+C_R)|`$。对 $`v\ne0`$，两式相减给出直线 $`2B(x,v)=Q(v)`$。由于 $`Q`$ 各向异性，它在该直线上的二次项系数非零，所以 $`r(v)\le2`$。结合 $`r(0)=p+1`$ 与 $`\sum_v r(v)=(p+1)^2`$，得到 $`\sum_v r(v)^2\le3(p+1)^2`$。由正交性，$`1_{C_R}`$ 的傅里叶系数模的四次方和为 $`p^2\sum_v r(v)^2`$。这些模在范数一乘法群的每个对偶轨道上相等。当 $`\gamma\ne1`$ 时，乘以 $`\gamma-1`$ 的线性映射可逆，因此每个非零频率的轨道都有 $`p+1`$ 项。每个非零频率的系数由此为 $`O(p^{3/4})`$，再用傅里叶反演与 Cauchy–Schwarz 不等式即得 (4)。
 
 **落入短区间的立方值。** 对循环区间 $`I\subset\mathbb F_p`$ 及 $`\lambda\ne0`$，置 $`K(y)=1_I(\lambda y^3)`$。它在频率 $`\xi`$ 的傅里叶系数为 $`1_{\xi=0}|I|+O(p^{3/4}\log p)`$。将 $`1_I`$ 作特征展开，等比求和给出其归一化系数的绝对值之和为 $`O(\log p)`$。对 $`m\ne0`$，把 $`\sum_y e_p(my^3+\xi y)`$ 的模平方按两个自变量之差分组。差为零的一组贡献 $`p`$，差非零时每组是模长 $`\sqrt p`$ 的二次 Gauss 和。因此原三次和为 $`O(p^{3/4})`$，上述系数界随即成立。对非负权 $`n_z`$ 用 Parseval 恒等式，再对另一个循环区间 $`J`$ 作傅里叶展开，分别得到
 
+**(5a)**
+
 ```math
 \sum_{z,z'}n_zn_{z'}K(z-z')=\frac{|I|}{p}\Big(\sum_z n_z\Big)^2+
  O\!\left(p^{3/4}\log p\sum_z n_z^2\right)
-\tag{5a}
 ```
+
+**(5b)**
 
 ```math
 \#\{e\in J:\lambda e^3\in I\}=\frac{|I|\,|J|}{p}+O(p^{3/4}\log^2p).
-\tag{5b}
 ```
 
 ## 3. 端点对和整数弧的计数
@@ -96,9 +102,10 @@ Q(X_1-X_2)=-\big(a(2z_1+z_2)+b\big)(z_1-z_2)^2\pmod p.
 
 总共至多 $`(3t)^4=O(k^4)`$ 组，大小之和为 $`\delta p^3`$。由 Cauchy–Schwarz 不等式及 $`|I|\asymp p/k^3`$，有
 
+**(6)**
+
 ```math
 N_t\ge c_0\delta^2p^5/k^7-C_0p^{19/4}\log p .
-\tag{6}
 ```
 
 所有 $`t`$ 共用同一族有标号的弧。由 (5b)，满足 $`|e|\le2p/k`$ 且 $`ae^3\in I\bmod p`$ 的整数 $`e`$ 至多有 $`O(p/k^4+p^{3/4}\log^2p)=O(p/k^4)`$ 个，每个 $`e`$ 都确定 $`s`$。水平步 $`u`$ 有 $`O(p^2/k^2)`$ 种。给定 $`e,u`$，由于 $`3ae^2\ne0\bmod p`$，(2) 唯一确定 $`Z\in P`$。又有 $`u\ne0\bmod p`$。当 $`A`$ 取遍 $`P^2`$ 时，$`2B(A,u)+g'(Z)e`$ 的每个剩余类恰出现 $`p`$ 次。因此 (3) 与 $`|D|\le3p/k`$ 只允许 $`O(p^2/k)`$ 种 $`A`$。每个 $`A`$ 确定唯一的短代表 $`D`$，而给定范围内的整数提升 $`W`$ 至多两个。弧的总数因而为 $`O(p^5/k^7)`$。
