@@ -6,7 +6,7 @@ Let $`T`$ be a finite nonempty tree. A blue vertex with exactly one white neighb
 
 **Theorem.** The successful white sets are exactly the independent sets of a matroid on $`V(T)`$ if and only if all inclusion-minimal successful blue sets have the same size. Trees with this property are called *well-forced*. The matroid has both a graphic representation and a transversal representation, each using the original tree vertices as labels.
 
-Write $`n=|V(T)|`$, and let $`z_k`$ count the successful blue sets of size $`k`$. For every well-forced tree, the published strong Mason theorem gives **ultra log-concavity of order $`n`$**. That is, for $`1\le k<n`$,
+Write $`n=|V(T)|`$, and let $`z_k`$ count the successful blue sets of size $`k`$. For every well-forced tree, the published strong Mason theorem gives **ultra log-concavity of order $`n`$**. That is, for $`1\le k\lt n`$,
 
 ```math
 \left(\frac{z_k}{\binom{n}{k}}\right)^2

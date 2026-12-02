@@ -10,10 +10,10 @@ Let $`\mathcal A`$ be a nonempty upward-closed family of subsets of an $`n`$-ele
 n\ge 2u+\left\lceil\frac{u^2}{4}\right\rceil .
 ```
 
-Under the same hypothesis, $`b_k^2>b_{k-1}b_{k+1}`$ at every interior index $`1\le k<n`$ with $`k\ge\lceil n/2\rceil`$. At arbitrary order $`n`$, the strict inequality still holds at each interior index satisfying
+Under the same hypothesis, $`b_k^2>b_{k-1}b_{k+1}`$ at every interior index $`1\le k\lt n`$ with $`k\ge\lceil n/2\rceil`$. At arbitrary order $`n`$, the strict inequality still holds at each interior index satisfying
 
 ```math
-k>u,\qquad u^2(n-k)<4(n+1)(k-u).
+k>u,\qquad u^2(n-k)\lt 4(n+1)(k-u).
 ```
 
 These conclusions concern the counts themselves. The proof uses the proportion of successful sets in each layer to measure how much one or two deletions can change success. For ordinary zero forcing, a bound on the number of leaves gives a witness bound for every tree. In this application the size index counts initially blue vertices, and initial sets may be disconnected. [Newton and Brimkov, Question 1](https://arxiv.org/html/2611.11352v1#S3)
@@ -27,7 +27,7 @@ p_{k+1}-p_k=\mathbb E\big[f(S)-f(S\setminus\{i\})\big]
            =\frac{\mathbb E D(S)}{k+1}\ge0 .
 ```
 
-For $`1\le k<n`$, choose a second element $`j`$ uniformly from $`S\setminus\{i\}`$. The mixed difference
+For $`1\le k\lt n`$, choose a second element $`j`$ uniformly from $`S\setminus\{i\}`$. The mixed difference
 
 ```math
 f(S)-f(S\setminus\{i\})-f(S\setminus\{j\})+f(S\setminus\{i,j\})
@@ -57,7 +57,7 @@ Restoring the binomial coefficients gives
        \left(1+\frac{u^2}{4k(k-u)}\right).
 ```
 
-The right side is strictly less than one exactly when $`u^2(n-k)<4(n+1)(k-u)`$, because $`(k+1)(n-k+1)-k(n-k)=n+1`$. If $`u>0`$ and $`n\ge2u+\lceil u^2/4\rceil`$, each $`k\ge\lceil n/2\rceil`$ satisfies $`k-u\ge u^2/8>0`$ and $`n-k\le n/2`$. The strict inequality follows from $`n+1>n`$.
+The right side is strictly less than one exactly when $`u^2(n-k)\lt 4(n+1)(k-u)`$, because $`(k+1)(n-k+1)-k(n-k)=n+1`$. If $`u>0`$ and $`n\ge2u+\lceil u^2/4\rceil`$, each $`k\ge\lceil n/2\rceil`$ satisfies $`k-u\ge u^2/8>0`$ and $`n-k\le n/2`$. The strict inequality follows from $`n+1>n`$.
 
 Both $`B_k`$ and $`p_k`$ are nondecreasing through index $`\lceil n/2\rceil`$. Above that index the layers are positive and their successive ratios strictly decrease, so after a first decrease the counts continue to decrease. This proves weak unimodality. When $`w=1`$, the local inequality holds at every interior index $`k\ge1`$ for every $`n`$. When $`w=0`$, the nonempty family is the entire Boolean lattice and its counts are the binomial coefficients. Orders zero and one have no interior comparison.
 
@@ -95,7 +95,7 @@ Indeed, for an even witness bound $`w=2h`$ the rounded threshold is $`2(2h-1)+\l
 
 If $`\overline Z-Z\le1`$, using $`w=Z+1`$ gives the sufficient bound $`n\ge 2Z+\lceil Z^2/4\rceil`$ with the same upper-half strict log-concavity. There is also a comparison at arbitrary order.
 
-A *successful white set* is the complement of a successful blue set. The white family is downward closed and each maximal member has size $`R=n-Z`$ or $`R-1`$. Let $`c_k=b_{n-k}`$, and let $`c_k^*`$ count the $`k`$-sets contained in at least one successful $`R`$-set. For $`0\le k<R`$, double counting successful one-vertex extensions gives
+A *successful white set* is the complement of a successful blue set. The white family is downward closed and each maximal member has size $`R=n-Z`$ or $`R-1`$. Let $`c_k=b_{n-k}`$, and let $`c_k^*`$ count the $`k`$-sets contained in at least one successful $`R`$-set. For $`0\le k\lt R`$, double counting successful one-vertex extensions gives
 
 ```math
 (R-1-k)c_k+c_k^*\le(k+1)c_{k+1}\le(n-k)c_k,
@@ -104,6 +104,6 @@ A *successful white set* is the complement of a successful blue set. The white f
 
 Indeed, each successful $`k`$-set extends to a maximal member and has at least $`R-1-k`$ extensions by one vertex. It has at least one more if it lies in a member of size $`R`$. Each successful $`(k+1)`$-set is counted $`k+1`$ times. The right inequality holds on every layer by downward closure.
 
-The white counts strictly increase for steps $`k\to k+1`$ with $`k<\lfloor R/2\rfloor`$ and are nonincreasing for $`k\ge\lfloor n/2\rfloor`$. If these two floor values differ by at most one, at most one intervening step remains, and either sign gives weak unimodality. This covers $`Z\le2`$ and odd $`n`$ with $`Z=3`$ under the stated size-span hypothesis. If $`R=0`$, the empty set is the only successful white set.
+The white counts strictly increase for steps $`k\to k+1`$ with $`k\lt \lfloor R/2\rfloor`$ and are nonincreasing for $`k\ge\lfloor n/2\rfloor`$. If these two floor values differ by at most one, at most one intervening step remains, and either sign gives weak unimodality. This covers $`Z\le2`$ and odd $`n`$ with $`Z=3`$ under the stated size-span hypothesis. If $`R=0`$, the empty set is the only successful white set.
 
 The unrestricted questions for trees and for caterpillars remain open. Related structural proofs treat trees with equal minimal sizes and several families of spiders. [Well-forced trees](well-forced-trees.md) · [Spiders](spiders.md)
