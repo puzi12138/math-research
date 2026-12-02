@@ -24,6 +24,10 @@
 
 两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？四点支撑决定一个可计算的长度，只要和的支撑含有这样长的一段连续整数，两变量就都均匀。若和的整个支撑由同一块等距重复得到，间距大于块的跨度且每块至多四个点，则两变量的支撑大小任意也都均匀。
 
+若等距重复的间距大于块的跨度，重复前后可实现的非均匀四点因子完全相同。因此每块至多十三个支撑点就能排除所有这样的四点因子。任何反例的和支撑至少有十四点。若四点指数的最大公因数为一，和支撑还必须占满模二至模六各自的全部余类。对含零的有限集 $`A,D`$，若 $`(A+A-A)\cap(D-D-D)=\{0\}`$，则和集 $`A+D`$ 的全部有序归一非负分解都可按两个坐标拆开。
+
+[等距重复还原到单块](proofs/four-point-exact-repetition.zh-CN.md) · [按坐标分解](proofs/four-point-coordinate-factorizations.zh-CN.md) · [和支撑点数与余类](proofs/four-point-output-residues.zh-CN.md)
+
 [中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) · [整数均值的例子](proofs/four-point-integer-mean-examples.zh-CN.md) · [半群判据](proofs/four-point-semigroup-boundary.zh-CN.md) · [逐支撑判定](proofs/four-point-fixed-support-decision.zh-CN.md) · [重叠传播](proofs/four-point-overlap-propagation.zh-CN.md) · [全实权重定理](proofs/four-point-totally-real-reflection.zh-CN.md) · [全一段的长度界](proofs/four-point-bounded-one-runs.zh-CN.md) · [重复块与有限判定](proofs/four-point-repeated-cells.zh-CN.md)
 
 </details>

@@ -24,6 +24,10 @@ For real Toeplitz matrices, the largest half-bandwidth admitting a sum-of-square
 
 If two independent finitely supported integer variables sum to a uniform law on its support and one variable takes four values, must each variable be uniform on its own support? The four-point support determines a computable length of consecutive sums that forces both variables to be uniform. If the entire sum support consists of equally spaced copies of a block, with spacing greater than its span, at most four points per block suffice for uniformity of both variables regardless of their support sizes.
 
+Repeating a block at a spacing greater than its span preserves exactly its nonuniform four-point factors. A block with at most thirteen occupied sites therefore excludes all such factors. Any counterexample needs at least fourteen output sites, and if the four-point exponents have greatest common divisor one, the output must meet every residue class modulo each of 2 through 6. For a sumset $`A+D`$ satisfying $`(A+A-A)\cap(D-D-D)=\{0\}`$ with $`0\in A\cap D`$, every ordered normalized nonnegative factorization splits into factorizations on the two coordinates.
+
+[Single-block reduction](proofs/four-point-exact-repetition.md) · [Coordinate factorizations](proofs/four-point-coordinate-factorizations.md) · [Output size and residue classes](proofs/four-point-output-residues.md)
+
 [Midpoint theorem](proofs/four-point-midpoint-all.md) · [Finite weight candidates](proofs/four-point-finite-candidates.md) · [Further support families](proofs/four-point-initial-progression.md) · [Gap bound](proofs/four-point-gap-bound.md) · [Integer-mean examples](proofs/four-point-integer-mean-examples.md) · [Semigroup test](proofs/four-point-semigroup-boundary.md) · [Fixed-support decision](proofs/four-point-fixed-support-decision.md) · [Overlap propagation](proofs/four-point-overlap-propagation.md) · [Totally real weights](proofs/four-point-totally-real-reflection.md) · [Bounded runs of ones](proofs/four-point-bounded-one-runs.md) · [Repeated blocks and finite decision](proofs/four-point-repeated-cells.md)
 
 </details>
