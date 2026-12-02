@@ -55,21 +55,19 @@ Suppose $`P`$ has dimension four. For a facet $`F`$ let $`A_F`$ be its three-dim
 Write $`m`$ for the number of facets. Their outward primitive normals are distinct. A ball of radius $`s\ge1`$ in four dimensions contains $`O(s^4)`$ integer vectors, so the $`j`$-th shortest normal has length $`\gg j^{1/4}`$. Also, $`\sum_F A_F\le8L^3`$. In each of the four orthogonal projections onto a coordinate hyperplane, the sum of the projected facet volumes equals twice the volume of the projection of $`P`$. Almost every line through that projection perpendicular to the hyperplane has two boundary endpoints. Each projected volume of $`P`$ is at most $`L^3`$, and summing over projections weights each $`A_F`$ by the $`\ell^1`$ norm of its unit normal, at least one. We obtain
 
 ```math
-\begin{aligned}
-m^{5/4}&\ll\sum_F\|u_F\|_2\le6\sum_F A_F\ll L^3,\\
-\sum_F\|u_F\|_2^{-2}&\ll m^{1/2}.
-\end{aligned}
+m^{5/4}\ll\sum_F\|u_F\|_2\le6\sum_F A_F\ll L^3,
+```
+
+```math
+\sum_F\|u_F\|_2^{-2}\ll m^{1/2}.
 ```
 
 All the selected points lie on facets. Applying (3) in each facet and then Hölder's inequality gives
 
 ```math
-\begin{aligned}
-|S|&\ll\sum_F V_F^{2/3}\\
-&\le\Big(\sum_F A_F\Big)^{2/3}
-     \Big(\sum_F\|u_F\|_2^{-2}\Big)^{1/3}\\
-&\ll L^2m^{1/6}\ll L^{12/5}.
-\end{aligned}
+|S|\ll\sum_F V_F^{2/3}
+\le\Big(\sum_F A_F\Big)^{2/3} \Big(\sum_F\|u_F\|_2^{-2}\Big)^{1/3}
+\ll L^2m^{1/6}\ll L^{12/5}.
 ```
 
 For the matching example, take $`R=\lfloor(L-1)/2\rfloor`$ and let $`P_R`$ be the convex hull of the lattice points in the Euclidean ball of radius $`R`$ about the origin. Bárány and Larman's Theorem 1 gives $`\gg R^{12/5}`$ vertices in dimension four for large $`R`$. Those vertices form a cap because the middle of three collinear points cannot be an extreme point. Translate $`P_R`$ by $`(R,R,R,R)`$ and take the translated polytope as $`K`$. All its vertices belong to $`B_4(L)\cap\partial K`$. Adjusting the constant for bounded $`L`$ proves (1). The strictly convex case and its place in the unrestricted no-three-in-line problem are discussed by Ghosal, Goenka and Keevash. [I. Bárány and D. G. Larman, Theorem 1 (1998)](https://www.renyi.hu/~barany/cikkek/73.pdf#page=1) · [A. Ghosal, R. Goenka and P. Keevash, introduction and §5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7)
@@ -99,10 +97,8 @@ For each selected point $`x\in S\cap U_W(K)`$ choose a boundary point $`y`$ at d
 Choose $`\max(1,W)\le r\le L`$. Cover the projected box by cubes $`a+[-r,r]^3`$ with centers in a cubic array of mesh $`r`$. Use $`1+\lceil L/r\rceil`$ centers along each axis, so the number $`M`$ of centers satisfies $`M\asymp(L/r)^3`$. For each center take a supporting affine function $`\ell_a`$ with $`\ell_a(a)=f(a)`$. The function $`f-\ell_a`$ is nonnegative and convex. Throughout the cube it is bounded by its largest value at a corner, hence by
 
 ```math
-\begin{aligned}
-E_a&=\sum_{\varepsilon\in\{-1,1\}^3}(f-\ell_a)(a+r\varepsilon)\\
-   &=\sum_{\varepsilon\in\{-1,1\}^3} f(a+r\varepsilon)-8f(a).
-\end{aligned}
+E_a=\sum_{\varepsilon\in\{-1,1\}^3}(f-\ell_a)(a+r\varepsilon)
+=\sum_{\varepsilon\in\{-1,1\}^3} f(a+r\varepsilon)-8f(a).
 ```
 
 Pair opposite signs $`\varepsilon,-\varepsilon`$. On each grid line in that diagonal direction, summing the second differences over consecutive centers cancels the interior increments. Only the two end increments remain, of total absolute value $`O(r)`$ by the Lipschitz bound. There are $`O((L/r)^2)`$ such lines in each direction, since the first center on each line has a coordinate on the boundary of the array. Therefore
@@ -115,10 +111,8 @@ Pair opposite signs $`\varepsilon,-\varepsilon`$. On each grid line in that diag
 Over one cube the Lipschitz bound and $`W\le r`$ put the selected points in a four-dimensional cube of side $`O(r)`$. Their distance to the graph of $`\ell_a`$ is at most $`(1+\sqrt3)W+E_a`$. Sum (4) over these cubes and the at most eight groups. Concavity of $`s^{3/4}`$ and the mean bound on $`E_a`$ give
 
 ```math
-\begin{aligned}
-|S\cap U_W(K)|&\ll M r^{9/4}(1+W+r^2/L)^{3/4}\\
-&\ll L^3\left(\frac{1+W}{r}+\frac{r}{L}\right)^{3/4}.
-\end{aligned}
+|S\cap U_W(K)|\ll M r^{9/4}(1+W+r^2/L)^{3/4}
+\ll L^3\left(\frac{1+W}{r}+\frac{r}{L}\right)^{3/4}.
 ```
 
 Taking $`r=\min\{L,\sqrt{L(1+W)}\}`$ proves (2).

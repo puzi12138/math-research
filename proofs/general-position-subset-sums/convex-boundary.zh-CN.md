@@ -55,21 +55,19 @@ T+\{0,v,\ldots,Jv\}\subseteq P+(P-P).
 记三维面数为 $`m`$。这些面的向外本原法向量互异。四维空间内半径 $`s\ge1`$ 的球只含 $`O(s^4)`$ 个整向量，所以按长度递增排列的第 $`j`$ 个法向量长 $`\gg j^{1/4}`$。另一方面，$`\sum_F A_F\le8L^3`$。对四个坐标超平面分别作正交投影，所有面的投影体积之和等于 $`P`$ 的投影体积的两倍，因为从投影中几乎每个点出发的垂线都与边界交于两个端点。$`P`$ 的每个投影体积至多为 $`L^3`$。把四个方向相加，每面 $`A_F`$ 的系数是其单位法向量的 $`\ell^1`$ 范数，至少为一。因此
 
 ```math
-\begin{aligned}
-m^{5/4}&\ll\sum_F\|u_F\|_2\le6\sum_F A_F\ll L^3,\\
-\sum_F\|u_F\|_2^{-2}&\ll m^{1/2}.
-\end{aligned}
+m^{5/4}\ll\sum_F\|u_F\|_2\le6\sum_F A_F\ll L^3,
+```
+
+```math
+\sum_F\|u_F\|_2^{-2}\ll m^{1/2}.
 ```
 
 每个所选点都在某个三维面上。逐面应用 (3)，再用 Hölder 不等式，得到
 
 ```math
-\begin{aligned}
-|S|&\ll\sum_F V_F^{2/3}\\
-&\le\Big(\sum_F A_F\Big)^{2/3}
-     \Big(\sum_F\|u_F\|_2^{-2}\Big)^{1/3}\\
-&\ll L^2m^{1/6}\ll L^{12/5}.
-\end{aligned}
+|S|\ll\sum_F V_F^{2/3}
+\le\Big(\sum_F A_F\Big)^{2/3} \Big(\sum_F\|u_F\|_2^{-2}\Big)^{1/3}
+\ll L^2m^{1/6}\ll L^{12/5}.
 ```
 
 为得匹配的例子，置 $`R=\lfloor(L-1)/2\rfloor`$，取以原点为心、半径 $`R`$ 的欧氏球，令 $`P_R`$ 为其中格点的凸包。据 Bárány 与 Larman 的定理 1，在四维且 $`R`$ 充分大时，$`P_R`$ 有 $`\gg R^{12/5}`$ 个顶点。三个共线点的中间一点不能是极点，所以这些顶点构成帽集。把 $`P_R`$ 沿 $`(R,R,R,R)`$ 平移，取平移后的多面体为 $`K`$，其顶点都在 $`B_4(L)\cap\partial K`$ 中。有界的 $`L`$ 可通过调整常数覆盖，得 (1)。严格凸情形及其与全盒无三点共线问题的关系，也见 Ghosal、Goenka 与 Keevash 的讨论。[I. Bárány 与 D. G. Larman，定理 1（1998）](https://www.renyi.hu/~barany/cikkek/73.pdf#page=1) · [A. Ghosal、R. Goenka 与 P. Keevash，引言及第 5.3 节](https://link.springer.com/article/10.1007/s00454-026-00853-7)
@@ -99,10 +97,8 @@ m^{5/4}&\ll\sum_F\|u_F\|_2\le6\sum_F A_F\ll L^3,\\
 取 $`\max(1,W)\le r\le L`$。在投影底盒上取间距为 $`r`$ 的立方阵列，以各阵点 $`a`$ 为中心的盒 $`a+[-r,r]^3`$ 覆盖整个底盒。每轴取 $`1+\lceil L/r\rceil`$ 个中心，所以中心总数 $`M\asymp(L/r)^3`$。在每个中心处取支撑仿射函数 $`\ell_a`$，使 $`\ell_a(a)=f(a)`$。函数 $`f-\ell_a`$ 非负且凸，它在小盒上不超过顶点值的最大值，进而不超过各顶点值之和
 
 ```math
-\begin{aligned}
-E_a&=\sum_{\varepsilon\in\{-1,1\}^3}(f-\ell_a)(a+r\varepsilon)\\
-   &=\sum_{\varepsilon\in\{-1,1\}^3} f(a+r\varepsilon)-8f(a).
-\end{aligned}
+E_a=\sum_{\varepsilon\in\{-1,1\}^3}(f-\ell_a)(a+r\varepsilon)
+=\sum_{\varepsilon\in\{-1,1\}^3} f(a+r\varepsilon)-8f(a).
 ```
 
 将相反方向 $`\varepsilon,-\varepsilon`$ 配对，沿该方向的每条网格对角线，对连续中心上的二阶差分求和。内部的一阶差全部相消，仅剩首尾两个一阶差，由 Lipschitz 界知其绝对值之和为 $`O(r)`$。每条线的第一个中心至少有一个坐标位于阵列边缘，所以每方向只有 $`O((L/r)^2)`$ 条线。由此
@@ -115,10 +111,8 @@ E_a&=\sum_{\varepsilon\in\{-1,1\}^3}(f-\ell_a)(a+r\varepsilon)\\
 在每个小盒上，由 Lipschitz 界和 $`W\le r`$ 可知相应的所选点均位于边长 $`O(r)`$ 的四维盒中。它们到 $`\ell_a`$ 图像的距离至多为 $`(1+\sqrt3)W+E_a`$。对各小盒用 (4)，计入至多八组，再用 $`s^{3/4}`$ 的凹性及 $`E_a`$ 的均值上界，得到
 
 ```math
-\begin{aligned}
-|S\cap U_W(K)|&\ll M r^{9/4}(1+W+r^2/L)^{3/4}\\
-&\ll L^3\left(\frac{1+W}{r}+\frac{r}{L}\right)^{3/4}.
-\end{aligned}
+|S\cap U_W(K)|\ll M r^{9/4}(1+W+r^2/L)^{3/4}
+\ll L^3\left(\frac{1+W}{r}+\frac{r}{L}\right)^{3/4}.
 ```
 
 取 $`r=\min\{L,\sqrt{L(1+W)}\}`$ 即得 (2)。
