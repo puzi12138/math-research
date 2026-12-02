@@ -4,29 +4,234 @@
 
 ## 课题目录
 
-| 课题 | 问题或结论 | 状态与证明 |
-| --- | --- | --- |
-| [多标签分配的贪心紧界](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md) | 固定标签数且各标签的整数容量相同时，在 $`0\le\beta\lt\alpha\lt1`$ 下，有序候选清单给出精确最坏贪心比。有限容量比值以显式 $`O(n^{-1})`$ 误差界逼近等容量极限。三个标签各有三个名额、曲率为 (0.9, 0.2) 时，精确值为 8694/27065。 子模曲率为一时，有理递推给出至少两个标签、任意预定正整数容量的精确最坏比。 | [主要结果](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md) · [有限等容量证明](https://github.com/puzi12138/k-bp-greedy-ratios/blob/4956465fa8e7a3b2d54172b878ca5e6a7bf89796/proofs/k-bp-finite-branches/finite-branch-index.zh-CN.md) · [指定容量比例](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-fixed-n-directions/capacity-directions.zh-CN.md) · [曲率一的任意容量公式](https://github.com/puzi12138/k-bp-greedy-ratios/blob/2d4455b1010e123c2ffbc83a2028b313d9e47881/proofs/k-bp-alpha-one-capacities/general.zh-CN.md) · [切换点、精确求值与同比扩容](https://github.com/puzi12138/k-bp-greedy-ratios/blob/cdf882df616f94eb1475fa1c04013dfad5fa475c/proofs/k-bp-alpha-one-followup/REPRODUCE.zh-CN.md) |
-| [Toeplitz 带宽与平方和](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md) | 对实 Toeplitz 矩阵，使 Böttcher–Wenzel 型可表为平方和的最大半带宽除以矩阵阶数后无条件收敛。极限等于连续乘子首次达到 1 的带宽比例。 已证极限严格大于 0.960096，且小于 1。 已有数学证明保证有理数搜索会返回宽度小于 0.00799 的区间，包含乘子等于 1 的所有比例。具体的有理夹逼端点仍待求出。 | [完整证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/d1ad3d610cd2781e39c7ec045f9761ea1c2a4fbf/proofs/toeplitz-sos-threshold-selection.zh-CN.md) · [带宽界](proofs/banded-toeplitz-bw.zh-CN.md) · [连续变分刻画](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [极限的数值界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b7cee05d766a03e7480e22764f0f1d262bab9b6a/proofs/threshold-location/toeplitz-threshold-location.zh-CN.md) · [区间搜索的停机证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b16d4bb2f32fc468254d16aa45ba8d037f3262c8/proofs/threshold-location/threshold-bracketing.zh-CN.md) |
-| 四点均匀卷积 | 两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？ | 阶段成果 · [中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) · [整数均值的例子](proofs/four-point-integer-mean-examples.zh-CN.md) · [半群判据](proofs/four-point-semigroup-boundary.zh-CN.md) · [逐支撑判定](proofs/four-point-fixed-support-decision.zh-CN.md) · [重叠传播](proofs/four-point-overlap-propagation.zh-CN.md) · [全实权重定理](proofs/four-point-totally-real-reflection.zh-CN.md) |
-| [树上共同最优运输](https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md) | 树的最大度数至多为四时，共同实现各对 $W_1$ 距离有精确的子族检验规模，从五度起不存在统一的有限检验规模。 | 已证明 · [分类与证明](https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md) |
-| 加权树染色 | 路径何时使合法染色总权重最小？等权附近对所有树成立，另有多类双分叉树满足比较。 | 阶段成果 · [定理与证明](proofs/weighted-tree-colorings.zh-CN.md) · [四种不同权值](proofs/weighted-tree-colorings-four-values.zh-CN.md) · [四色十四叶](proofs/weighted-tree-colorings-fourteen-leaves.zh-CN.md) |
-| [半距离球面游走](https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md) | 在 2 至 5 维的每个有界 $C^1$ 域中，首次到达边界薄层的步数经归一化后有高斯极限。从 6 维起，每个维数都有反例。 | 已证明 · [维数分类与证明](https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md) |
-| [重复实验的 Blackwell 支配](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md) | 两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。 | 已证明 · [判据与证明](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md) |
-| [多边形的随机宽度](https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md) | 固定周长和边数后，存在使均匀随机方向宽度的每一种凸损失期望都最小的凸多边形，当且仅当边数有大于 1 的奇因子。共同最优形恰为 Reinhardt 多边形。 | 已证明 · [完整分类与证明](https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md) |
-| [偶环快慢时钟](https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md) | 在快慢指数时钟各半的偶环上，交替布置使随机贪心选点的期望入选数最大。 | 已证明 · [证明与证书](https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md) |
-| [二进制单通配符环](https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md) | 每窗一个通配符、每词恰匹配一次的二进制环，其大于等于二的可行阶数恰为 $4,8,16,\ldots$。 | 已证明 · [分类与构造](https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md) |
-| [排列版 Penney 游戏](https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md) | 将先手排列模式的末项移到开头作为应对，此策略的最小胜率优势有精确的渐近公式。 | 已证明 · [渐近公式与证明](https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md) |
-| [有限移位下的首次因数和峰值](https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md) | 对给定的有限非零移位集 $H$，求得使各 $k+h$ 为正且 $\sigma(k)>t\sigma(k+h)$ 对所有 $h\in H$ 成立的最小正整数 $k$ 的渐近公式。 | 已证明 · [渐近定理](https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md) |
-| [数位乘积循环](https://github.com/puzi12138/digit-product-cycles/blob/main/README.zh-CN.md) | 对任意正整数乘数上限，有限图算法都能精确给出可回到自身的最大正整数。已实际算到上限 50。 | 已证明 · [归约与核验](proofs/digit-product-cycles.zh-CN.md) |
-| 三数和为平方数 | 五个互异整数的任意三数和均为平方数时，总和的最小值为 306,618，且取等的集合唯一。 | 五元素已证明 · [最小值与证明](proofs/square-triples.zh-CN.md) |
-| [六格数字方程](https://github.com/puzi12138/unique-six-slot-digit-equation/blob/main/README.zh-CN.md) | 在恰用三种数字的条件下，构造了具有唯一填法的六格方程，其解使用数字 $1,8,9$。 | 构造已证明 · [唯一性证明](proofs/unique-digit-equation.zh-CN.md) |
-| 用少量数字逼近 $e$ | 两个表达式改进了 $e$ 的数字逼近表中的五位和六位条目。 | 误差已核验 · [表达式与误差界](proofs/compound-interest.zh-CN.md) |
-| 方格棋盘中的最长蛇形 | 按平移、旋转和反射去重后， $11\times11$ 棋盘上有 297 种最长蛇形， $12\times12$ 棋盘上有 144 种。 | 计数已核验 · [计数证明](proofs/grid-snakes.zh-CN.md) |
-| [连续排列模式的极限频率](https://github.com/puzi12138/consecutive-pattern-frequencies/blob/main/README.zh-CN.md) | 连续回避 123、132、312 时，随机窗口为 213、231、321 的极限概率依次为 1/2、1/2、0。321 窗口总数在奇、偶格点上具有不同权重，共享高斯形状，方差渐近于 $`2n/(\log n)^2`$。 | 已证明 · [极限频率](proofs/consecutive-pattern-frequencies/proof.zh-CN.md) · [首项常数](proofs/consecutive-pattern-frequencies/leading-constant.zh-CN.md) · [Lambert W 估计](proofs/consecutive-pattern-frequencies/lambert-estimate.zh-CN.md) · [高斯波动](proofs/consecutive-pattern-frequencies/singleton-fluctuations.zh-CN.md) · [单点段数的局部极限](proofs/consecutive-pattern-frequencies/local-limit.zh-CN.md) · [321 窗口数的局部极限](proofs/consecutive-pattern-frequencies/window-321-local.zh-CN.md) · [奇偶质量余项](proofs/consecutive-pattern-frequencies/parity-remainder.zh-CN.md) |
-| 树的零强制集单峰性 | 对至少两点的树，若顶点数 $`n`$ 与叶数 $`L`$ 满足 $`n\ge4L^2-6L-1`$，普通计数弱单峰。所有三臂树及脊点数充分大的毛虫树也弱单峰。一般树的问题仍待解决。 | 阶段成果 · [单峰判据](proofs/zero-forcing-trees/witness-width.zh-CN.md) · [长脊定理](proofs/zero-forcing-trees/long-spines.zh-CN.md) · [结果与证明](proofs/zero-forcing-trees/README.zh-CN.md) |
-| [三维一般位置向量的子集和](https://github.com/puzi12138/general-position-subset-sums/blob/main/README.zh-CN.md) | 任三线性无关时，不同子集和的最少个数为 $`\Theta(n^5)`$。恰选 $`h`$ 项且 $`n^{1/6}\le h\le\sqrt n`$ 时，最少个数为 $`\Theta(h^3n^{3/2})`$。 | 已证明 · [全部子集和](proofs/general-position-subset-sums/proof.zh-CN.md) · [平方根层及以上](proofs/general-position-subset-sums/sparse-layer.zh-CN.md) · [六次根至平方根层](proofs/general-position-subset-sums/sixth-root-layer.zh-CN.md) · [十次根层与四维格点](proofs/general-position-subset-sums/tenth-root-layer.zh-CN.md) · [更薄的层](proofs/general-position-subset-sums/very-thin.zh-CN.md) · [四维格盒帽集](proofs/general-position-subset-sums/grid-capacity.zh-CN.md) |
-| 四维整数格盒中的帽集 | 八个对角方向给出的下界系数为 $`15\cdot2^{5/3}/16`$。帽容量除以 $`L^{8/3}`$ 的极限等于所有有限盒比值的上确界。 | [定理、证明及相关篇目](proofs/general-position-subset-sums/affine-caps.zh-CN.md) |
-| 凸六边形的外接四边形面积 | 最小外接弦四边形面积与六边形面积之比在仿射正六边形处取得严格局部极大值 $`4/3`$。有两对平行边时也有这一锐上界。一般猜想仍开放。若有反例，则在有限个至多五维的代数集合上可找到达到全局最大比的反例。 | 阶段成果 · [反例的五维归约](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.zh-CN.md) · [局部极大性与三阶对称](proofs/hexagon-chord-quadrilaterals/local-maximum.zh-CN.md) · [双边线性估计](proofs/hexagon-chord-quadrilaterals/linear-stability.zh-CN.md) · [平行边与交替支撑](proofs/hexagon-chord-quadrilaterals/parallel-sides.zh-CN.md) · [原猜想](https://arxiv.org/html/2610.08168v1#S2) |
-| [整数线上最近前驱树的原点度数](https://github.com/puzi12138/nearest-predecessor-root-degree/blob/main/README.zh-CN.md) | 各整数独立均匀到达，每点连接最近的较早点，等距取左。原点度数 $`D`$ 满足 $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$，其中 $`B>0`$。 | 已证明 $`K=1`$ 的情形 · [Huang，猜想 4.11](https://arxiv.org/html/2611.29929v1#S4.Thmtheorem11) |
-| [奇数分拆中的钩长偏差](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/README.zh-CN.md) | 在 13 的奇数部件分拆中，钩长为 10 的格子有 5 个，钩长为 11 的格子有 6 个。取 $`(k,n)=(10,13)`$ 即得反例。 | 原表述已有反例 · [偶数钩长 8 至 20 的精确符号与末次负差界](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.zh-CN.md) · [Qu–Zang，猜想 1.7（v1）](https://arxiv.org/html/2501.13753v1#S1.Thmthm7) |
+[部分已证明与待解问题](#部分已证明与待解问题) · [已有定理与反例](#已有定理与反例) · [特定情形与构造](#特定情形与构造)
+
+展开课题可查看结论和证明入口。
+
+### 部分已证明与待解问题
+
+<details>
+<summary><strong>Toeplitz 带宽与平方和</strong> · 收敛已证明 · Proved (convergence) · 精确阈值待解 · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+对实 Toeplitz 矩阵，使 Böttcher–Wenzel 型可表为平方和的最大半带宽除以矩阵阶数后无条件收敛。极限等于连续乘子首次达到 1 的带宽比例。 已证极限严格大于 0.960096，且小于 1。 已有数学证明保证有理数搜索会返回宽度小于 0.00799 的区间，包含乘子等于 1 的所有比例。具体的有理夹逼端点仍待求出。
+
+[完整证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/d1ad3d610cd2781e39c7ec045f9761ea1c2a4fbf/proofs/toeplitz-sos-threshold-selection.zh-CN.md) · [带宽界](proofs/banded-toeplitz-bw.zh-CN.md) · [连续变分刻画](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [极限的数值界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b7cee05d766a03e7480e22764f0f1d262bab9b6a/proofs/threshold-location/toeplitz-threshold-location.zh-CN.md) · [区间搜索的停机证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b16d4bb2f32fc468254d16aa45ba8d037f3262c8/proofs/threshold-location/threshold-bracketing.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>四点均匀卷积</strong> · 部分已证明 · Partially proved</summary>
+
+两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？
+
+[中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) · [整数均值的例子](proofs/four-point-integer-mean-examples.zh-CN.md) · [半群判据](proofs/four-point-semigroup-boundary.zh-CN.md) · [逐支撑判定](proofs/four-point-fixed-support-decision.zh-CN.md) · [重叠传播](proofs/four-point-overlap-propagation.zh-CN.md) · [全实权重定理](proofs/four-point-totally-real-reflection.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>加权树染色</strong> · 部分已证明 · Partially proved</summary>
+
+路径何时使合法染色总权重最小？等权附近对所有树成立，另有多类双分叉树满足比较。
+
+[定理与证明](proofs/weighted-tree-colorings.zh-CN.md) · [四种不同权值](proofs/weighted-tree-colorings-four-values.zh-CN.md) · [四色十四叶](proofs/weighted-tree-colorings-fourteen-leaves.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>树的零强制集单峰性</strong> · 部分已证明 · Partially proved</summary>
+
+对至少两点的树，若顶点数 $`n`$ 与叶数 $`L`$ 满足 $`n\ge4L^2-6L-1`$，普通计数弱单峰。所有三臂树及脊点数充分大的毛虫树也弱单峰。一般树的问题仍待解决。
+
+[单峰判据](proofs/zero-forcing-trees/witness-width.zh-CN.md) · [长脊定理](proofs/zero-forcing-trees/long-spines.zh-CN.md) · [结果与证明](proofs/zero-forcing-trees/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>四维整数格盒中的帽集</strong> · 极限公式和下界已证明 · Proved · 最佳增长阶待定</summary>
+
+八个对角方向给出的下界系数为 $`15\cdot2^{5/3}/16`$。帽容量除以 $`L^{8/3}`$ 的极限等于所有有限盒比值的上确界。
+
+[定理、证明及相关篇目](proofs/general-position-subset-sums/affine-caps.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>凸六边形的外接四边形面积</strong> · 部分已证明 · Partially proved</summary>
+
+最小外接弦四边形面积与六边形面积之比在仿射正六边形处取得严格局部极大值 $`4/3`$。有两对平行边时也有这一锐上界。一般猜想仍开放。若有反例，则在有限个至多五维的代数集合上可找到达到全局最大比的反例。
+
+[反例的五维归约](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.zh-CN.md) · [局部极大性与三阶对称](proofs/hexagon-chord-quadrilaterals/local-maximum.zh-CN.md) · [双边线性估计](proofs/hexagon-chord-quadrilaterals/linear-stability.zh-CN.md) · [平行边与交替支撑](proofs/hexagon-chord-quadrilaterals/parallel-sides.zh-CN.md) · [原猜想](https://arxiv.org/html/2610.08168v1#S2)
+
+</details>
+
+### 已有定理与反例
+
+<details>
+<summary><strong>多标签分配的贪心紧界</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+固定标签数且各标签的整数容量相同时，在 $`0\le\beta\lt\alpha\lt1`$ 下，有序候选清单给出精确最坏贪心比。有限容量比值以显式 $`O(n^{-1})`$ 误差界逼近等容量极限。三个标签各有三个名额、曲率为 (0.9, 0.2) 时，精确值为 8694/27065。 子模曲率为一时，有理递推给出至少两个标签、任意预定正整数容量的精确最坏比。
+
+[主要结果](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md) · [有限等容量证明](https://github.com/puzi12138/k-bp-greedy-ratios/blob/4956465fa8e7a3b2d54172b878ca5e6a7bf89796/proofs/k-bp-finite-branches/finite-branch-index.zh-CN.md) · [指定容量比例](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-fixed-n-directions/capacity-directions.zh-CN.md) · [曲率一的任意容量公式](https://github.com/puzi12138/k-bp-greedy-ratios/blob/2d4455b1010e123c2ffbc83a2028b313d9e47881/proofs/k-bp-alpha-one-capacities/general.zh-CN.md) · [切换点、精确求值与同比扩容](https://github.com/puzi12138/k-bp-greedy-ratios/blob/cdf882df616f94eb1475fa1c04013dfad5fa475c/proofs/k-bp-alpha-one-followup/REPRODUCE.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>树上共同最优运输</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+树的最大度数至多为四时，共同实现各对 $W_1$ 距离有精确的子族检验规模，从五度起不存在统一的有限检验规模。
+
+[分类与证明](https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>半距离球面游走</strong> · 维数分类已证明 · Proved · <a href="https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+在 2 至 5 维的每个有界 $C^1$ 域中，首次到达边界薄层的步数经归一化后有高斯极限。从 6 维起，每个维数都有反例。
+
+[维数分类与证明](https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>重复实验的 Blackwell 支配</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。
+
+[判据与证明](https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>多边形的随机宽度</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+固定周长和边数后，存在使均匀随机方向宽度的每一种凸损失期望都最小的凸多边形，当且仅当边数有大于 1 的奇因子。共同最优形恰为 Reinhardt 多边形。
+
+[完整分类与证明](https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>偶环快慢时钟</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+在快慢指数时钟各半的偶环上，交替布置使随机贪心选点的期望入选数最大。
+
+[证明与证书](https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>二进制单通配符环</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+每窗一个通配符、每词恰匹配一次的二进制环，其大于等于二的可行阶数恰为 $4,8,16,\ldots$。
+
+[分类与构造](https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>排列版 Penney 游戏</strong> · 锐渐近式已证明 · Proved · <a href="https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+将先手排列模式的末项移到开头作为应对，此策略的最小胜率优势有精确的渐近公式。
+
+[渐近公式与证明](https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>有限移位下的首次因数和峰值</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+对给定的有限非零移位集 $H$，求得使各 $k+h$ 为正且 $\sigma(k)>t\sigma(k+h)$ 对所有 $h\in H$ 成立的最小正整数 $k$ 的渐近公式。
+
+[渐近定理](https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>数位乘积循环</strong> · 精确算法已证明 · Proved · <a href="https://github.com/puzi12138/digit-product-cycles/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+对任意正整数乘数上限，有限图算法都能精确给出可回到自身的最大正整数。已实际算到上限 50。
+
+[归约与核验](proofs/digit-product-cycles.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>连续排列模式的极限频率</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/consecutive-pattern-frequencies/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+连续回避 123、132、312 时，随机窗口为 213、231、321 的极限概率依次为 1/2、1/2、0。321 窗口总数在奇、偶格点上具有不同权重，共享高斯形状，方差渐近于 $`2n/(\log n)^2`$。
+
+[极限频率](proofs/consecutive-pattern-frequencies/proof.zh-CN.md) · [首项常数](proofs/consecutive-pattern-frequencies/leading-constant.zh-CN.md) · [Lambert W 估计](proofs/consecutive-pattern-frequencies/lambert-estimate.zh-CN.md) · [高斯波动](proofs/consecutive-pattern-frequencies/singleton-fluctuations.zh-CN.md) · [单点段数的局部极限](proofs/consecutive-pattern-frequencies/local-limit.zh-CN.md) · [321 窗口数的局部极限](proofs/consecutive-pattern-frequencies/window-321-local.zh-CN.md) · [奇偶质量余项](proofs/consecutive-pattern-frequencies/parity-remainder.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>三维一般位置向量的子集和</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/general-position-subset-sums/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+任三线性无关时，不同子集和的最少个数为 $`\Theta(n^5)`$。恰选 $`h`$ 项且 $`n^{1/6}\le h\le\sqrt n`$ 时，最少个数为 $`\Theta(h^3n^{3/2})`$。
+
+[全部子集和](proofs/general-position-subset-sums/proof.zh-CN.md) · [平方根层及以上](proofs/general-position-subset-sums/sparse-layer.zh-CN.md) · [六次根至平方根层](proofs/general-position-subset-sums/sixth-root-layer.zh-CN.md) · [十次根层与四维格点](proofs/general-position-subset-sums/tenth-root-layer.zh-CN.md) · [更薄的层](proofs/general-position-subset-sums/very-thin.zh-CN.md) · [四维格盒帽集](proofs/general-position-subset-sums/grid-capacity.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>整数线上最近前驱树的原点度数</strong> · 已证明 · Proved · K = 1 · <a href="https://github.com/puzi12138/nearest-predecessor-root-degree/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+各整数独立均匀到达，每点连接最近的较早点，等距取左。原点度数 $`D`$ 满足 $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$，其中 $`B>0`$。
+
+已证明 $`K=1`$ 的情形.
+
+[Huang，猜想 4.11](https://arxiv.org/html/2611.29929v1#S4.Thmtheorem11)
+
+</details>
+
+<details>
+<summary><strong>奇数分拆中的钩长偏差</strong> · 原猜想已否证 · Disproved · <a href="https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+在 13 的奇数部件分拆中，钩长为 10 的格子有 5 个，钩长为 11 的格子有 6 个。取 $`(k,n)=(10,13)`$ 即得反例。
+
+[偶数钩长 8 至 20 的精确符号与末次负差界](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.zh-CN.md) · [Qu–Zang，猜想 1.7（v1）](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
+
+</details>
+
+### 特定情形与构造
+
+<details>
+<summary><strong>三数和为平方数</strong> · 已证明 · Proved · 五整数情形</summary>
+
+五个互异整数的任意三数和均为平方数时，总和的最小值为 306,618，且取等的集合唯一。
+
+[最小值与证明](proofs/square-triples.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>六格数字方程</strong> · 已证明 · Proved · 唯一性构造 · <a href="https://github.com/puzi12138/unique-six-slot-digit-equation/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+在恰用三种数字的条件下，构造了具有唯一填法的六格方程，其解使用数字 $1,8,9$。
+
+[唯一性证明](proofs/unique-digit-equation.zh-CN.md)
+
+</details>
+
+<details>
+<summary>
+
+**用少量数字逼近 $e$** · 误差界已证明 · Proved (error bounds) · 最优性待解
+
+</summary>
+
+两个表达式改进了 $e$ 的数字逼近表中的五位和六位条目。
+
+[表达式与误差界](proofs/compound-interest.zh-CN.md)
+
+</details>
+
+<details>
+<summary><strong>方格棋盘中的最长蛇形</strong> · 11×11 与 12×12 计数已核验 · Verified</summary>
+
+按平移、旋转和反射去重后， $11\times11$ 棋盘上有 297 种最长蛇形， $12\times12$ 棋盘上有 144 种。
+
+[计数证明](proofs/grid-snakes.zh-CN.md)
+
+</details>

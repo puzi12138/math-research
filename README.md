@@ -4,29 +4,234 @@
 
 ## Topics
 
-| Topic | Question or result | Status and proofs |
-| --- | --- | --- |
-| [Greedy multilabel assignment](https://github.com/puzi12138/k-bp-greedy-ratios) | For every fixed label count with equal integer capacities, an ordered list of candidates gives the exact worst-case greedy ratio when $`0\le\beta\lt\alpha\lt1`$. The finite ratios approximate the equal-capacity limit with an explicit $`O(n^{-1})`$ error bound. Three labels with three slots each give 8694/27065 at curvatures (0.9, 0.2). At actual submodular curvature one, a rational recurrence gives the exact ratio for every prescribed positive integer capacity vector on two or more labels. | [Main results](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.md) · [Finite equal capacities](https://github.com/puzi12138/k-bp-greedy-ratios/blob/4956465fa8e7a3b2d54172b878ca5e6a7bf89796/proofs/k-bp-finite-branches/finite-branch-index.md) · [Capacity proportions](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-fixed-n-directions/capacity-directions.md) · [Arbitrary capacities at curvature one](https://github.com/puzi12138/k-bp-greedy-ratios/blob/2d4455b1010e123c2ffbc83a2028b313d9e47881/proofs/k-bp-alpha-one-capacities/general.md) · [Switches, evaluation, and scaling](https://github.com/puzi12138/k-bp-greedy-ratios/blob/cdf882df616f94eb1475fa1c04013dfad5fa475c/proofs/k-bp-alpha-one-followup/REPRODUCE.md) |
-| [Toeplitz bandwidth and sums of squares](https://github.com/puzi12138/toeplitz-sos-bandwidth) | For real Toeplitz matrices, the largest half-bandwidth admitting a sum-of-squares representation of the Böttcher–Wenzel form, divided by the matrix order, converges. Its limit is the first bandwidth ratio where the continuous multiplier reaches one. The limit is greater than 0.960096 and strictly below one. A rational search is proved to terminate with an interval of width below 0.00799 containing every ratio where the multiplier equals one. Specific rational endpoints remain to be computed. | [Proof](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/d1ad3d610cd2781e39c7ec045f9761ea1c2a4fbf/proofs/toeplitz-sos-threshold-selection.md) · [Earlier bandwidth bounds](proofs/banded-toeplitz-bw.md) · [Continuum formulation](proofs/toeplitz-sos-bandwidth-limit.md) · [Threshold bounds](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b7cee05d766a03e7480e22764f0f1d262bab9b6a/proofs/threshold-location/toeplitz-threshold-location.md) · [Certified interval search](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b16d4bb2f32fc468254d16aa45ba8d037f3262c8/proofs/threshold-location/threshold-bracketing.md) |
-| Uniform convolution with four-point support | If two independent finitely supported integer variables sum to a uniform law on its support and one variable takes four values, must each variable be uniform on its own support? | Partial results · [Midpoint theorem](proofs/four-point-midpoint-all.md) · [Finite weight candidates](proofs/four-point-finite-candidates.md) · [Further support families](proofs/four-point-initial-progression.md) · [Gap bound](proofs/four-point-gap-bound.md) · [Integer-mean examples](proofs/four-point-integer-mean-examples.md) · [Semigroup test](proofs/four-point-semigroup-boundary.md) · [Fixed-support decision](proofs/four-point-fixed-support-decision.md) · [Overlap propagation](proofs/four-point-overlap-propagation.md) · [Totally real weights](proofs/four-point-totally-real-reflection.md) |
-| [Simultaneously optimal transport on trees](https://github.com/puzi12138/tree-simultaneous-optimal-transport) | There is a sharp test size for simultaneous pairwise $W_1$ optimality on trees of degree bound at most four, and no finite bound from degree five onward. | Proved · [Classification and proofs](https://github.com/puzi12138/tree-simultaneous-optimal-transport) |
-| Weighted tree colorings | When does the path minimize the total weight of proper colorings? The comparison holds near equal weights on all trees and for additional families with two branching vertices. | Partial results · [Theorems and proofs](proofs/weighted-tree-colorings.md) · [Four weight values](proofs/weighted-tree-colorings-four-values.md) · [Four colors and fourteen leaves](proofs/weighted-tree-colorings-fourteen-leaves.md) |
-| [Half-distance walk on spheres](https://github.com/puzi12138/half-distance-walk-on-spheres) | The normalized first-passage step count has a Gaussian limit on every bounded $C^1$ domain in dimensions 2–5. In every dimension 6 and higher, some bounded $C^1$ domains violate this limit. | Proved · [Dimension classification and proofs](https://github.com/puzi12138/half-distance-walk-on-spheres) |
-| [Repeated Blackwell dominance](https://github.com/puzi12138/sparse-blackwell-dominance) | A criterion determines eventual Blackwell dominance for finite two-state experiments on a common geometric likelihood-ratio grid with the same extreme ratios. | Proved · [Criterion and proofs](https://github.com/puzi12138/sparse-blackwell-dominance) |
-| [Random widths of polygons](https://github.com/puzi12138/polygon-width-convex-order) | At fixed perimeter and side count, a convex polygon minimizing every expected convex loss of width in a uniformly random direction exists exactly when the side count has an odd divisor greater than one. The common minimizers are the Reinhardt polygons. | Proved · [Complete classification and proofs](https://github.com/puzi12138/polygon-width-convex-order) |
-| [Fast and slow clocks on even cycles](https://github.com/puzi12138/alternating-cycle-clocks) | In random greedy selection on an even cycle with equal numbers of fast and slow exponential clocks, alternating the rates maximizes the expected number of selected vertices. | Proved · [Proof and certificates](https://github.com/puzi12138/alternating-cycle-clocks) |
-| [Binary single-wildcard cycles](https://github.com/puzi12138/binary-single-wildcard-upcycles) | Binary universal partial cycles with one wildcard per window exist, for orders at least two, exactly at orders $4,8,16,\ldots$. | Proved · [Classification and construction](https://github.com/puzi12138/binary-single-wildcard-upcycles) |
-| [Penney's game for permutations](https://github.com/puzi12138/permutation-penney-rotation) | The smallest winning advantage of moving the last entry of the first player's pattern to the front has a sharp asymptotic formula. | Proved · [Asymptotic formula and proof](https://github.com/puzi12138/permutation-penney-rotation) |
-| [First divisor-sum peaks](https://github.com/puzi12138/divisor-sum-peaks) | An asymptotic formula gives the first integer whose divisor sum exceeds those at every prescribed nonzero shift by a given factor. | Proved · [Asymptotic theorem](https://github.com/puzi12138/divisor-sum-peaks) |
-| [Digit-product cycles](https://github.com/puzi12138/digit-product-cycles) | For every positive integer multiplier cap, a finite graph algorithm gives the exact largest positive integer that can return to itself. The algorithm has been run for caps through 50. | Proved · [Reduction and checks](proofs/digit-product-cycles.md) |
-| Square triple sums | Five distinct integers whose every triple sums to a square have minimum total 306,618, attained by a unique set. | Proved for five integers · [Minimum and proof](proofs/square-triples.md) |
-| [Six-slot digit equation](https://github.com/puzi12138/unique-six-slot-digit-equation) | A six-slot equation has a unique filling under the constraint of exactly three distinct digits, and its solution uses $1,8,9$. | Construction proved · [Uniqueness proof](proofs/unique-digit-equation.md) |
-| Approximating $e$ with few digits | Two expressions improve the five- and six-digit entries in a table of approximations to $e$. | Bounds verified · [Expressions and error bounds](proofs/compound-interest.md) |
-| Longest snakes on square grids | Up to translation, rotation and reflection, there are 297 longest snake shapes on the $11\times11$ grid and 144 on the $12\times12$ grid. | Counts verified · [Counting proof](proofs/grid-snakes.md) |
-| [Local frequencies in consecutive pattern avoidance](https://github.com/puzi12138/consecutive-pattern-frequencies) | With consecutive 123, 132 and 312 forbidden, the limiting window probabilities of 213, 231 and 321 are 1/2, 1/2 and 0. The 321 count has different even- and odd-site weights under a common Gaussian profile with asymptotic variance $`2n/(\log n)^2`$. | Proved · [Limiting frequencies](proofs/consecutive-pattern-frequencies/proof.md) · [Leading constant](proofs/consecutive-pattern-frequencies/leading-constant.md) · [Lambert W estimate](proofs/consecutive-pattern-frequencies/lambert-estimate.md) · [Gaussian fluctuations](proofs/consecutive-pattern-frequencies/singleton-fluctuations.md) · [Local singleton probabilities](proofs/consecutive-pattern-frequencies/local-limit.md) · [Local 321 probabilities](proofs/consecutive-pattern-frequencies/window-321-local.md) · [Parity-mass remainder](proofs/consecutive-pattern-frequencies/parity-remainder.md) |
-| Zero forcing on trees | A nontrivial tree with $`n`$ vertices and $`L`$ leaves has weakly unimodal ordinary counts when $`n\ge4L^2-6L-1`$. All three-arm trees and all caterpillars with a sufficiently long spine also have weakly unimodal counts. The general tree question remains open. | Partial results · [Unimodality criterion](proofs/zero-forcing-trees/witness-width.md) · [Long spines](proofs/zero-forcing-trees/long-spines.md) · [Results and proofs](proofs/zero-forcing-trees/README.md) |
-| [Subset sums in three-dimensional general position](https://github.com/puzi12138/general-position-subset-sums) | With every triple linearly independent, the minimum number of distinct subset sums is $`\Theta(n^5)`$. For sums of exactly $`h`$ vectors with $`n^{1/6}\le h\le\sqrt n`$, the minimum is $`\Theta(h^3n^{3/2})`$. | Proved · [All subset sums](proofs/general-position-subset-sums/proof.md) · [Square-root and larger layers](proofs/general-position-subset-sums/sparse-layer.md) · [Sixth-root to square-root layers](proofs/general-position-subset-sums/sixth-root-layer.md) · [Tenth-root layers and lattice caps](proofs/general-position-subset-sums/tenth-root-layer.md) · [Thinner layers](proofs/general-position-subset-sums/very-thin.md) · [Four-dimensional lattice caps](proofs/general-position-subset-sums/grid-capacity.md) |
-| Caps in four-dimensional integer boxes | Eight diagonal directions give a lower-bound coefficient of $`15\cdot2^{5/3}/16`$. The limit of the capacity divided by $`L^{8/3}`$ equals the supremum of the finite-box ratios. | [Theorems, proofs and companion papers](proofs/general-position-subset-sums/affine-caps.md) |
-| Circumscribed quadrilateral area for convex hexagons | The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3`$ at the affine-regular hexagon. The same sharp bound holds for two pairs of parallel sides. If the open general conjecture fails, some maximizer lies on one of finitely many algebraic sets of dimension at most five. | Partial results · [Five-dimensional reduction](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.md) · [Local maximum and threefold symmetry](proofs/hexagon-chord-quadrilaterals/local-maximum.md) · [Linear stability](proofs/hexagon-chord-quadrilaterals/linear-stability.md) · [Parallel sides and alternating supports](proofs/hexagon-chord-quadrilaterals/parallel-sides.md) · [Original conjecture](https://arxiv.org/html/2610.08168v1#S2) |
-| [The root degree of the nearest-predecessor tree on the integer line](https://github.com/puzi12138/nearest-predecessor-root-degree) | With independent uniform arrivals, each integer joins the nearest earlier site, choosing left in a tie. The degree $`D`$ at the origin satisfies $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$ for some $`B>0`$. | Proved for $`K=1`$ · [Huang, Conjecture 4.11](https://arxiv.org/html/2611.29929v1#S4.Thmtheorem11) |
-| [Hook-length bias in partitions into odd parts](https://github.com/puzi12138/hook-length-bias-odd-partitions) | The partitions of 13 into odd parts contain five cells of hook length 10 and six of hook length 11, reversing the proposed inequality for $`k=10`$. | Disproved as stated · [Exact signs for even lengths 8–20 and bounds for the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.md) · [Qu–Zang, Conjecture 1.7 (v1)](https://arxiv.org/html/2501.13753v1#S1.Thmthm7) |
+[Open questions](#open-questions) · [Theorems and counterexamples](#theorems-and-counterexamples) · [Specific cases and constructions](#specific-cases-and-constructions)
+
+Expand a topic to read its result and find the proofs.
+
+### Open questions
+
+<details>
+<summary><strong>Toeplitz bandwidth and sums of squares</strong> · Proved (convergence) · Exact threshold open · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth">Repository</a></summary>
+
+For real Toeplitz matrices, the largest half-bandwidth admitting a sum-of-squares representation of the Böttcher–Wenzel form, divided by the matrix order, converges. Its limit is the first bandwidth ratio where the continuous multiplier reaches one. The limit is greater than 0.960096 and strictly below one. A rational search is proved to terminate with an interval of width below 0.00799 containing every ratio where the multiplier equals one. Specific rational endpoints remain to be computed.
+
+[Proof](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/d1ad3d610cd2781e39c7ec045f9761ea1c2a4fbf/proofs/toeplitz-sos-threshold-selection.md) · [Earlier bandwidth bounds](proofs/banded-toeplitz-bw.md) · [Continuum formulation](proofs/toeplitz-sos-bandwidth-limit.md) · [Threshold bounds](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b7cee05d766a03e7480e22764f0f1d262bab9b6a/proofs/threshold-location/toeplitz-threshold-location.md) · [Certified interval search](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b16d4bb2f32fc468254d16aa45ba8d037f3262c8/proofs/threshold-location/threshold-bracketing.md)
+
+</details>
+
+<details>
+<summary><strong>Uniform convolution with four-point support</strong> · Partially proved</summary>
+
+If two independent finitely supported integer variables sum to a uniform law on its support and one variable takes four values, must each variable be uniform on its own support?
+
+[Midpoint theorem](proofs/four-point-midpoint-all.md) · [Finite weight candidates](proofs/four-point-finite-candidates.md) · [Further support families](proofs/four-point-initial-progression.md) · [Gap bound](proofs/four-point-gap-bound.md) · [Integer-mean examples](proofs/four-point-integer-mean-examples.md) · [Semigroup test](proofs/four-point-semigroup-boundary.md) · [Fixed-support decision](proofs/four-point-fixed-support-decision.md) · [Overlap propagation](proofs/four-point-overlap-propagation.md) · [Totally real weights](proofs/four-point-totally-real-reflection.md)
+
+</details>
+
+<details>
+<summary><strong>Weighted tree colorings</strong> · Partially proved</summary>
+
+When does the path minimize the total weight of proper colorings? The comparison holds near equal weights on all trees and for additional families with two branching vertices.
+
+[Theorems and proofs](proofs/weighted-tree-colorings.md) · [Four weight values](proofs/weighted-tree-colorings-four-values.md) · [Four colors and fourteen leaves](proofs/weighted-tree-colorings-fourteen-leaves.md)
+
+</details>
+
+<details>
+<summary><strong>Zero forcing on trees</strong> · Partially proved</summary>
+
+A nontrivial tree with $`n`$ vertices and $`L`$ leaves has weakly unimodal ordinary counts when $`n\ge4L^2-6L-1`$. All three-arm trees and all caterpillars with a sufficiently long spine also have weakly unimodal counts. The general tree question remains open.
+
+[Unimodality criterion](proofs/zero-forcing-trees/witness-width.md) · [Long spines](proofs/zero-forcing-trees/long-spines.md) · [Results and proofs](proofs/zero-forcing-trees/README.md)
+
+</details>
+
+<details>
+<summary><strong>Caps in four-dimensional integer boxes</strong> · Proved (limit formula and lower bound) · Sharp growth open</summary>
+
+Eight diagonal directions give a lower-bound coefficient of $`15\cdot2^{5/3}/16`$. The limit of the capacity divided by $`L^{8/3}`$ equals the supremum of the finite-box ratios.
+
+[Theorems, proofs and companion papers](proofs/general-position-subset-sums/affine-caps.md)
+
+</details>
+
+<details>
+<summary><strong>Circumscribed quadrilateral area for convex hexagons</strong> · Partially proved</summary>
+
+The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3`$ at the affine-regular hexagon. The same sharp bound holds for two pairs of parallel sides. If the open general conjecture fails, some maximizer lies on one of finitely many algebraic sets of dimension at most five.
+
+[Five-dimensional reduction](proofs/hexagon-chord-quadrilaterals/counterexample-reduction.md) · [Local maximum and threefold symmetry](proofs/hexagon-chord-quadrilaterals/local-maximum.md) · [Linear stability](proofs/hexagon-chord-quadrilaterals/linear-stability.md) · [Parallel sides and alternating supports](proofs/hexagon-chord-quadrilaterals/parallel-sides.md) · [Original conjecture](https://arxiv.org/html/2610.08168v1#S2)
+
+</details>
+
+### Theorems and counterexamples
+
+<details>
+<summary><strong>Greedy multilabel assignment</strong> · Proved · <a href="https://github.com/puzi12138/k-bp-greedy-ratios">Repository</a></summary>
+
+For every fixed label count with equal integer capacities, an ordered list of candidates gives the exact worst-case greedy ratio when $`0\le\beta\lt\alpha\lt1`$. The finite ratios approximate the equal-capacity limit with an explicit $`O(n^{-1})`$ error bound. Three labels with three slots each give 8694/27065 at curvatures (0.9, 0.2). At actual submodular curvature one, a rational recurrence gives the exact ratio for every prescribed positive integer capacity vector on two or more labels.
+
+[Main results](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.md) · [Finite equal capacities](https://github.com/puzi12138/k-bp-greedy-ratios/blob/4956465fa8e7a3b2d54172b878ca5e6a7bf89796/proofs/k-bp-finite-branches/finite-branch-index.md) · [Capacity proportions](https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/proofs/k-bp-fixed-n-directions/capacity-directions.md) · [Arbitrary capacities at curvature one](https://github.com/puzi12138/k-bp-greedy-ratios/blob/2d4455b1010e123c2ffbc83a2028b313d9e47881/proofs/k-bp-alpha-one-capacities/general.md) · [Switches, evaluation, and scaling](https://github.com/puzi12138/k-bp-greedy-ratios/blob/cdf882df616f94eb1475fa1c04013dfad5fa475c/proofs/k-bp-alpha-one-followup/REPRODUCE.md)
+
+</details>
+
+<details>
+<summary><strong>Simultaneously optimal transport on trees</strong> · Proved · <a href="https://github.com/puzi12138/tree-simultaneous-optimal-transport">Repository</a></summary>
+
+There is a sharp test size for simultaneous pairwise $W_1$ optimality on trees of degree bound at most four, and no finite bound from degree five onward.
+
+[Classification and proofs](https://github.com/puzi12138/tree-simultaneous-optimal-transport)
+
+</details>
+
+<details>
+<summary><strong>Half-distance walk on spheres</strong> · Proved (dimension classification) · <a href="https://github.com/puzi12138/half-distance-walk-on-spheres">Repository</a></summary>
+
+The normalized first-passage step count has a Gaussian limit on every bounded $C^1$ domain in dimensions 2–5. In every dimension 6 and higher, some bounded $C^1$ domains violate this limit.
+
+[Dimension classification and proofs](https://github.com/puzi12138/half-distance-walk-on-spheres)
+
+</details>
+
+<details>
+<summary><strong>Repeated Blackwell dominance</strong> · Proved · <a href="https://github.com/puzi12138/sparse-blackwell-dominance">Repository</a></summary>
+
+A criterion determines eventual Blackwell dominance for finite two-state experiments on a common geometric likelihood-ratio grid with the same extreme ratios.
+
+[Criterion and proofs](https://github.com/puzi12138/sparse-blackwell-dominance)
+
+</details>
+
+<details>
+<summary><strong>Random widths of polygons</strong> · Proved · <a href="https://github.com/puzi12138/polygon-width-convex-order">Repository</a></summary>
+
+At fixed perimeter and side count, a convex polygon minimizing every expected convex loss of width in a uniformly random direction exists exactly when the side count has an odd divisor greater than one. The common minimizers are the Reinhardt polygons.
+
+[Complete classification and proofs](https://github.com/puzi12138/polygon-width-convex-order)
+
+</details>
+
+<details>
+<summary><strong>Fast and slow clocks on even cycles</strong> · Proved · <a href="https://github.com/puzi12138/alternating-cycle-clocks">Repository</a></summary>
+
+In random greedy selection on an even cycle with equal numbers of fast and slow exponential clocks, alternating the rates maximizes the expected number of selected vertices.
+
+[Proof and certificates](https://github.com/puzi12138/alternating-cycle-clocks)
+
+</details>
+
+<details>
+<summary><strong>Binary single-wildcard cycles</strong> · Proved · <a href="https://github.com/puzi12138/binary-single-wildcard-upcycles">Repository</a></summary>
+
+Binary universal partial cycles with one wildcard per window exist, for orders at least two, exactly at orders $4,8,16,\ldots$.
+
+[Classification and construction](https://github.com/puzi12138/binary-single-wildcard-upcycles)
+
+</details>
+
+<details>
+<summary><strong>Penney&#x27;s game for permutations</strong> · Proved (sharp asymptotic) · <a href="https://github.com/puzi12138/permutation-penney-rotation">Repository</a></summary>
+
+The smallest winning advantage of moving the last entry of the first player's pattern to the front has a sharp asymptotic formula.
+
+[Asymptotic formula and proof](https://github.com/puzi12138/permutation-penney-rotation)
+
+</details>
+
+<details>
+<summary><strong>First divisor-sum peaks</strong> · Proved · <a href="https://github.com/puzi12138/divisor-sum-peaks">Repository</a></summary>
+
+An asymptotic formula gives the first integer whose divisor sum exceeds those at every prescribed nonzero shift by a given factor.
+
+[Asymptotic theorem](https://github.com/puzi12138/divisor-sum-peaks)
+
+</details>
+
+<details>
+<summary><strong>Digit-product cycles</strong> · Proved (exact algorithm) · <a href="https://github.com/puzi12138/digit-product-cycles">Repository</a></summary>
+
+For every positive integer multiplier cap, a finite graph algorithm gives the exact largest positive integer that can return to itself. The algorithm has been run for caps through 50.
+
+[Reduction and checks](proofs/digit-product-cycles.md)
+
+</details>
+
+<details>
+<summary><strong>Local frequencies in consecutive pattern avoidance</strong> · Proved · <a href="https://github.com/puzi12138/consecutive-pattern-frequencies">Repository</a></summary>
+
+With consecutive 123, 132 and 312 forbidden, the limiting window probabilities of 213, 231 and 321 are 1/2, 1/2 and 0. The 321 count has different even- and odd-site weights under a common Gaussian profile with asymptotic variance $`2n/(\log n)^2`$.
+
+[Limiting frequencies](proofs/consecutive-pattern-frequencies/proof.md) · [Leading constant](proofs/consecutive-pattern-frequencies/leading-constant.md) · [Lambert W estimate](proofs/consecutive-pattern-frequencies/lambert-estimate.md) · [Gaussian fluctuations](proofs/consecutive-pattern-frequencies/singleton-fluctuations.md) · [Local singleton probabilities](proofs/consecutive-pattern-frequencies/local-limit.md) · [Local 321 probabilities](proofs/consecutive-pattern-frequencies/window-321-local.md) · [Parity-mass remainder](proofs/consecutive-pattern-frequencies/parity-remainder.md)
+
+</details>
+
+<details>
+<summary><strong>Subset sums in three-dimensional general position</strong> · Proved · <a href="https://github.com/puzi12138/general-position-subset-sums">Repository</a></summary>
+
+With every triple linearly independent, the minimum number of distinct subset sums is $`\Theta(n^5)`$. For sums of exactly $`h`$ vectors with $`n^{1/6}\le h\le\sqrt n`$, the minimum is $`\Theta(h^3n^{3/2})`$.
+
+[All subset sums](proofs/general-position-subset-sums/proof.md) · [Square-root and larger layers](proofs/general-position-subset-sums/sparse-layer.md) · [Sixth-root to square-root layers](proofs/general-position-subset-sums/sixth-root-layer.md) · [Tenth-root layers and lattice caps](proofs/general-position-subset-sums/tenth-root-layer.md) · [Thinner layers](proofs/general-position-subset-sums/very-thin.md) · [Four-dimensional lattice caps](proofs/general-position-subset-sums/grid-capacity.md)
+
+</details>
+
+<details>
+<summary><strong>The root degree of the nearest-predecessor tree on the integer line</strong> · Proved for K = 1 · <a href="https://github.com/puzi12138/nearest-predecessor-root-degree">Repository</a></summary>
+
+With independent uniform arrivals, each integer joins the nearest earlier site, choosing left in a tie. The degree $`D`$ at the origin satisfies $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$ for some $`B>0`$.
+
+Proved for $`K=1`$.
+
+[Huang, Conjecture 4.11](https://arxiv.org/html/2611.29929v1#S4.Thmtheorem11)
+
+</details>
+
+<details>
+<summary><strong>Hook-length bias in partitions into odd parts</strong> · Disproved (original conjecture) · <a href="https://github.com/puzi12138/hook-length-bias-odd-partitions">Repository</a></summary>
+
+The partitions of 13 into odd parts contain five cells of hook length 10 and six of hook length 11, reversing the proposed inequality for $`k=10`$.
+
+[Exact signs for even lengths 8–20 and bounds for the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.md) · [Qu–Zang, Conjecture 1.7 (v1)](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
+
+</details>
+
+### Specific cases and constructions
+
+<details>
+<summary><strong>Square triple sums</strong> · Proved for five integers</summary>
+
+Five distinct integers whose every triple sums to a square have minimum total 306,618, attained by a unique set.
+
+[Minimum and proof](proofs/square-triples.md)
+
+</details>
+
+<details>
+<summary><strong>Six-slot digit equation</strong> · Proved construction · <a href="https://github.com/puzi12138/unique-six-slot-digit-equation">Repository</a></summary>
+
+A six-slot equation has a unique filling under the constraint of exactly three distinct digits, and its solution uses $1,8,9$.
+
+[Uniqueness proof](proofs/unique-digit-equation.md)
+
+</details>
+
+<details>
+<summary>
+
+**Approximating $e$ with few digits** · Proved (error bounds) · Optimality open
+
+</summary>
+
+Two expressions improve the five- and six-digit entries in a table of approximations to $e$.
+
+[Expressions and error bounds](proofs/compound-interest.md)
+
+</details>
+
+<details>
+<summary><strong>Longest snakes on square grids</strong> · Verified for 11×11 and 12×12 boards</summary>
+
+Up to translation, rotation and reflection, there are 297 longest snake shapes on the $11\times11$ grid and 144 on the $12\times12$ grid.
+
+[Counting proof](proofs/grid-snakes.md)
+
+</details>
