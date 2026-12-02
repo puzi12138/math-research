@@ -6,7 +6,7 @@
 
 **定理。** 对每个固定整数 $`D\ge0`$，存在整数 $`m_0(D)`$，使得只要 $`m\ge m_0(D)`$ 且每个 $`q_i`$ 都满足 $`0\le q_i\le D`$，序列 $`(z_j)_{j=0}^n`$ 就弱单峰。在正支撑内，计数在峰前严格递增、峰后严格递减，峰由一项或相邻两项组成。同一阈值适用于所有间隔排列和所有叶簇大小，零长度间隔的比例可以任意。证明给出 $`m_0(D)`$ 的存在性。
 
-令 $`Q(y)=\sum_k c_k y^k`$ 按白点数计成功着色，则 $`z_j=c_{n-j}`$。记 $`M=\sum_{i<m}q_i`$，$`p`$ 为正长度间隔的个数，$`d=2m+M-p`$。下面证明白点数的正支撑恰为 $`\{0,\ldots,d\}`$，并在下列中央区间得到严格对数凹性。
+令 $`Q(y)=\sum_k c_k y^k`$ 按白点数计成功着色，则 $`z_j=c_{n-j}`$。记 $`M=\sum_{i=1}^{m-1}q_i`$，$`p`$ 为正长度间隔的个数，$`d=2m+M-p`$。下面证明白点数的正支撑恰为 $`\{0,\ldots,d\}`$，并在下列中央区间得到严格对数凹性。
 
 ```math
 c_k^2>c_{k-1}c_{k+1}
@@ -43,7 +43,7 @@ Q_O(y)=(1+y)^m\prod_{i\in O}H_{q_i}(y)\prod_{i\notin O}R_{q_i}(y)
 ```math
 \frac{7m}{6}\le \frac m2+|O|+\frac23(m-|O|)
  \le {\mathbb E}_O K\le d-\frac m2,\qquad
-\operatorname{Var}_O K\le\frac{(D^2+2)m}{4}.
+\mathrm{Var}_O K\le\frac{(D^2+2)m}{4}.
 ```
 
 任一整数单峰分布的每个众数距其均值至多 $`6\sigma+1`$，其中 $`\sigma`$ 是标准差。若 $`\sigma>0`$，距均值 $`2\sigma`$ 以内的整数承载至少 $`3/4`$ 的质量。若众数更远，将这一整数区间朝该众数平移其所含整数的个数，即得一个不相交且质量至少同大的区间，矛盾。$`\sigma=0`$ 时结论直接成立。令 $`\ell=\lceil13m/12\rceil`$，$`u=\lfloor d-m/4\rfloor`$。对充分大的 $`m`$，各层的众数均在这两个端点内侧至少两步，因为均值与端点的间距线性增长，而标准差为 $`O_D(\sqrt m)`$。因此所有层在左端不减、右端不增，且覆盖与中央区间的接点。逐项为正的对数凹层 $`O=\varnothing`$ 在第一个众数前严格递增、最后一个众数后严格递减。相加后正支撑内相应两尾仍严格。
@@ -71,12 +71,12 @@ B_{i+1}=a_{i+1}yA_{i+1}+HB_i,\qquad Q=(1+y)^m(A_m+B_m).
 令 $`b_i=1/a_i`$，$`x_i=B_i/(a_i A_i)`$。相除得到比值递推，再逐步相乘得到完整多项式。
 
 ```math
-\begin{aligned}
-x_1&=y,&
-x_{i+1}&=y+\frac{b_{i+1}H_{q_i}(y)x_i}{b_iP_{q_i}(y)+R_{q_i}(y)x_i},\\
-Q(y)&=\left(\prod_i a_i\right)(1+y)^m(b_m+x_m)
-       \prod_{i<m}\bigl(b_iP_{q_i}(y)+R_{q_i}(y)x_i\bigr).
-\end{aligned}
+x_1=y,\qquad x_{i+1}=y+\frac{b_{i+1}H_{q_i}(y)x_i}{b_iP_{q_i}(y)+R_{q_i}(y)x_i},
+```
+
+```math
+Q(y)=\left(\prod_i a_i\right)(1+y)^m(b_m+x_m)
+       \prod_{i=1}^{m-1}\bigl(b_iP_{q_i}(y)+R_{q_i}(y)x_i\bigr).
 ```
 
 对实数 $`y=t\in I`$，各比值均在 $`[\alpha,B]`$ 内，其中 $`\alpha=t_-`$，$`B=t_++\tfrac12\max_{t\in I,\,0\le q\le D}H_q(t)/R_q(t)`$。用对数坐标 $`s=\log x`$，将更新写成 $`F=\log(y+w)`$，其中 $`w`$ 是递推中的分式。在上述实紧集上有
@@ -100,28 +100,33 @@ Q(y)&=\left(\prod_i a_i\right)(1+y)^m(b_m+x_m)
 取满足 $`\mu(t)=k\in\mathbb Z`$ 的 $`t\in I`$，记 $`v=v_t`$、$`\pi_j=\Pr_t(K=k+j)`$。利用解析估计及累积量为实数，在零的固定邻域内有
 
 ```math
-\operatorname{Re}\log\phi=-v\theta^2/2+O_D(m\theta^4),\qquad
-\operatorname{Im}\log\phi=O_D(m|\theta|^3).
+\mathrm{Re}\log\phi=-v\theta^2/2+O_D(m\theta^4),\qquad
+\mathrm{Im}\log\phi=O_D(m|\theta|^3).
 ```
 
 对实指数使用中值定理及 $`|1-\cos x|\le x^2/2`$，得到下列逐点误差。邻域以外，特征函数积分和高斯积分都按指数衰减。
 
 ```math
-\begin{aligned}
-|\operatorname{Re}\phi(\theta)-e^{-v\theta^2/2}|
- &\le C e^{-cm\theta^2}(m\theta^4+m^2\theta^6),\\
-|\operatorname{Im}\phi(\theta)|&\le C e^{-cm\theta^2}m|\theta|^3 .
-\end{aligned}
+|\mathrm{Re}\phi(\theta)-e^{-v\theta^2/2}|
+ \le C e^{-cm\theta^2}(m\theta^4+m^2\theta^6),
+```
+
+```math
+|\mathrm{Im}\phi(\theta)|\le C e^{-cm\theta^2}m|\theta|^3 .
 ```
 
 分别用乘子 $`1`$、$`2-2\cos\theta`$ 和 $`2\sin\theta`$ 作反演，最后一式取虚部。令 $`g=(2\pi v)^{-1/2}`$，得到
 
 ```math
-\begin{aligned}
-\pi_0 &= g+O_D(m^{-3/2}),\\
-S=2\pi_0-\pi_{-1}-\pi_1 &=g/v+O_D(m^{-5/2}),\\
-T=\pi_1-\pi_{-1}&=O_D(m^{-3/2}).
-\end{aligned}
+\pi_0 = g+O_D(m^{-3/2}),
+```
+
+```math
+S=2\pi_0-\pi_{-1}-\pi_1 =g/v+O_D(m^{-5/2}),
+```
+
+```math
+T=\pi_1-\pi_{-1}=O_D(m^{-3/2}).
 ```
 
 第二式的主积分是 $`\theta^2e^{-v\theta^2/2}`$ 的积分乘以 $`1/(2\pi)`$，等于 $`g/v`$。将 $`\theta^2`$ 换成 $`2-2\cos\theta`$ 的误差为 $`O(m^{-5/2})`$。实部的两项误差乘 $`\theta^2`$ 后，积分为 $`O(m\cdot m^{-7/2}+m^2\cdot m^{-9/2})`$。虚部利用 $`|\sin\theta|\le|\theta|`$，积分为 $`O(m\cdot m^{-5/2})`$。以上估计在 $`I`$ 上一致。相邻层比值中的倾斜因子抵消，故

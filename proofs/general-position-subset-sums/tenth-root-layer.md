@@ -15,7 +15,7 @@ Moreover, the following assertions are equivalent.
 1. There is a constant $`K>0`$ such that $`M(n,\lfloor n^{1/10}\rfloor)\le K n^{26/15}`$ for every sufficiently large $`n`$.
 2. There is a constant $`c_0>0`$ such that $`C_4(L)\ge c_0L^3`$ for every sufficiently large $`L`$.
 
-The upper bound $`C_4(L)=O(L^3)`$ follows by partitioning the box into axis-parallel lines. The source below gives $`C_4(L)=\Omega(L^{12/5})`$ from a strictly convex surface. [Ghosal–Goenka–Keevash, Section 5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7) The coloring construction gives a lower bound of order $`L^{8/3}`$ at every sufficiently large side length. [Coloring proof](grid-capacity.md)
+The upper bound $`C_4(L)=O(L^3)`$ follows by partitioning the box into axis-parallel lines. The source below gives $`C_4(L)=\Omega(L^{12/5})`$ from a strictly convex surface. [Ghosal–Goenka–Keevash, Section 5.3](https://arxiv.org/html/2509.06935#S5.SS3) The coloring construction gives a lower bound of order $`L^{8/3}`$ at every sufficiently large side length. [Coloring proof](grid-capacity.md)
 
 ## 1. Repeated sums
 

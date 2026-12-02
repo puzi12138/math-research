@@ -6,7 +6,7 @@ A blue vertex with a unique white neighbor may force that neighbor blue. Let $`z
 
 **Theorem.** For every fixed integer $`D\ge0`$ there is an integer $`m_0(D)`$ such that, whenever $`m\ge m_0(D)`$ and $`0\le q_i\le D`$ for every $`i`$, the sequence $`(z_j)_{j=0}^n`$ is weakly unimodal. On its positive support it strictly increases up to its maximum and strictly decreases thereafter, with either one maximizer or two adjacent maximizers. The threshold is uniform in the order of the gaps and in all the leaf counts. Gaps of length zero are allowed in any proportion. The proof gives existence of $`m_0(D)`$.
 
-Write $`Q(y)=\sum_k c_k y^k`$ for the successful colorings counted by their number of white vertices, so $`z_j=c_{n-j}`$. Put $`M=\sum_{i<m}q_i`$, let $`p`$ count the positive gaps, and put $`d=2m+M-p`$. We shall show that the positive white support is all of $`\{0,\ldots,d\}`$, and that the following central coefficients are strictly log-concave.
+Write $`Q(y)=\sum_k c_k y^k`$ for the successful colorings counted by their number of white vertices, so $`z_j=c_{n-j}`$. Put $`M=\sum_{i=1}^{m-1}q_i`$, let $`p`$ count the positive gaps, and put $`d=2m+M-p`$. We shall show that the positive white support is all of $`\{0,\ldots,d\}`$, and that the following central coefficients are strictly log-concave.
 
 ```math
 c_k^2>c_{k-1}c_{k+1}
@@ -43,7 +43,7 @@ At $`y=1`$, normalize $`Q_O`$ to a distribution with white count $`K`$. Its fact
 ```math
 \frac{7m}{6}\le \frac m2+|O|+\frac23(m-|O|)
  \le {\mathbb E}_O K\le d-\frac m2,\qquad
-\operatorname{Var}_O K\le\frac{(D^2+2)m}{4}.
+\mathrm{Var}_O K\le\frac{(D^2+2)m}{4}.
 ```
 
 Every mode of a unimodal integer distribution lies within $`6\sigma+1`$ of its mean, where $`\sigma`$ is its standard deviation. For $`\sigma>0`$, the integers within $`2\sigma`$ of the mean carry at least $`3/4`$ of the mass. If a mode were farther away, shifting this interval toward the mode by its number of lattice points would produce a disjoint interval carrying at least the same mass. The case $`\sigma=0`$ is immediate. Put $`\ell=\lceil13m/12\rceil`$ and $`u=\lfloor d-m/4\rfloor`$. For large $`m`$ all layer modes are more than two lattice steps inside these endpoints, since their mean margins grow linearly and their standard deviations are $`O_D(\sqrt m)`$. Thus all layers are nondecreasing on the left and nonincreasing on the right, including the joins with the central interval. The positive log-concave layer $`O=\varnothing`$ is strictly increasing before its first mode and strictly decreasing after its last, so the corresponding tails of the sum are strict within the support.
@@ -71,12 +71,12 @@ B_{i+1}=a_{i+1}yA_{i+1}+HB_i,\qquad Q=(1+y)^m(A_m+B_m).
 Set $`b_i=1/a_i`$, $`x_i=B_i/(a_i A_i)`$. Division gives the ratio recursion and multiplication gives the full polynomial.
 
 ```math
-\begin{aligned}
-x_1&=y,&
-x_{i+1}&=y+\frac{b_{i+1}H_{q_i}(y)x_i}{b_iP_{q_i}(y)+R_{q_i}(y)x_i},\\
-Q(y)&=\left(\prod_i a_i\right)(1+y)^m(b_m+x_m)
-       \prod_{i<m}\bigl(b_iP_{q_i}(y)+R_{q_i}(y)x_i\bigr).
-\end{aligned}
+x_1=y,\qquad x_{i+1}=y+\frac{b_{i+1}H_{q_i}(y)x_i}{b_iP_{q_i}(y)+R_{q_i}(y)x_i},
+```
+
+```math
+Q(y)=\left(\prod_i a_i\right)(1+y)^m(b_m+x_m)
+       \prod_{i=1}^{m-1}\bigl(b_iP_{q_i}(y)+R_{q_i}(y)x_i\bigr).
 ```
 
 For real $`y=t\in I`$, all ratios are in $`[\alpha,B]`$, with $`\alpha=t_-`$ and $`B=t_++\tfrac12\max_{t\in I,\,0\le q\le D}H_q(t)/R_q(t)`$. In logarithmic coordinates $`s=\log x`$, write the update as $`F=\log(y+w)`$, where $`w`$ is the fraction in the recursion. On this compact real domain
@@ -100,28 +100,33 @@ The second derivative at $`z=0`$ is the variance $`v_t`$ of the tilted count. Th
 Choose $`t\in I`$ with $`\mu(t)=k\in\mathbb Z`$. Put $`v=v_t`$ and $`\pi_j=\Pr_t(K=k+j)`$. On a fixed neighborhood of zero the analytic estimate and the reality of the cumulants give
 
 ```math
-\operatorname{Re}\log\phi=-v\theta^2/2+O_D(m\theta^4),\qquad
-\operatorname{Im}\log\phi=O_D(m|\theta|^3).
+\mathrm{Re}\log\phi=-v\theta^2/2+O_D(m\theta^4),\qquad
+\mathrm{Im}\log\phi=O_D(m|\theta|^3).
 ```
 
 Using the real exponential mean-value bound and $`|1-\cos x|\le x^2/2`$ gives the following pointwise errors. Outside that neighborhood, both the characteristic function and the Gaussian have exponentially small integrals.
 
 ```math
-\begin{aligned}
-|\operatorname{Re}\phi(\theta)-e^{-v\theta^2/2}|
- &\le C e^{-cm\theta^2}(m\theta^4+m^2\theta^6),\\
-|\operatorname{Im}\phi(\theta)|&\le C e^{-cm\theta^2}m|\theta|^3 .
-\end{aligned}
+|\mathrm{Re}\phi(\theta)-e^{-v\theta^2/2}|
+ \le C e^{-cm\theta^2}(m\theta^4+m^2\theta^6),
+```
+
+```math
+|\mathrm{Im}\phi(\theta)|\le C e^{-cm\theta^2}m|\theta|^3 .
 ```
 
 Invert with the multipliers $`1`$, $`2-2\cos\theta`$, and $`2\sin\theta`$ (for the last one use the imaginary part). With $`g=(2\pi v)^{-1/2}`$ this gives
 
 ```math
-\begin{aligned}
-\pi_0 &= g+O_D(m^{-3/2}),\\
-S=2\pi_0-\pi_{-1}-\pi_1 &=g/v+O_D(m^{-5/2}),\\
-T=\pi_1-\pi_{-1}&=O_D(m^{-3/2}).
-\end{aligned}
+\pi_0 = g+O_D(m^{-3/2}),
+```
+
+```math
+S=2\pi_0-\pi_{-1}-\pi_1 =g/v+O_D(m^{-5/2}),
+```
+
+```math
+T=\pi_1-\pi_{-1}=O_D(m^{-3/2}).
 ```
 
 For the second line, the leading integral of $`\theta^2 e^{-v\theta^2/2}`$ with normalization $`1/(2\pi)`$ is $`g/v`$. Replacing $`\theta^2`$ by $`2-2\cos\theta`$ costs $`O(m^{-5/2})`$. Multiplying the two real-part errors by $`\theta^2`$ costs $`O(m\cdot m^{-7/2}+m^2\cdot m^{-9/2})`$. The imaginary-part integral with $`|\sin\theta|\le|\theta|`$ costs $`O(m\cdot m^{-5/2})`$. These estimates are uniform on $`I`$. The neighboring tilt factors cancel in the ratio, giving

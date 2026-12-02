@@ -15,7 +15,7 @@ c n^{26/15}\le M(n,h)\le C n^{9/5}.
 1. 存在常数 $`K>0`$，使所有充分大的 $`n`$ 满足 $`M(n,\lfloor n^{1/10}\rfloor)\le K n^{26/15}`$。
 2. 存在常数 $`c_0>0`$，使所有充分大的 $`L`$ 满足 $`C_4(L)\ge c_0L^3`$。
 
-沿坐标轴将格盒分成直线，可得 $`C_4(L)=O(L^3)`$。下引文献用严格凸面构造给出 $`C_4(L)=\Omega(L^{12/5})`$。[Ghosal–Goenka–Keevash，第 5.3 节](https://link.springer.com/article/10.1007/s00454-026-00853-7) 分色构造对每个充分大的边长都给出 $`\Omega(L^{8/3})`$ 的下界。[分色证明](grid-capacity.zh-CN.md)
+沿坐标轴将格盒分成直线，可得 $`C_4(L)=O(L^3)`$。下引文献用严格凸面构造给出 $`C_4(L)=\Omega(L^{12/5})`$。[Ghosal–Goenka–Keevash，第 5.3 节](https://arxiv.org/html/2509.06935#S5.SS3) 分色构造对每个充分大的边长都给出 $`\Omega(L^{8/3})`$ 的下界。[分色证明](grid-capacity.zh-CN.md)
 
 ## 1. 允许重复的和
 

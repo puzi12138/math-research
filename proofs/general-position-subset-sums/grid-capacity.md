@@ -10,7 +10,7 @@ Let $`B_d(L)=\{0,\ldots,L-1\}^d`$. A *cap* is a set containing no three distinct
 \bigl(2^{4/3}-o(1)\bigr)L^{8/3}\le F_4(L)\le 2L^3.
 ```
 
-The coefficient $`2^{4/3}`$ is the asymptotic coefficient of the largest class in the coloring below. The upper bound for $`F_4(L)`$ follows by partitioning the box into $`L^3`$ lines parallel to the first coordinate axis, each containing at most two cap points. The exact growth of $`F_4(L)`$ remains open. For comparison, the construction on strictly convex surfaces gives exponent $`12/5`$ in dimension four. The power $`8/3`$ also follows from earlier results, as explained in Section 2. [Ghosal–Goenka–Keevash, introduction and Section 5.3](https://link.springer.com/article/10.1007/s00454-026-00853-7)
+The coefficient $`2^{4/3}`$ is the asymptotic coefficient of the largest class in the coloring below. The upper bound for $`F_4(L)`$ follows by partitioning the box into $`L^3`$ lines parallel to the first coordinate axis, each containing at most two cap points. The exact growth of $`F_4(L)`$ remains open. For comparison, the construction on strictly convex surfaces gives exponent $`12/5`$ in dimension four. The power $`8/3`$ also follows from earlier results, as explained in Section 2. [Ghosal–Goenka–Keevash, introduction and Section 5.3](https://arxiv.org/html/2509.06935#S5.SS3)
 
 ## 1. A coloring and the necessary modulus
 
