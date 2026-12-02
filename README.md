@@ -31,9 +31,9 @@ If two independent finitely supported integer variables sum to a uniform law on 
 <details>
 <summary><strong>Weighted tree colorings</strong> · Partially proved</summary>
 
-When does the path minimize the total weight of proper colorings? The comparison holds near equal weights on all trees and for additional families with two branching vertices.
+When does the path minimize the total weight of proper colorings? A condition on the color weights suffices for every tree. With at most five distinct weights, the comparison holds for all trees with at most two branching vertices.
 
-[Theorems and proofs](proofs/weighted-tree-colorings.md) · [Four weight values](proofs/weighted-tree-colorings-four-values.md) · [Four colors and fourteen leaves](proofs/weighted-tree-colorings-fourteen-leaves.md)
+[Overview](proofs/weighted-tree-colorings.md) · [Weight condition for all trees](proofs/weighted-tree-colorings-perron.md) · [Five weight values](proofs/weighted-tree-colorings-five-values.md)
 
 </details>
 

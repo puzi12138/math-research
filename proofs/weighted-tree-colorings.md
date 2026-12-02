@@ -4,9 +4,17 @@
 
 Give each of $`q\ge3`$ colors a positive weight $`w_i`$. A proper coloring assigns different colors to adjacent vertices. Its weight is the product of the weights of the assigned colors, one factor per vertex. Write $`Z_T`$ for the sum of these products over all proper colorings of a tree $`T`$. The question asks whether $`Z_T\ge Z_{P_n}`$ for every tree on $`n`$ vertices. For positive integer weights, this counts homomorphisms to the complete multipartite graph with part sizes $`w_1,\ldots,w_q`$. The inequality for all positive real weights follows from the integer case by homogeneity and continuity. The general question remains open in these results. [Galvin et al., Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
 
+## Which trees are covered?
+
+- **A weight condition for every tree.** Let $`X=\max_i w_i`$. If $`\sum_i w_i/(X+w_i)\ge1`$, the path minimizes the partition function at every order. For weights 10, 5 and 2 the three terms are one half, one third and one sixth, giving equality in the hypothesis. Any counterexample must have a unique largest weight exceeding the sum of all the others, and the displayed sum must be strictly below one. [All-tree theorem and proof](weighted-tree-colorings-perron.md)
+- **A tree condition for all positive weights.** If every vertex of degree at least three lies in the same bipartition class, the path is a minimizer. Equivalently, every pair of branching vertices is an even distance apart. There may be arbitrarily many branching vertices. [Branching vertices in one bipartition class](weighted-tree-colorings-branch-parity.md)
+- **At most two branching vertices.** If the colors have at most five distinct weights, the path is a minimizer. The multiplicities, branching degrees, connector length and arm lengths are arbitrary. [Five-weight theorem](weighted-tree-colorings-five-values.md)
+
+All three statements hold at every order. Unequal weights make the path the unique minimizer up to isomorphism. With equal weights all trees of the same order have the same value.
+
 ## Two branching vertices
 
-A branching vertex has degree at least three. When there are exactly two, the path between them is the connector. Each path from a branching vertex to a leaf away from the connector is an external arm. All lengths count edges.
+A branching vertex has degree at least three. When there are exactly two, the path between them is the connector. Each path from a branching vertex to a leaf away from the connector is an external arm. All lengths count edges. The earlier reductions below also give proofs for particular arm patterns and short certificates for four colors.
 
 | Assumptions | Path comparison |
 | --- | --- |
