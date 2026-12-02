@@ -6,7 +6,7 @@
 
 ## 反转与整性
 
-将两个支撑的最小值平移至零，再将两概率生成多项式分别除以常数项，记为 $`P=\sum p_e x^e`$ 与 $`B=\sum b_j x^j`$。最小和的表示唯一，故 $`C=PB`$ 的系数是零或一。因子常数项均为一，各系数属于 $`[0,1]`$。最高次系数的乘积为一，故两因子都首一。于是 $`P`$ 的根是首一整系数多项式 $`C`$ 的根，均为代数整数，其初等对称式给出 $`p_e`$ 的整性。从零次起作卷积递推得 $`b_j\in\mathbb Z[p_e:e\in\operatorname{supp}P]`$。常数因子情形直接成立，下文也允许任一常数因子为一。
+将两个支撑的最小值平移至零，再将两概率生成多项式分别除以常数项，记为 $`P=\sum p_e x^e`$ 与 $`B=\sum b_j x^j`$。最小和的表示唯一，故 $`C=PB`$ 的系数是零或一。因子常数项均为一，各系数属于 $`[0,1]`$。最高次系数的乘积为一，故两因子都首一。于是 $`P`$ 的根是首一整系数多项式 $`C`$ 的根，均为代数整数，其初等对称式给出 $`p_e`$ 的整性。从零次起作卷积递推得 $`b_j\in\mathbb Z[p_e:e\in\mathrm{supp}\,P]`$。常数因子情形直接成立，下文也允许任一常数因子为一。
 
 记 $`w=\deg P`$，仅反转第一个因子，令
 
@@ -36,11 +36,11 @@ Q(x)Q(1/x)=C(x)C(1/x),
 
 
 ```math
-q_w=\sum_{e\in\operatorname{supp}P}p_e b_e .
+q_w=\sum_{e\in\mathrm{supp}\,P}p_e b_e .
 ```
 
 
-其中 $`p_0b_0=1`$，其他物理贡献均非负。二元性迫使 $`b_e=0`$ 对每个正的 $`e\in\operatorname{supp}P`$ 成立。若 $`P`$ 有分数权重，取最小的这种指数 $`e`$。在 $`e`$ 以下，$`b_i`$ 由二元的 $`c_i`$ 和整数的先行系数递推，都是整数。于是 $`c_e=b_e+p_e+\sum_{0<h<e}p_h b_{e-h}`$ 是分数，与二元性矛盾。故 $`P`$ 二元；同一递推给出 $`B`$ 二元。分别除以 $`P(1), B(1)`$ 即恢复两个均匀分布。
+其中 $`p_0b_0=1`$，其他物理贡献均非负。二元性迫使 $`b_e=0`$ 对每个正的 $`e\in\mathrm{supp}\,P`$ 成立。若 $`P`$ 有分数权重，取最小的这种指数 $`e`$。在 $`e`$ 以下，$`b_i`$ 由二元的 $`c_i`$ 和整数的先行系数递推，都是整数。于是 $`c_e=b_e+p_e+\sum_{0<h<e}p_h b_{e-h}`$ 是分数，与二元性矛盾。故 $`P`$ 二元；同一递推给出 $`B`$ 二元。分别除以 $`P(1), B(1)`$ 即恢复两个均匀分布。
 
 ## 全实数域的迹
 
@@ -50,12 +50,12 @@ q_w=\sum_{e\in\operatorname{supp}P}p_e b_e .
 
 
 ```math
-\operatorname{Tr}_{L/\mathbb Q}(y^2)
+\mathrm{Tr}_{L/\mathbb Q}(y^2)
  \ge d\,|N_{L/\mathbb Q}(y)|^{2/d}\ge d.
 ```
 
 
-若左边等于 $`d`$，则各平方全等于一，特别地物理值 $`y=\pm1`$。因此 $`\operatorname{Tr}(x^2-x)\ge0`$，且只有 $`x=0,1`$ 时取等。在式 (1) 中取迹，每个加数都必须取等。于是 $`Q`$ 二元，上一节即证定理。
+若左边等于 $`d`$，则各平方全等于一，特别地物理值 $`y=\pm1`$。因此 $`\mathrm{Tr}(x^2-x)\ge0`$，且只有 $`x=0,1`$ 时取等。在式 (1) 中取迹，每个加数都必须取等。于是 $`Q`$ 二元，上一节即证定理。
 
 可以直接从 $`P`$ 检查需要的数域。把 $`P^*/P=N/H`$ 约为互素多项式，并规范 $`H(0)=1`$。因 $`Q/C=N/H`$ 且 $`C`$ 有理，规范约分给出 $`N,H\in L[x]`$。反过来 $`Q=CN/H`$，除法给出 $`Q`$ 的系数属于 $`N,H`$ 的系数域。因此 $`L`$ 正是 $`N,H`$ 的系数域。
 
@@ -67,7 +67,7 @@ q_w=\sum_{e\in\operatorname{supp}P}p_e b_e .
 
 
 ```math
-\sum_{n\in J}\sum_\sigma (\operatorname{Im}\sigma(q_n))^2
+\sum_{n\in J}\sum_\sigma (\mathrm{Im}\,\sigma(q_n))^2
  > \frac{d|J|}{4}. \tag{2}
 ```
 
@@ -76,7 +76,7 @@ q_w=\sum_{e\in\operatorname{supp}P}p_e b_e .
 
 
 ```math
-|z|^2+|z-1|^2=2\operatorname{Re}(z^2-z)+4(\operatorname{Im}z)^2+1,
+|z|^2+|z-1|^2=2\mathrm{Re}(z^2-z)+4(\mathrm{Im}\,z)^2+1,
 ```
 
 
@@ -84,7 +84,7 @@ q_w=\sum_{e\in\operatorname{supp}P}p_e b_e .
 
 
 ```math
-|\operatorname{Im}\sigma(q_n)|>\frac12\sqrt{\frac{d}{2r_2}} .
+|\mathrm{Im}\,\sigma(q_n)|>\frac12\sqrt{\frac{d}{2r_2}} .
 ```
 
 

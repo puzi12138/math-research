@@ -22,9 +22,9 @@ For real Toeplitz matrices, the largest half-bandwidth admitting a sum-of-square
 <details>
 <summary><strong>Uniform convolution with four-point support</strong> · Partially proved</summary>
 
-If two independent finitely supported integer variables sum to a uniform law on its support and one variable takes four values, must each variable be uniform on its own support?
+If two independent finitely supported integer variables sum to a uniform law on its support and one variable takes four values, must each variable be uniform on its own support? The four-point support determines a computable length of consecutive sums that forces both variables to be uniform. If the entire sum support consists of equally spaced copies of a block, with spacing greater than its span, at most four points per block suffice for uniformity of both variables regardless of their support sizes.
 
-[Midpoint theorem](proofs/four-point-midpoint-all.md) · [Finite weight candidates](proofs/four-point-finite-candidates.md) · [Further support families](proofs/four-point-initial-progression.md) · [Gap bound](proofs/four-point-gap-bound.md) · [Integer-mean examples](proofs/four-point-integer-mean-examples.md) · [Semigroup test](proofs/four-point-semigroup-boundary.md) · [Fixed-support decision](proofs/four-point-fixed-support-decision.md) · [Overlap propagation](proofs/four-point-overlap-propagation.md) · [Totally real weights](proofs/four-point-totally-real-reflection.md)
+[Midpoint theorem](proofs/four-point-midpoint-all.md) · [Finite weight candidates](proofs/four-point-finite-candidates.md) · [Further support families](proofs/four-point-initial-progression.md) · [Gap bound](proofs/four-point-gap-bound.md) · [Integer-mean examples](proofs/four-point-integer-mean-examples.md) · [Semigroup test](proofs/four-point-semigroup-boundary.md) · [Fixed-support decision](proofs/four-point-fixed-support-decision.md) · [Overlap propagation](proofs/four-point-overlap-propagation.md) · [Totally real weights](proofs/four-point-totally-real-reflection.md) · [Bounded runs of ones](proofs/four-point-bounded-one-runs.md) · [Repeated blocks and finite decision](proofs/four-point-repeated-cells.md)
 
 </details>
 

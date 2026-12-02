@@ -22,9 +22,9 @@
 <details>
 <summary><strong>四点均匀卷积</strong> · 部分已证明 · Partially proved</summary>
 
-两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？
+两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？四点支撑决定一个可计算的长度，只要和的支撑含有这样长的一段连续整数，两变量就都均匀。若和的整个支撑由同一块等距重复得到，间距大于块的跨度且每块至多四个点，则两变量的支撑大小任意也都均匀。
 
-[中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) · [整数均值的例子](proofs/four-point-integer-mean-examples.zh-CN.md) · [半群判据](proofs/four-point-semigroup-boundary.zh-CN.md) · [逐支撑判定](proofs/four-point-fixed-support-decision.zh-CN.md) · [重叠传播](proofs/four-point-overlap-propagation.zh-CN.md) · [全实权重定理](proofs/four-point-totally-real-reflection.zh-CN.md)
+[中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) · [整数均值的例子](proofs/four-point-integer-mean-examples.zh-CN.md) · [半群判据](proofs/four-point-semigroup-boundary.zh-CN.md) · [逐支撑判定](proofs/four-point-fixed-support-decision.zh-CN.md) · [重叠传播](proofs/four-point-overlap-propagation.zh-CN.md) · [全实权重定理](proofs/four-point-totally-real-reflection.zh-CN.md) · [全一段的长度界](proofs/four-point-bounded-one-runs.zh-CN.md) · [重复块与有限判定](proofs/four-point-repeated-cells.zh-CN.md)
 
 </details>
 
