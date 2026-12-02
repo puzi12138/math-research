@@ -87,8 +87,8 @@ Every nonempty cell of rows $`t+2,t+3`$ receives weight at least $`\delta_t=A_{t
 
 ```math
 \begin{aligned}
-\ell_{t+3}&\ge\ell_t+\delta_t(p_{t-1}-\ell_t)>\ell_t,\\
-u_{t+3}&\le u_t-\delta_t(u_t-p_{t-1})\lt u_t .
+\ell_{t+3}&\ge\ell_t+\delta_t(p_{t-1}-\ell_t)>\ell_t,
+\\ u_{t+3}&\le u_t-\delta_t(u_t-p_{t-1})\lt u_t .
 \end{aligned}
 ```
 

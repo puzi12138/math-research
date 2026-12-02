@@ -87,8 +87,8 @@ W_n\le\prod_{i=1}^{J}(1-\delta_{3i})
 
 ```math
 \begin{aligned}
-\ell_{t+3}&\ge\ell_t+\delta_t(p_{t-1}-\ell_t)>\ell_t,\\
-u_{t+3}&\le u_t-\delta_t(u_t-p_{t-1})\lt u_t .
+\ell_{t+3}&\ge\ell_t+\delta_t(p_{t-1}-\ell_t)>\ell_t,
+\\ u_{t+3}&\le u_t-\delta_t(u_t-p_{t-1})\lt u_t .
 \end{aligned}
 ```
 
