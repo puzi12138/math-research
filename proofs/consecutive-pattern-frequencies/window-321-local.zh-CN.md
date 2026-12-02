@@ -119,7 +119,7 @@ p=p_2+\sum_{k\ge1}\big(p_{2^{k+1}}-p_{2^k}\big)
 
 ```math
 E_v=\max(0,-c\,\mathbf1_{\{2\mid v\}})
-+\sum_{\substack{0\le m<h\\m\equiv h\pmod2}}
++\sum_{\substack{0\le m\le h-1\\m\equiv h\pmod2}}
 K(v,m)\max(0,-D_m).
 ```
 
