@@ -41,9 +41,11 @@ Repeating a block at a spacing greater than its span preserves exactly its nonun
 <details>
 <summary><strong>M005 Weighted tree colorings</strong> · Partially proved</summary>
 
-For every fixed number of colors, a finite test decides whether the path minimizes the total weight of proper colorings for all positive weights and tree orders. Any counterexample has fewer than $`10^{82}`$ leaves. The finite enumeration has not been run. The path is the unique minimizer at every order when the colors beyond the two heaviest have sufficiently small total weight.
+Two finite tests cover every $`q\ge3`$ and all positive color weights. They ask whether the path minimizes the total weight of proper colorings and whether every nonpath has strictly greater weight at unequal weights. If either assertion fails, some tree on at most $`10^{270}`$ vertices witnesses the failure at the original weights with all multiplicities. Allowing a different palette gives a witness within this order bound using $`3\le q<10^{292}`$ colors, counting colors of equal weight separately. Neither test has been run.
 
-[Overview](proofs/weighted-tree-colorings.md) · [Finite test and leaf bound](proofs/weighted-tree-colorings-finite-decision.md) · [Near two colors](proofs/weighted-tree-colorings-two-color-boundary.md) · [Absolute dominant-color threshold](proofs/weighted-tree-colorings-dominant-color.md) · [Perron weight condition](proofs/weighted-tree-colorings-perron.md) · [Five weight values](proofs/weighted-tree-colorings-five-values.md)
+[Overview](proofs/weighted-tree-colorings.md) · [Decision for all color counts](proofs/weighted-tree-colorings-unrestricted-decision.md) · [Order at the original weights](proofs/weighted-tree-colorings-same-palette-order.md) · [Distinct weight values](proofs/weighted-tree-colorings-weight-classes.md) · [Odd-path replication and small trees](proofs/weighted-tree-colorings-odd-path-replication.md)
+
+[Finite test and leaf bound](proofs/weighted-tree-colorings-finite-decision.md) · [Near two colors](proofs/weighted-tree-colorings-two-color-boundary.md) · [Absolute dominant-color threshold](proofs/weighted-tree-colorings-dominant-color.md) · [Perron weight condition](proofs/weighted-tree-colorings-perron.md) · [Five weight values](proofs/weighted-tree-colorings-five-values.md)
 
 </details>
 

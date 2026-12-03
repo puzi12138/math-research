@@ -4,9 +4,19 @@
 
 Give each of $`q\ge3`$ colors a positive weight $`w_i`$. A proper coloring assigns different colors to adjacent vertices. Its weight is the product of the weights of the assigned colors, one factor per vertex. Write $`Z_T`$ for the sum of these products over all proper colorings of a tree $`T`$. The question asks whether $`Z_T\ge Z_{P_n}`$ for every tree on $`n`$ vertices. For positive integer weights, this counts homomorphisms to the complete multipartite graph with part sizes $`w_1,\ldots,w_q`$. The inequality for all positive real weights follows from the integer case by homogeneity and continuity. The general question remains open in these results. [Galvin et al., Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
 
+## Finite tests for any number of colors
+
+Fix every color and its positive weight. If some tree satisfies $`Z_T<Z_{P_n}`$, a tree with $`n\le10^{270}`$ does so at these weights, including every original multiplicity. The same order bound holds for a nonpath with $`Z_T\le Z_{P_n}`$ at unequal weights, if one exists. [Order bound at the original weights](weighted-tree-colorings-same-palette-order.md)
+
+Allowing a change of palette gives simultaneous bounds $`n\le10^{270}`$ and $`3\le q<10^{292}`$ for either kind of failure. Here $`q`$ counts individual colors, so two colors of the same weight count twice. An exact tie at unequal weights, if one exists, also occurs within both bounds when the palette may change. Enumerating the bounded trees and applying real quantifier elimination gives separate decisions for minimality and for strictness. Neither test has been run. [Unrestricted finite decision](weighted-tree-colorings-unrestricted-decision.md)
+
+For each tree of order $`n`$ it suffices to test at most $`\max\{2,\lfloor(n-1)/2\rfloor\}`$ distinct positive weight values. Each value has a positive integer multiplicity, and their sum is the number of colors. [Reduction of the number of distinct weights](weighted-tree-colorings-weight-classes.md)
+
 ## Which trees are covered?
 
 **All trees with at least $`10^{82}`$ leaves.** For every $`q\ge3`$ and every unequal positive weight vector, each such tree has strictly greater weight than its equal-order path. If the weights take $`s`$ distinct values and admit a counterexample to minimality or strict minimality, a smallest one has at most $`1+(s-1)(2\cdot10^{82}-3)`$ vertices. For each fixed number of colors $`q`$, a finite list of trees and real quantifier elimination therefore decide both universal statements. The enumeration has not been performed. [Leaf bound and finite decision procedure](weighted-tree-colorings-finite-decision.md)
+
+**All trees through order eight.** At any positive weights the path minimizes among all trees with $`n\le8`$, and among all trees with at most two branching vertices and $`n\le12`$. In both classes every nonpath has strictly greater weight at unequal weights. The eight-vertex proof uses an inequality for a tree $`T`$ obtained by attaching rooted trees along a path of odd edge length. Write $`R(T)=Z_T/Z_{P_{|T|}}`$. Replacing each attachment by $`g\ge2`$ copies at its original vertex gives $`R(T_g)\ge R(T)^g`$, strictly if there is at least one attachment and the weights are unequal. [Replication theorem and the small-order proofs](weighted-tree-colorings-odd-path-replication.md)
 
 **Two more weight regions cover every tree.** Order the weights as $`w_1\ge\cdots\ge w_q>0`$. If $`\sum_{i\ge3}w_i\le10^{-67}w_2`$, or if $`w_1\ge10^{20}\sum_{i\ge2}w_i`$, the path is the unique minimizer at every order. Both sufficient bounds are independent of the number of colors. [Two-color boundary proof](weighted-tree-colorings-two-color-boundary.md) · [Absolute dominant-color threshold and long path segments](weighted-tree-colorings-dominant-color.md) · [Short-tree counting estimates](weighted-tree-colorings-dominant-color-defects.md)
 

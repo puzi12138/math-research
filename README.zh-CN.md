@@ -41,9 +41,11 @@
 <details>
 <summary><strong>M005 加权树染色</strong> · 部分已证明 · Partially proved</summary>
 
-对每个固定颜色数，路径是否在所有正实色权和所有树阶上使合法染色总权重最小，可以作有限判定。任何反例都少于 $`10^{82}`$ 片叶，有限枚举尚未执行。前两大色权以外的总权重足够小时，路径在每个树阶都是唯一极小树。
+颜色数 $`q\ge3`$ 可以任取。对所有正色权，路径是否总使合法染色总权重最小，以及色权不全相等时路径是否为唯一极小树，均可有限判定。若任一命题失败，在原色权及其全部重数下，至多 $`10^{270}`$ 个顶点的树中就有反例。允许另选色盘后，可在同一树阶上界内把实际颜色数也限制在 $`3\le q<10^{292}`$，同权的不同颜色分别计数。两项判定均尚未执行。
 
-[课题导读](proofs/weighted-tree-colorings.zh-CN.md) · [有限判定与叶数界](proofs/weighted-tree-colorings-finite-decision.zh-CN.md) · [近两色定理](proofs/weighted-tree-colorings-two-color-boundary.zh-CN.md) · [主导色绝对阈值](proofs/weighted-tree-colorings-dominant-color.zh-CN.md) · [Perron 色权条件](proofs/weighted-tree-colorings-perron.zh-CN.md) · [五种不同权值](proofs/weighted-tree-colorings-five-values.zh-CN.md)
+[课题导读](proofs/weighted-tree-colorings.zh-CN.md) · [任意颜色数的有限判定](proofs/weighted-tree-colorings-unrestricted-decision.zh-CN.md) · [原色权下的树阶界](proofs/weighted-tree-colorings-same-palette-order.zh-CN.md) · [不同权值数](proofs/weighted-tree-colorings-weight-classes.zh-CN.md) · [奇长路径上的复制与小阶树](proofs/weighted-tree-colorings-odd-path-replication.zh-CN.md)
+
+[有限判定与叶数界](proofs/weighted-tree-colorings-finite-decision.zh-CN.md) · [近两色定理](proofs/weighted-tree-colorings-two-color-boundary.zh-CN.md) · [主导色绝对阈值](proofs/weighted-tree-colorings-dominant-color.zh-CN.md) · [Perron 色权条件](proofs/weighted-tree-colorings-perron.zh-CN.md) · [五种不同权值](proofs/weighted-tree-colorings-five-values.zh-CN.md)
 
 </details>
 
