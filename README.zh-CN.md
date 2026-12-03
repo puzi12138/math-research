@@ -57,6 +57,21 @@
 
 </details>
 
+<a name="m017"></a>
+
+<details>
+<summary><strong>M017 棋盘最长蛇形</strong> · 部分已证明 · Partially proved</summary>
+
+在边长为 $`n`$ 的方盘上，记 $`T_n`$ 为共边邻接恰好构成一条路径的最大格数。对所有充分大的 $`n`$，有 $`3T_n=2n^2-4n+r_{n\bmod P}`$，其中周期及整数修正表可有效构造。对任意固定亏损 $`d`$，长度恰为 $`T_n-d`$ 的放置数、全等形状数及对称形状数均有关于边长的有理生成函数。具体周期、修正表和递推系数仍待求出。
+
+[三种方盘计数](proofs/grid-snakes-square-counts.zh-CN.md) · [长度周期性的独立证明](proofs/grid-snakes-square-periodicity.zh-CN.md) · [矩形周长项与内部模板](proofs/grid-snakes-second-term.zh-CN.md) · [矩形构造](proofs/grid-snakes-rectangle-construction.zh-CN.md) · [方盘四角改进](proofs/grid-snakes-improved-corners.zh-CN.md)
+
+最长形状数为 $`\exp(\Theta(n))`$。其中对称形状的比例随边长指数衰减，有对称最长形状的边长构成最终周期集。[最长形状与对称比例](proofs/grid-snakes-extremal-entropy.zh-CN.md) · [指定长度的形状增长阶](proofs/grid-snakes-bulk-switches.zh-CN.md)
+
+11、12 阶方盘的（最大格数，全等形状数，对称形状数）分别为（77，297，6）和（92，144，0）。固定高度的条带另有独立计数定理，三行结果用到 de Wouters d’Oplinter（2015）的分类。[有限方盘核验](proofs/grid-snakes.zh-CN.md) · [条带定理与方盘对称性](proofs/grid-snakes-strip-counts.zh-CN.md)
+
+</details>
+
 <a name="m019"></a>
 
 <details>
@@ -341,18 +356,5 @@ $`\frac{t_1}{w_K(u_1)}+\frac{t_2}{w_K(u_2)}+\frac{t_3}{w_K(u_3)}\ge 1`$
 两个表达式改进了 $e$ 的数字逼近表中的五位和六位条目。
 
 [表达式与误差界](proofs/compound-interest.zh-CN.md)
-
-</details>
-
-<a name="m017"></a>
-
-<details>
-<summary><strong>M017 棋盘最长蛇形</strong> · 在研 · In progress</summary>
-
-一组格子的全部共边恰好组成一条路径时，最多能选多少格？对每个边长至少为 11 的方盘，最大格数比棋盘面积的三分之二少的量与边长同阶。偶数阶及至少 29 的奇数阶方盘，最长蛇均无水平或竖直反射对称。一般边长的精确最大值和形状数仍开放。
-
-[长度双侧界与整数证书](proofs/grid-snakes-boundary.zh-CN.md) · [近最长方盘蛇的局部结构与计数上界](proofs/grid-snakes-local-structure.zh-CN.md) · [指定长度的指数构造族](proofs/grid-snakes-diagonal-family.zh-CN.md)
-
-三行条带的全等与对称计数可由 de Wouters d’Oplinter（2015）的分类导出。每个固定高度和亏损的放置数、形状数及对称形状数均有有理生成函数。11、12 阶方盘的最长形状分别有 297、144 种，其中分别有 6、0 种带对称。[条带与方盘定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶的精确计数](proofs/grid-snakes.zh-CN.md)
 
 </details>

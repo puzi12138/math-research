@@ -57,6 +57,21 @@ Two finite tests cover every $`q\ge3`$ and all positive color weights. They ask 
 
 </details>
 
+<a name="m017"></a>
+
+<details>
+<summary><strong>M017 Counting longest snakes on square grids</strong> · Partially proved</summary>
+
+Let $`T_n`$ be the maximum number of cells inducing a path on an $`n`$-by-$`n`$ square. For every sufficiently large $`n`$, $`3T_n=2n^2-4n+r_{n\bmod P}`$ with an effectively computable period and integer correction table. At each fixed deficit $`d`$, the numbers of placements, congruence classes and symmetric classes of length exactly $`T_n-d`$ have rational generating functions in the side length. The numerical period, corrections and recurrence coefficients remain to be determined.
+
+[Three counting functions on squares](proofs/grid-snakes-square-counts.md) · [Independent length-periodicity proof](proofs/grid-snakes-square-periodicity.md) · [Rectangle perimeter term and interior structure](proofs/grid-snakes-second-term.md) · [Rectangle construction](proofs/grid-snakes-rectangle-construction.md) · [Improved square corners](proofs/grid-snakes-improved-corners.md)
+
+The number of longest shapes is $`\exp(\Theta(n))`$. The proportion with a nonidentity symmetry decays exponentially, and the sizes admitting one form an eventually periodic set. [Longest shapes and symmetry](proofs/grid-snakes-extremal-entropy.md) · [Growth rates at prescribed lengths](proofs/grid-snakes-bulk-switches.md)
+
+The exact triples (maximum order, shapes, symmetric shapes) are (77, 297, 6) at side 11 and (92, 144, 0) at side 12. Fixed-height strips have a separate counting theorem. The three-row results use de Wouters d’Oplinter’s 2015 classification. [Finite square checks](proofs/grid-snakes.md) · [Strip theorems and square symmetries](proofs/grid-snakes-strip-counts.md)
+
+</details>
+
 <a name="m019"></a>
 
 <details>
@@ -341,18 +356,5 @@ A six-slot equation has a unique filling under the constraint of exactly three d
 Two expressions improve the five- and six-digit entries in a table of approximations to $e$.
 
 [Expressions and error bounds](proofs/compound-interest.md)
-
-</details>
-
-<a name="m017"></a>
-
-<details>
-<summary><strong>M017 Counting longest snakes on square grids</strong> · In progress</summary>
-
-How many cells of a square grid can induce a single path? Two-sided bounds valid from side length 11 show that the shortfall from two thirds of the board area grows linearly with side length. Longest snakes admit no horizontal or vertical reflection on any even square or any odd square of side at least 29. The exact maximum and shape counts at arbitrary side length remain open.
-
-[Length bounds and integer certificate](proofs/grid-snakes-boundary.md) · [Local structure and counting bounds](proofs/grid-snakes-local-structure.md) · [An exponential family at a prescribed length](proofs/grid-snakes-diagonal-family.md)
-
-The three-row symmetry counts follow from de Wouters d’Oplinter’s 2015 classification. Each fixed height and deficit gives rational generating functions for placements, shapes and symmetric shapes. On squares of side 11 and 12, the exact shape counts are 297 and 144, including 6 and 0 symmetric shapes, respectively. [Strip and square theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
 
 </details>
