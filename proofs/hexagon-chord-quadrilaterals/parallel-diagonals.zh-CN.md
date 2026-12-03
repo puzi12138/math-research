@@ -16,9 +16,9 @@ L、M 允许其余顶点取任意保持严格凸性的位置。若反例有平�
 
 ```math
 \begin{gathered}
-6/5\lt r\lt r_{\max},\qquad r\notin[r_-,r_+],\\
-r_{\max}=\frac{3}{\sqrt{23-9\sqrt5}},\\
-r_-=\frac{13999}{10000},\qquad r_+=\frac{14001}{10000}.
+6/5\lt r\lt r_{\max},\qquad r\notin[r_-,r_+],
+\\ r_{\max}=\frac{3}{\sqrt{23-9\sqrt5}},
+\\ r_-=\frac{13999}{10000},\qquad r_+=\frac{14001}{10000}.
 \end{gathered}
 ```
 
@@ -120,8 +120,8 @@ $`U`$ 的系数有两次符号变化。又有 $`U(0)=4`$、$`U(\varphi-1)=20\var
 ```math
 \begin{array}{c|ccc}
 k&-b&0&1\\ \hline
-X_{\rm left}&1-t&0&-b-t\\
-X_{\rm right}&1&1-t&0
+X_{\rm left}&1-t&0&-b-t
+\\ X_{\rm right}&1&1-t&0
 \end{array}
 ```
 
@@ -187,9 +187,9 @@ R_0=\frac{1-2h}{(1-2p)(1-h)}.
 
 ```math
 \begin{aligned}
-A&=(1,0),& B&=(0,1),\\
-A'&=(r,0),&B'&=(0,r),\\
-E&=(u_1,u_2),& F&=(v_1,v_2).
+A&=(1,0),& B&=(0,1),
+\\ A'&=(r,0),&B'&=(0,r),
+\\ E&=(u_1,u_2),& F&=(v_1,v_2).
 \end{aligned}
 ```
 
@@ -197,8 +197,8 @@ E&=(u_1,u_2),& F&=(v_1,v_2).
 
 ```math
 \begin{aligned}
-\sigma&=u_1+u_2\lt 1,&\tau&=v_1+v_2\gt r,\\
-d&=1-\sigma,&e&=\tau-r,\qquad \alpha=r-1.
+\sigma&=u_1+u_2\lt 1,&\tau&=v_1+v_2\gt r,
+\\ d&=1-\sigma,&e&=\tau-r,\qquad \alpha=r-1.
 \end{aligned}
 ```
 
@@ -260,8 +260,8 @@ J=1-r^2-\frac C y+\frac{r^3\tau}{A+y}.
 ```math
 \begin{aligned}
 J(0)&=\frac{H}{\sigma}
-       \left(1-\frac{r^2\sigma}{A_H+\sigma}\right),\\
-J(\sigma/2)&=\left(\frac{H}{z}-d\right)
+       \left(1-\frac{r^2\sigma}{A_H+\sigma}\right),
+\\ J(\sigma/2)&=\left(\frac{H}{z}-d\right)
        \left(1-\frac{r^2z}{A_H+z}\right).
 \end{aligned}
 ```
@@ -282,8 +282,8 @@ r_-=1.3999\ \le r\le\ 1.4001=r_+,
 
 ```math
 \begin{aligned}
-f(d,e)={}&e^2+(2-\kappa)re\\
-&+d(2-\kappa-d)-(\kappa-1)(r^2-1).
+f(d,e)={}&e^2+(2-\kappa)re
+\\ &+d(2-\kappa-d)-(\kappa-1)(r^2-1).
 \end{aligned}
 ```
 
@@ -306,9 +306,9 @@ f(d,e)={}&e^2+(2-\kappa)re\\
 ```math
 \begin{aligned}
 f(0.05,0.252)
-&\le 0.252^2+0.6584r_+\cdot0.252\\
-&\quad+0.05(0.6584-0.05)-0.3416(r_-^2-1)\\
-&\lt -0.0016 .
+&\le 0.252^2+0.6584r_+\cdot0.252
+\\ &\quad+0.05(0.6584-0.05)-0.3416(r_-^2-1)
+\\ &\lt -0.0016 .
 \end{aligned}
 ```
 
@@ -322,8 +322,8 @@ H\gt 0.3416(r_-^2-1+0.252r_-+0.05)\gt 0.4654 .
 
 ```math
 \begin{aligned}
-J(0)&\ge \frac{h}{0.95}\,b(0.95)\gt 0.1604,\\
-J(\sigma/2)&\ge
+J(0)&\ge \frac{h}{0.95}\,b(0.95)\gt 0.1604,
+\\ J(\sigma/2)&\ge
 \left(\frac{h}{19/21}-0.05\right)b(19/21)\gt 0.1619 .
 \end{aligned}
 ```
@@ -358,8 +358,8 @@ m_1+m_2\lt \alpha^2\tau/e
 
 ```math
 \begin{aligned}
-2|Q_i|&=2r(r-1)+k_i+D/v_i,\qquad D=r^2e,\\
-k_i&=d\min\left(\frac{r^2}{u_i},\frac{r(2-r)}{1-u_i}\right)
+2|Q_i|&=2r(r-1)+k_i+D/v_i,\qquad D=r^2e,
+\\ k_i&=d\min\left(\frac{r^2}{u_i},\frac{r(2-r)}{1-u_i}\right)
 \qquad(i=1,2).
 \end{aligned}
 ```
@@ -378,10 +378,10 @@ k_i&=d\min\left(\frac{r^2}{u_i},\frac{r(2-r)}{1-u_i}\right)
 ```math
 \begin{aligned}
 2\min_i|Q_i|-\kappa W
-&\le (4-2\sqrt{2\kappa})r^2-2r+\kappa\\
-&\quad +(2-\kappa)d+2d^2\\
-&\lt 0.724r_+^2-2r_-+1.3417+0.6584/20+2/400\\
-&\lt -0.0009 .
+&\le (4-2\sqrt{2\kappa})r^2-2r+\kappa
+\\ &\quad +(2-\kappa)d+2d^2
+\\ &\lt 0.724r_+^2-2r_-+1.3417+0.6584/20+2/400
+\\ &\lt -0.0009 .
 \end{aligned}
 ```
 
@@ -441,8 +441,8 @@ $`D`$ 在 $`y\ge\alpha`$ 时为正且递增。因 $`Y_0\ge\alpha`$，第一个�
 
 ```math
 \begin{aligned}
-p(v)={}&(1-v+3\alpha v)(2-\alpha+12\alpha v)\\
-       &-(1+4\alpha+12\alpha^2v).
+p(v)={}&(1-v+3\alpha v)(2-\alpha+12\alpha v)
+\\ &-(1+4\alpha+12\alpha^2v).
 \end{aligned}
 ```
 
@@ -474,7 +474,7 @@ U(k)\le U(k_0)=\frac{\kappa^2}{\delta r^2}-\delta .
 
 ```math
 r\in\left(\frac65,\frac{13999}{10000}\right)
-\ \cup\
+\cup
 \left(\frac{14001}{10000},r_{\max}\right).
 ```
 

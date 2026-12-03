@@ -16,9 +16,9 @@ In L and M the other vertex positions are arbitrary subject to strict convexity.
 
 ```math
 \begin{gathered}
-6/5\lt r\lt r_{\max},\qquad r\notin[r_-,r_+],\\
-r_{\max}=\frac{3}{\sqrt{23-9\sqrt5}},\\
-r_-=\frac{13999}{10000},\qquad r_+=\frac{14001}{10000}.
+6/5\lt r\lt r_{\max},\qquad r\notin[r_-,r_+],
+\\ r_{\max}=\frac{3}{\sqrt{23-9\sqrt5}},
+\\ r_-=\frac{13999}{10000},\qquad r_+=\frac{14001}{10000}.
 \end{gathered}
 ```
 
@@ -120,8 +120,8 @@ Take $`a=\varphi`$, $`b=1/\varphi`$, $`x=1-t`$, $`y=b(1-t)`$ and $`0\lt t\lt b^2
 ```math
 \begin{array}{c|ccc}
 k&-b&0&1\\ \hline
-X_{\rm left}&1-t&0&-b-t\\
-X_{\rm right}&1&1-t&0
+X_{\rm left}&1-t&0&-b-t
+\\ X_{\rm right}&1&1-t&0
 \end{array}
 ```
 
@@ -187,9 +187,9 @@ Suppose $`r\gt 1`$. The two middle side lines meet beyond the narrow section. Us
 
 ```math
 \begin{aligned}
-A&=(1,0),& B&=(0,1),\\
-A'&=(r,0),&B'&=(0,r),\\
-E&=(u_1,u_2),& F&=(v_1,v_2).
+A&=(1,0),& B&=(0,1),
+\\ A'&=(r,0),&B'&=(0,r),
+\\ E&=(u_1,u_2),& F&=(v_1,v_2).
 \end{aligned}
 ```
 
@@ -197,8 +197,8 @@ All four coordinates of $`E,F`$ are positive since the axes support $`P`$. Defin
 
 ```math
 \begin{aligned}
-\sigma&=u_1+u_2\lt 1,&\tau&=v_1+v_2\gt r,\\
-d&=1-\sigma,&e&=\tau-r,\qquad \alpha=r-1.
+\sigma&=u_1+u_2\lt 1,&\tau&=v_1+v_2\gt r,
+\\ d&=1-\sigma,&e&=\tau-r,\qquad \alpha=r-1.
 \end{aligned}
 ```
 
@@ -260,8 +260,8 @@ The sign of its derivative with respect to $`y`$ is the sign of $`C-r^3\tau[y/(A
 ```math
 \begin{aligned}
 J(0)&=\frac{H}{\sigma}
-       \left(1-\frac{r^2\sigma}{A_H+\sigma}\right),\\
-J(\sigma/2)&=\left(\frac{H}{z}-d\right)
+       \left(1-\frac{r^2\sigma}{A_H+\sigma}\right),
+\\ J(\sigma/2)&=\left(\frac{H}{z}-d\right)
        \left(1-\frac{r^2z}{A_H+z}\right).
 \end{aligned}
 ```
@@ -282,8 +282,8 @@ Use $`\lambda=\kappa`$ and $`H=(\kappa-1)W`$. The origin candidate completes the
 
 ```math
 \begin{aligned}
-f(d,e)={}&e^2+(2-\kappa)re\\
-&+d(2-\kappa-d)-(\kappa-1)(r^2-1).
+f(d,e)={}&e^2+(2-\kappa)re
+\\ &+d(2-\kappa-d)-(\kappa-1)(r^2-1).
 \end{aligned}
 ```
 
@@ -306,9 +306,9 @@ At $`d=0.05`$, the uniform estimates are
 ```math
 \begin{aligned}
 f(0.05,0.252)
-&\le 0.252^2+0.6584r_+\cdot0.252\\
-&\quad+0.05(0.6584-0.05)-0.3416(r_-^2-1)\\
-&\lt -0.0016 .
+&\le 0.252^2+0.6584r_+\cdot0.252
+\\ &\quad+0.05(0.6584-0.05)-0.3416(r_-^2-1)
+\\ &\lt -0.0016 .
 \end{aligned}
 ```
 
@@ -322,8 +322,8 @@ Take $`h=0.465`$. For $`0\le t\le\sigma/2`$ we have $`dt/(1-t)\le d(1-d)/(1+d)\l
 
 ```math
 \begin{aligned}
-J(0)&\ge \frac{h}{0.95}\,b(0.95)\gt 0.1604,\\
-J(\sigma/2)&\ge
+J(0)&\ge \frac{h}{0.95}\,b(0.95)\gt 0.1604,
+\\ J(\sigma/2)&\ge
 \left(\frac{h}{19/21}-0.05\right)b(19/21)\gt 0.1619 .
 \end{aligned}
 ```
@@ -358,8 +358,8 @@ A trapezoid between these supports has area $`r`$ times its midpoint width. Inte
 
 ```math
 \begin{aligned}
-2|Q_i|&=2r(r-1)+k_i+D/v_i,\qquad D=r^2e,\\
-k_i&=d\min\left(\frac{r^2}{u_i},\frac{r(2-r)}{1-u_i}\right)
+2|Q_i|&=2r(r-1)+k_i+D/v_i,\qquad D=r^2e,
+\\ k_i&=d\min\left(\frac{r^2}{u_i},\frac{r(2-r)}{1-u_i}\right)
 \qquad(i=1,2).
 \end{aligned}
 ```
@@ -378,10 +378,10 @@ Here $`\sqrt{p^2+x^2}\le p+x^2/(2p)`$, and $`e\ge0.2`$ gives $`r^4/(8p)\le r_+^2
 ```math
 \begin{aligned}
 2\min_i|Q_i|-\kappa W
-&\le (4-2\sqrt{2\kappa})r^2-2r+\kappa\\
-&\quad +(2-\kappa)d+2d^2\\
-&\lt 0.724r_+^2-2r_-+1.3417+0.6584/20+2/400\\
-&\lt -0.0009 .
+&\le (4-2\sqrt{2\kappa})r^2-2r+\kappa
+\\ &\quad +(2-\kappa)d+2d^2
+\\ &\lt 0.724r_+^2-2r_-+1.3417+0.6584/20+2/400
+\\ &\lt -0.0009 .
 \end{aligned}
 ```
 
@@ -441,8 +441,8 @@ For the second, let $`v=d/\alpha\in(0,1/2)`$. From $`(1+d)^2/(1-d)\ge1+3d`$ we h
 
 ```math
 \begin{aligned}
-p(v)={}&(1-v+3\alpha v)(2-\alpha+12\alpha v)\\
-       &-(1+4\alpha+12\alpha^2v).
+p(v)={}&(1-v+3\alpha v)(2-\alpha+12\alpha v)
+\\ &-(1+4\alpha+12\alpha^2v).
 \end{aligned}
 ```
 
@@ -474,7 +474,7 @@ Combining this with Theorems L and M, every pair of parallel diagonals in a hexa
 
 ```math
 r\in\left(\frac65,\frac{13999}{10000}\right)
-\ \cup\
+\cup
 \left(\frac{14001}{10000},r_{\max}\right).
 ```
 
