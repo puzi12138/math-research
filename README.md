@@ -60,7 +60,7 @@ Two finite tests cover every $`q\ge3`$ and all positive color weights. They ask 
 
 A nontrivial tree with $`n`$ vertices and $`L`$ leaves has weakly unimodal ordinary counts when $`n\ge4L^2-6L-1`$. All three-arm trees and all caterpillars with a sufficiently long spine also have weakly unimodal counts. The general tree question remains open.
 
-[Unimodality criterion](proofs/zero-forcing-trees/witness-width.md) · [Long spines](proofs/zero-forcing-trees/long-spines.md) · [Results and proofs](proofs/zero-forcing-trees/README.md)
+[Unimodality criterion](proofs/zero-forcing-trees/witness-width.md) · [Long spines](proofs/zero-forcing-trees/long-spines.md) · [Four-cluster finite witnesses](proofs/zero-forcing-trees/four-cluster-witnesses.md) · [Results and proofs](proofs/zero-forcing-trees/README.md)
 
 </details>
 

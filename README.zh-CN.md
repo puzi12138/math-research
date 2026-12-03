@@ -60,7 +60,7 @@
 
 对至少两点的树，若顶点数 $`n`$ 与叶数 $`L`$ 满足 $`n\ge4L^2-6L-1`$，普通计数弱单峰。所有三臂树及脊点数充分大的毛虫树也弱单峰。一般树的问题仍待解决。
 
-[单峰判据](proofs/zero-forcing-trees/witness-width.zh-CN.md) · [长脊定理](proofs/zero-forcing-trees/long-spines.zh-CN.md) · [结果与证明](proofs/zero-forcing-trees/README.zh-CN.md)
+[单峰判据](proofs/zero-forcing-trees/witness-width.zh-CN.md) · [长脊定理](proofs/zero-forcing-trees/long-spines.zh-CN.md) · [四簇有限见证](proofs/zero-forcing-trees/four-cluster-witnesses.zh-CN.md) · [结果与证明](proofs/zero-forcing-trees/README.zh-CN.md)
 
 </details>
 
