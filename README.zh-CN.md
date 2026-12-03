@@ -110,6 +110,21 @@
 
 </details>
 
+<a name="m027"></a>
+
+<details>
+<summary><strong>M027 宽度三偏序的交叉乘积</strong> · 在研 · In progress</summary>
+
+在宽度至多为三的有限偏序集 $`P`$ 中，固定三个互异元素 $`x,y,z`$。用 $`L(v)`$ 表示元素 $`v`$ 在线性扩张 $`L`$ 中的名次。对正整数 $`a,b`$，记 $`F(a,b)`$ 为满足 $`L(y)-L(x)=a`$ 且 $`L(z)-L(y)=b`$ 的线性扩张数。下式是否恒成立？
+
+```math
+F(a+1,b)\,F(a,b+1) \ge F(a,b)\,F(a+1,b+1)
+```
+
+Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https://arxiv.org/abs/2104.09009) · [English](README.md#m027)
+
+</details>
+
 ### 已有定理与反例
 
 <details>

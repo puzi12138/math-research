@@ -110,6 +110,21 @@ On a finite connected simple graph with exactly one cycle, a move removes two pe
 
 </details>
 
+<a name="m027"></a>
+
+<details>
+<summary><strong>M027 Cross-products of linear-extension counts for width-three posets</strong> · In progress</summary>
+
+Let $`P`$ be a finite poset of width at most three and fix three distinct elements $`x,y,z`$. Write $`L(v)`$ for the position of $`v`$ in a linear extension $`L`$. For positive integers $`a,b`$, let $`F(a,b)`$ count the extensions with $`L(y)-L(x)=a`$ and $`L(z)-L(y)=b`$. Must the following inequality always hold?
+
+```math
+F(a+1,b)\,F(a,b+1) \ge F(a,b)\,F(a+1,b+1)
+```
+
+Chan, Pak and Panova proved the inequality for width two. [Theorem 1.4](https://arxiv.org/abs/2104.09009) · [简体中文](README.zh-CN.md#m027)
+
+</details>
+
 ### Theorems and counterexamples
 
 <details>
