@@ -12,7 +12,7 @@ R\ge6/5,\quad |\arg(-\lambda)|\le\pi/4,
  R^2\ge3/2,\quad |\arg(-\lambda)|\le\pi/3 .
 ```
 
-Angles are measured using the principal argument. In particular $`\operatorname{Re}\lambda\gt -6/5`$ at every embedding. If $`q\gt 3\lfloor p/2\rfloor`$, a stronger phase-independent conclusion is $`R\lt \sqrt5/2`$ for every conjugate. No $`s`$ of degree at most seven admits a ray in this latter range. The sectors exclude weights of arbitrarily large degree which already satisfy the necessary house bound $`R\lt 4/3`$ at every embedding.
+Angles are measured using the principal argument. In particular $`\mathrm{Re}\,\lambda\gt -6/5`$ at every embedding. If $`q\gt 3\lfloor p/2\rfloor`$, a stronger phase-independent conclusion is $`R\lt \sqrt5/2`$ for every conjugate. No $`s`$ of degree at most seven admits a ray in this latter range. The sectors exclude weights of arbitrarily large degree which already satisfy the necessary house bound $`R\lt 4/3`$ at every embedding.
 
 ## Local rows and their signs
 
@@ -55,7 +55,7 @@ Row two is below the preceding column's bottom, so its preceding entry vanishes.
  \quad\text{at entry depth at least three}.
 ```
 
-For depth three $`\beta=z^v`$. For depth at least four the same new-digit argument applies to $`\beta`$ as well. In particular $`\operatorname{Re}\alpha\ge0`$ whenever $`\operatorname{Re}z\ge0`$ at entry depth at least three. The terminal lower-boundary correction to row three has modulus at most $`x^2`$, already included in (1). [Baravelli, Lemma 3, its initial-column identity, and §4](https://hexagonmath.org/pdf/2611.00674v2)
+For depth three $`\beta=z^v`$. For depth at least four the same new-digit argument applies to $`\beta`$ as well. In particular $`\mathrm{Re}\,\alpha\ge0`$ whenever $`\mathrm{Re}\,z\ge0`$ at entry depth at least three. The terminal lower-boundary correction to row three has modulus at most $`x^2`$, already included in (1). [Baravelli, Lemma 3, its initial-column identity, and §4](https://hexagonmath.org/pdf/2611.00674v2)
 
 ## A width-four strip forces its predecessor
 
@@ -78,7 +78,7 @@ Thus any ray having a conjugate with $`R\ge\sqrt5/2`$ must have maximum width th
 
 ## Width three in the two sectors
 
-Suppose $`\lambda`$ belongs to either sector. In this case $`R\ge6/5\gt \sqrt5/2`$, so the maximum width is three. At a width-three strip of entry depth at least three, $`\operatorname{Re}\alpha\ge0`$ and $`|\beta|\le R^3`$, hence the third-row modulus is at least $`L_3-R^3`$. This already contradicts (1), since
+Suppose $`\lambda`$ belongs to either sector. In this case $`R\ge6/5\gt \sqrt5/2`$, so the maximum width is three. At a width-three strip of entry depth at least three, $`\mathrm{Re}\,\alpha\ge0`$ and $`|\beta|\le R^3`$, hence the third-row modulus is at least $`L_3-R^3`$. This already contradicts (1), since
 
 ```math
 G_3(R)=5R^4+8R^2-1-R^3-R\gt C_*(R^2)\qquad(R\ge6/5).
@@ -108,7 +108,7 @@ We claim $`g(x,c)\gt C_c(x)`$. The left side increases in $`x`$, while the right
 
 As $`c`$ increases, the derivative of $`(481/40+18c^2)^2`$ exceeds $`2\cdot16\cdot18`$, whereas the derivative of $`C_c(3/2)^2`$ is $`(7/40)U(3/2)\lt 62`$. This proves the claim throughout the region and contradicts (1) with (2).
 
-Every width-three strip would now have an entry of depth two and a predecessor of width three. Going once around gives $`p=2m,\ q=3m`$, hence $`(p,q)=(2,3)`$. That ratio admits no ray, establishing both exclusions. If $`\operatorname{Re}\lambda\le-6/5`$, the house bound $`R\lt 4/3`$ yields $`\cos(\arg(-\lambda))\gt (6/5)/(4/3)=9/10\gt 1/\sqrt2`$. This puts $`\lambda`$ in the first forbidden sector.
+Every width-three strip would now have an entry of depth two and a predecessor of width three. Going once around gives $`p=2m,\ q=3m`$, hence $`(p,q)=(2,3)`$. That ratio admits no ray, establishing both exclusions. If $`\mathrm{Re}\,\lambda\le-6/5`$, the house bound $`R\lt 4/3`$ yields $`\cos(\arg(-\lambda))\gt (6/5)/(4/3)=9/10\gt 1/\sqrt2`$. This puts $`\lambda`$ in the first forbidden sector.
 
 ## An infinite family passing the house bound
 

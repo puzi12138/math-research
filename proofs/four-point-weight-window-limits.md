@@ -32,9 +32,9 @@ The row at $`2u+v`$ bounds $`t b_{2u}+s b_{u+v}`$ by one, yielding the second in
 
 ```math
 \begin{aligned}
-D_p(s,t;i)={}&1+i x^{p-3}+(1-s)x^p+(1-t)x^{p+3}\\
-&+[L(s)-ti]x^{2p}+[1-s-t+2st]x^{2p+3}\\
-&+[L(s)-tM(s)+t^2i]x^{3p+3}.
+D_p(s,t;i)={}&1+i x^{p-3}+(1-s)x^p+(1-t)x^{p+3}
+\\ &+[L(s)-ti]x^{2p}+[1-s-t+2st]x^{2p+3}
+\\ &+[L(s)-tM(s)+t^2i]x^{3p+3}.
 \end{aligned}
 ```
 

@@ -110,8 +110,8 @@ Q_3=1-A_3-sQ_2=s-2s^2+3s^3\gt 0,\qquad
 
 ```math
 \begin{aligned}
- L-tI-(2+s+t)\varepsilon&\le b_{2u}\le L-tI+(1+s+t)\varepsilon,\\
- b_{u+v}&\ge 1-t(1-s)-s(1-t)-(2+s+t)\varepsilon .
+ L-tI-(2+s+t)\varepsilon&\le b_{2u}\le L-tI+(1+s+t)\varepsilon,
+ \\ b_{u+v}&\ge 1-t(1-s)-s(1-t)-(2+s+t)\varepsilon .
 \end{aligned}
 ```
 
@@ -132,8 +132,8 @@ Q_3=1-A_3-sQ_2=s-2s^2+3s^3\gt 0,\qquad
 ```math
 \begin{aligned}
 ju\lt 2v\ &\Longrightarrow\
- b_{ju-v}=b_{ju-w}=0,\qquad b_{ju}=\sum_{i=0}^j(-s)^i\gt 0,\\
-ju\lt \min(2v,w)\ &\Longrightarrow\
+ b_{ju-v}=b_{ju-w}=0,\qquad b_{ju}=\sum_{i=0}^j(-s)^i\gt 0,
+\\ ju\lt \min(2v,w)\ &\Longrightarrow\
  b_{v+ju-w}=0,\qquad b_{v+ju}=\sum_{i=1}^j i(-1)^{i-1}s^i\gt 0 .
 \end{aligned}
 ```

@@ -96,7 +96,7 @@ For a starting depth at least three, the third-row modulus is at least $`L_3-A_3
 
 ```math
 T_v=L_3^2+(A_3+v)^2x^v+2L_3(A_3+v)m_v,\qquad
- m_v=\operatorname{Re}((-\lambda)^v),\quad 1\le v\le3.
+ m_v=\mathrm{Re}\,((-\lambda)^v),\quad 1\le v\le3.
 ```
 
 The table gives exact integer lower bounds for these squares. In each row $`h/10^5\lt s\lt (h+1)/10^5`$.
@@ -108,7 +108,7 @@ The table gives exact integer lower bounds for these squares. In each row $`h/10
 | $`1`$ | $`2`$ | 39264 | 3323 | 1786 | 309 |
 | $`2`$ | $`1`$ | 46557 | 2234 | 2296 | 1929 |
 
-To reproduce the integers, substitute the interval endpoints into the cubic, obtaining opposite signs. On $`[25/64,1/2]`$ the admissible value is unique since $`1/s-s^2-as`$ strictly decreases. In closed rational interval arithmetic take $`x=1/s`$, $`A_3=1+2x`$, $`L_3=5x^2+8x-1`$, $`m_0=1`$, $`m_1=(a+s)/2`$, and $`m_j=2m_1m_{j-1}-x m_{j-2}`$ for $`j=2,3`$. Evaluate the displayed $`T_v`$ and round its lower endpoint down. The recursion follows from $`|-\lambda|^2=x`$ and $`\operatorname{Re}(-\lambda)=(a+s)/2`$. Every entry exceeds $`17^2=289`$, contradicting (1). [Exact interval and kernel-energy certificate](../code/verify_unit_end_strip.py)
+To reproduce the integers, substitute the interval endpoints into the cubic, obtaining opposite signs. On $`[25/64,1/2]`$ the admissible value is unique since $`1/s-s^2-as`$ strictly decreases. In closed rational interval arithmetic take $`x=1/s`$, $`A_3=1+2x`$, $`L_3=5x^2+8x-1`$, $`m_0=1`$, $`m_1=(a+s)/2`$, and $`m_j=2m_1m_{j-1}-x m_{j-2}`$ for $`j=2,3`$. Evaluate the displayed $`T_v`$ and round its lower endpoint down. The recursion follows from $`|-\lambda|^2=x`$ and $`\mathrm{Re}\,(-\lambda)=(a+s)/2`$. Every entry exceeds $`17^2=289`$, contradicting (1). [Exact interval and kernel-energy certificate](../code/verify_unit_end_strip.py)
 
 ## Consequence for finite four-point products
 

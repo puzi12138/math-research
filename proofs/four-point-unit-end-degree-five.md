@@ -10,7 +10,7 @@ Fix coprime positive integers $`p\lt q`$. There is a computable $`K_5(p,q)`$ wit
 
 where $`B`$ is a finite nonnegative polynomial, $`B(0)=1`$, and every coefficient of $`C`$ is zero or one. If $`[\mathbb Q(s,t):\mathbb Q]\le5`$ and $`\lfloor w/d\rfloor\ge K_5(p,q)`$, both factors are binary. The bound is uniform in the weights, in $`d`$, in $`w\bmod d`$, and in the length of $`B`$. The ratio $`p:q`$ is fixed. The proof gives an algorithm for $`K_5`$, without a numerical value for a general ratio.
 
-The [fixed-ratio theorem for $`t\lt 1`$](four-point-inner-ratio.md) already allows unbounded degree. Here we prove that when $`t=1`$ and $`0\lt s\lt 1`$, **no admissible ray exists in degrees four or five**. This includes the weights passing the earlier strict $`4/3`$ bound on all conjugate moduli.
+The [fixed-ratio theorem](four-point-inner-ratio.md) for $`t\lt 1`$ already allows unbounded degree. Here we prove that when $`t=1`$ and $`0\lt s\lt 1`$, **no admissible ray exists in degrees four or five**. This includes the weights passing the earlier strict $`4/3`$ bound on all conjugate moduli.
 
 ## The geometric alternatives
 
@@ -33,7 +33,7 @@ U(x)=\sqrt{\tfrac78(211x^3+38x^2-107x+542)}
 Indeed the Fourier calculation bounds the squared norm by the product of a factor $`\lt 7/2`$ and the energy $`(211x^3+38x^2-107x+542)/4`$. The remaining row correction is $`-2(x-1)\eta_{-2}+\eta_{-3}`$ with binary $`\eta_i`$. [Energy computation](four-point-unit-end-strip.md) · [Baravelli, Lemma 3, §4 and Appendix A](https://hexagonmath.org/pdf/2611.00674v2)
 
 * For entry depth two, $`\alpha=(-\lambda)^v`$ and $`\beta=-v\alpha`$. Take $`D=|L_k+(A+v)(-\lambda)^v|`$.
-* At depth at least three, the new row two is below the preceding strip. Its corrected difference is the binary cofactor digit plus the corresponding binary output digit minus one divided by $`\lambda`$, i.e. $`\alpha=b+(c-1)/\lambda`$. If $`b=1`$, then $`c=1`$. Thus $`\alpha\in\{0,1,-1/\lambda\}`$. At depth three $`|\beta|=R^v`$; at larger depth $`|\beta|\le1`$. Taking the real part supplies the lower bound $`D=L_k-A\max(0,\operatorname{Re}\lambda/x)-R^k`$.
+* At depth at least three, the new row two is below the preceding strip. Its corrected difference is the binary cofactor digit plus the corresponding binary output digit minus one divided by $`\lambda`$, i.e. $`\alpha=b+(c-1)/\lambda`$. If $`b=1`$, then $`c=1`$. Thus $`\alpha\in\{0,1,-1/\lambda\}`$. At depth three $`|\beta|=R^v`$; at larger depth $`|\beta|\le1`$. Taking the real part supplies the lower bound $`D=L_k-A\max(0,\mathrm{Re}\,\lambda/x)-R^k`$.
 
 In both cases $`R^k D\lt U(x)`$ is necessary. For fixed geometry this must hold for **every** expanding conjugate. To contradict it one can choose a different conjugate for each geometry. Width three gives four cases (three preceding widths at depth two and one combined deep case). Width four gives five.
 

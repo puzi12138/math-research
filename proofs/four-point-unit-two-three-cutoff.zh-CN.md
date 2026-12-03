@@ -24,8 +24,8 @@ $`u_0=c_0=1`$。度三处 $`u_0`$ 已填满输出，故 $`u_1=u_3=0`$，从而 $
 
 ```math
 \begin{aligned}
-u_4&=1-s+s^2,\qquad &u_5&=s,\\
-u_6&=1-su_4, &u_7&=s(1-2s).
+u_4&=1-s+s^2,\qquad &u_5&=s,
+\\ u_6&=1-su_4, &u_7&=s(1-2s).
 \end{aligned}
 ```
 
@@ -33,9 +33,9 @@ $`u_7\ge0`$ 给出 $`s\le1/2`$。首一因子 $`1+s x^{2d}+x^{3d}+x^w`$ 整除�
 
 ```math
 \begin{aligned}
-u_8&=1-su_6-u_5\ge1-2s\gt 0,\\
-u_9&=1-u_6-su_7=s(1-2s+3s^2)\gt 0,\\
-u_{10}&=1-su_8-u_7\ge1-2s\gt 0 .
+u_8&=1-su_6-u_5\ge1-2s\gt 0,
+\\ u_9&=1-u_6-su_7=s(1-2s+3s^2)\gt 0,
+\\ u_{10}&=1-su_8-u_7\ge1-2s\gt 0 .
 \end{aligned}
 ```
 

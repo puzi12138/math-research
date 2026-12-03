@@ -5,7 +5,7 @@
 Fix coprime positive integers $`p\lt q`$ and $`0\lt s\lt 1`$. Suppose $`s`$ is an algebraic integer and the trinomial $`H=1+s z^p+z^q`$ has an admissible one-sided output. This means $`F=HB`$ has binary Taylor coefficients, the coefficients of $`B`$ are in $`[0,1]`$, $`B(0)=1`$, and $`F`$ cancels each open-unit-disk root of every conjugate of $`H`$ to full multiplicity. If some conjugate $`\lambda`$ of $`s`$ has modulus $`R\ge4/3`$, then
 
 ```math
-(p,q)=(2,3),\qquad \operatorname{Re}(\lambda^3)\gt 0.
+(p,q)=(2,3),\qquad \mathrm{Re}\,(\lambda^3)\gt 0.
 ```
 
 The [fourteen-digit cancellation argument](four-point-unit-two-three-cutoff.md) rules out the ratio $`(2,3)`$ for every $`0\lt s\lt 1`$. Thus **every conjugate of a weight admitting such a ray has modulus strictly below $`4/3`$**. In particular no weight generating a non-totally-real cubic field can admit one: its norm would be a positive integer strictly less than $`(1/2)(4/3)^2=8/9`$, since the strip bound gives $`s\lt 1/2`$. This proof of the cubic exclusion needs no enumeration.
@@ -36,6 +36,6 @@ Consequently each width-three strip is entered by a drop of depth two and is pre
 |5x^2+8x-1-(4+2x)\lambda^3|\lt C_*(x)+R .
 ```
 
-The right side is less than $`3x^2+5x-1\lt L`$, so the open disk in this inequality lies in the half-plane $`\operatorname{Re}(\lambda^3)\gt 0`$.
+The right side is less than $`3x^2+5x-1\lt L`$, so the open disk in this inequality lies in the half-plane $`\mathrm{Re}\,(\lambda^3)\gt 0`$.
 
 **Finite products.** For any fixed coprime ratio there is a computable bound on $`\lfloor w/d\rfloor`$ common to all finite nonnegative normalized realizations of $`(1+s x^{pd}+x^{qd}+x^w)B=C`$ with any conjugate $`|\lambda|\ge4/3`$. For $`(2,3)`$ the direct fourteen-digit proof gives the sufficient cutoff $`88`$ for every $`0\lt s\lt 1`$. For all other ratios with $`q\ne2p`$, above an effective initial threshold the [finite list of weights](four-point-inner-ratio.md) applies at $`t=1`$. The hypotheses on the conjugates are decidable on that list. For weights meeting them the [finite-prefix tree](four-point-inner-ray.md) terminates by the ray obstruction proved here. In the remaining coprime case $`(1,2)`$ the unit term at $`2d`$ gives an immediate contradiction. The argument gives no uniform bound over varying coprime ratios.
