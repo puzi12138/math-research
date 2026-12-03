@@ -16,7 +16,7 @@ PB=C,\qquad B(0)=1,
 B\in\mathbb R_{\ge0}[x],\qquad C\in\{0,1\}[x],
 ```
 
-then $`\lfloor w/d\rfloor\lt K(p,q)`$. This holds for all real weights in the stated intervals, all residues of $`w`$ modulo $`d`$, and arbitrary finite cofactor span. Exactness makes the weights algebraic integers. Their degrees and their sum have no bound in the hypotheses.
+then $`\lfloor w/d\rfloor\lt K(p,q)`$. This holds for all real weights in the stated intervals, all residues of $`w`$ modulo $`d`$, and arbitrary finite cofactor span. Exactness makes the weights algebraic integers. There is no degree bound. The theorem covers both $`s+t\le1`$ and $`s+t\gt1`$.
 
 For $`(p,q)=(1,2)`$ the existing gap theorem gives $`K=10^9`$ even if $`t=1`$ and $`s\lt 1`$. Its independent proof uses two rows of coefficients and a Fourier estimate. The argument below covers $`q\ne 2p`$. [Proof for the ratio 1:2](four-point-inner-ratio-one-two.md)
 
