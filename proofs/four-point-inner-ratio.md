@@ -57,7 +57,7 @@ Since $`|\zeta|\ge1/R`$, choosing $`\rho\lt 1/(2R)`$ ensures that relevant cente
 To control their masses, let $`D'`$ be the degree of a root and $`U=\max(2,2R)`$. All distances between conjugates are at most $`U`$. If at least $`\gamma D'`$ distinct conjugates belong to a union of $`m_0`$ disks of radius $`r'`$, assign each point to a single disk. At least $`\gamma^2D'^2/m_0-D'`$ ordered pairs of distinct conjugates then lie within distance $`2r'`$ by Cauchy–Schwarz. The minimal polynomial is monic integral with nonzero integral discriminant. Write $`J=\gamma^2(D')^2/m_0-D'`$ and $`W=\log(U/(2r'))`$. Then
 
 ```math
-\begin{aligned}0&\le\log|\operatorname{disc}|\\ &\le D'(D'-1)\log U-JW.\end{aligned}
+\begin{aligned}0&\le\log|\mathrm{disc}|\\ &\le D'(D'-1)\log U-JW.\end{aligned}
 ```
 
 First choose $`r'`$ so small that the quadratic coefficient on the right is negative. This bounds $`D'`$ effectively. Choosing $`\rho`$ smaller still and $`k`$ large enough proves that, above a computable degree, the outer exceptional proportion is less than $`\gamma`$.

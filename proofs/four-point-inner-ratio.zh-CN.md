@@ -138,7 +138,7 @@ m_0=\left\lceil\frac{\log L}{\log(b'/a)}\right\rceil .
 $`\lambda`$ 的极小多项式为首一整多项式，其判别式是非零整数。将判别式写为不同共轭之差的乘积，得到下述不等式。记 $`J=\gamma^2(D')^2/m_0-D'`$、$`W=\log(U/(2r'))`$。于是
 
 ```math
-\begin{aligned}0&\le\log|\operatorname{disc}|\\ &\le D'(D'-1)\log U-JW.\end{aligned}
+\begin{aligned}0&\le\log|\mathrm{disc}|\\ &\le D'(D'-1)\log U-JW.\end{aligned}
 ```
 
 先取 $`r'`$ 充分小，使右侧的二次项系数严格为负，该式便给出 $`D'`$ 的有效上界。例如可取 $`r'=U^{1-2m_0/\gamma^2}/2`$，此时 $`D'\le 2m_0/\gamma^2-1`$。再令 $`2R^2\rho\le r'`$，并取 $`k`$ 充分大使 $`f(\zeta)`$ 的上界严格小于小值覆盖的阈值。由此可知在足够高的次数下，满足 $`|g(\lambda)|\ge1+\eta`$ 的共轭比例严格小于 $`\gamma`$。

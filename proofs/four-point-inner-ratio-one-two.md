@@ -2,7 +2,7 @@
 
 **English** · [简体中文](four-point-inner-ratio-one-two.zh-CN.md)
 
-**Theorem.** Let $`u,w`$ be positive integers with $`w\ge10^9u`$. If independent, finitely supported integer-valued random variables $`X,Y`$ satisfy $`\operatorname{supp}X=\{0,u,2u,w\}`$ and $`X+Y`$ is uniform on its support, then both $`X`$ and $`Y`$ are uniform on their own supports. The conclusion allows every residue of $`w`$ modulo $`u`$ and every finite support of $`Y`$.
+**Theorem.** Let $`u,w`$ be positive integers with $`w\ge10^9u`$. If independent, finitely supported integer-valued random variables $`X,Y`$ satisfy $`\mathrm{supp}X=\{0,u,2u,w\}`$ and $`X+Y`$ is uniform on its support, then both $`X`$ and $`Y`$ are uniform on their own supports. The conclusion allows every residue of $`w`$ modulo $`u`$ and every finite support of $`Y`$.
 
 Translate the minima to zero and divide each probability generating polynomial by its constant term. The smallest sum has a unique representation, so the normalized product $`C`$ is binary. All coefficients of either factor lie in $`[0,1]`$ by comparison with the other constant term. Their leading coefficients multiply to one and so both equal one. Write
 
