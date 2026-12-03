@@ -11,9 +11,9 @@ $$
 
 下列矩阵的行、列均按 $`0,1,2`$ 排列。
 
-$$
+```math
 (K_{r,s})=\begin{pmatrix}15&17&16\\17&17&17\\16&17&15\end{pmatrix}.
-$$
+```
 
 因此常数 $`15`$ 对所有长宽比同时成立。在正方形上，该构造达到 Beregovsky 记载的下界。de Wouters d'Oplinter 在 2015 年的论文中描述了对角阶梯法，其猜想 6.3.5 已提出含这一周长项的矩形下界，表达式为 $`\lfloor(2hw+2)/3\rfloor-2\lfloor(h+w-8)/3\rfloor+2`$。这里的常数由下面逐一列出的接法证明。Beluhov 使用同一无限对角图案证明了 $`T(h,w)=2hw/3+O(h+w)`$。[Beregovsky，OEIS A331968](https://oeis.org/A331968) · [de Wouters d'Oplinter，论文印页 149](https://depot-e.uqtr.ca/id/eprint/7700/1/031015002.pdf#page=162) · [Beluhov，第 8 节的方格图命题](https://ecajournal.haifa.ac.il/Volume2023/ECA2023_S2A16.pdf#page=21)
 

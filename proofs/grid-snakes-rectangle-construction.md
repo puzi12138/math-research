@@ -11,9 +11,9 @@ $$
 
 where the rows and columns of the following matrix are indexed by $`0,1,2`$ in that order.
 
-$$
+```math
 (K_{r,s})=\begin{pmatrix}15&17&16\\17&17&17\\16&17&15\end{pmatrix}.
-$$
+```
 
 In particular the same additive constant $`15`$ works for every aspect ratio. On squares this construction realizes Beregovsky's lower bound. De Wouters d'Oplinter described the diagonal method and anticipated the rectangular perimeter term in Conjecture 6.3.5. Its proposed lower expression is $`\lfloor(2hw+2)/3\rfloor-2\lfloor(h+w-8)/3\rfloor+2`$. The constants proved here follow from the explicit turns below. Beluhov used the same infinite diagonal pattern to prove $`T(h,w)=2hw/3+O(h+w)`$. [Beregovsky, OEIS A331968](https://oeis.org/A331968) · [de Wouters d'Oplinter, thesis, printed p. 149](https://depot-e.uqtr.ca/id/eprint/7700/1/031015002.pdf#page=162) · [Beluhov, §8, grid graphs](https://ecajournal.haifa.ac.il/Volume2023/ECA2023_S2A16.pdf#page=21)
 
