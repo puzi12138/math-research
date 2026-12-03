@@ -65,3 +65,5 @@ T_n-L\ge\left\lceil\frac{n-27+2\,\mathbf{1}_{n\equiv1\pmod3}}3\right\rceil. \qqu
 $$
 
 A straight snake has $`L\le n`$ and satisfies this inequality as well. Hence **for every odd $`n\ge29`$** a longest snake has neither horizontal nor vertical reflection symmetry. Every longest snake spans the square, so these board midlines are the only possible horizontal and vertical symmetry axes of its shape. A separate cut-insertion and central-edge contraction argument excludes these axes at every even side length. The argument here permits half-turn and diagonal-reflection symmetry on odd squares. The exact maximum and the two square shape counts at general side length remain open.
+
+A 2019 discussion by caduk already counted contacts of vacant cells with one another and with the exterior, and examined forced contacts in the next row. Inequality (2) uses five rows and the corner minima to obtain the negative perimeter correction in (1). [Serpents bien tassés, post 23](https://www.prise2tete.fr/forum/viewtopic.php?id=13729&p=1)

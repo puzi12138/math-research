@@ -334,6 +334,6 @@ How many cells of a square grid can induce a single path? Two-sided bounds valid
 
 [Length bounds and integer certificate](proofs/grid-snakes-boundary.md) · [Local structure and counting bounds](proofs/grid-snakes-local-structure.md) · [An exponential family at a prescribed length](proofs/grid-snakes-diagonal-family.md)
 
-Longest three-row snakes are completely classified. Each fixed height and deficit gives rational generating functions for placements, shapes and symmetric shapes. On squares of side 11 and 12, the exact shape counts are 297 and 144, including 6 and 0 symmetric shapes, respectively. [Strip and square theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
+The three-row symmetry counts follow from de Wouters d’Oplinter’s 2015 classification. Each fixed height and deficit gives rational generating functions for placements, shapes and symmetric shapes. On squares of side 11 and 12, the exact shape counts are 297 and 144, including 6 and 0 symmetric shapes, respectively. [Strip and square theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
 
 </details>

@@ -334,6 +334,6 @@ Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https:
 
 [长度双侧界与整数证书](proofs/grid-snakes-boundary.zh-CN.md) · [近最长方盘蛇的局部结构与计数上界](proofs/grid-snakes-local-structure.zh-CN.md) · [指定长度的指数构造族](proofs/grid-snakes-diagonal-family.zh-CN.md)
 
-三行条带已完全分类，每个固定高度和亏损的放置数、形状数及对称形状数均有有理生成函数。11、12 阶方盘的最长形状分别有 297、144 种，其中分别有 6、0 种带对称。[条带与方盘定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶的精确计数](proofs/grid-snakes.zh-CN.md)
+三行条带的全等与对称计数可由 de Wouters d’Oplinter（2015）的分类导出。每个固定高度和亏损的放置数、形状数及对称形状数均有有理生成函数。11、12 阶方盘的最长形状分别有 297、144 种，其中分别有 6、0 种带对称。[条带与方盘定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶的精确计数](proofs/grid-snakes.zh-CN.md)
 
 </details>
