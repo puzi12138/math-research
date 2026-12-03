@@ -49,11 +49,13 @@
 <details>
 <summary><strong>M005 加权树染色</strong> · 部分已证 · Partially proved</summary>
 
+高至多三的有根树可按层分别选取正奇数细分长度，所得树满足同阶路径比较。若各边独立抽长、同层使用同一有限支撑正奇数分布，则按每次抽样的树阶比较两侧期望。色权不全相等时，非路径基树的两种比较均严格。另有三段层宽的逐树判据，以及适用于任意高度的固定根色比较。[三层细分与三段层宽](proofs/weighted-tree-colorings-three-layers.zh-CN.md) · [任意高度的根树比较](proofs/weighted-tree-colorings-rooted-comparison.zh-CN.md)
+
 任取三种或更多颜色及其正实权，每棵直径至多六的树都满足路径比较。色权不全相等时，每棵非路径树的合法染色总权重都严格大于同阶路径。树阶、顶点度数和同权颜色的重数均可任取。 [直径六及严格取等条件](proofs/weighted-tree-colorings-diameter-six.zh-CN.md) · [奇数阶直径五的证明](proofs/weighted-tree-colorings-diameter-five-all.zh-CN.md)
 
 设两个二分部的大小为 $`a\ge b`$。只要 $`4a\ge5b+2`$，同一结论对任意直径成立。 [二分部大小判据](proofs/weighted-tree-colorings-bipartition.zh-CN.md)
 
-将直径至多六的基树每条边统一替换为同一正整数长度的路径，结论仍成立。若每条边独立地从同一个有限支撑分布抽取正奇数长度，记长度之和为 $`L`$，所得树为 $`T'`$，则 $`\mathbb E Z_{T'}\ge\mathbb E Z_{P_{L+1}}`$。基树为非路径且色权不全相等时，期望比较严格。
+直径至多六的基树若将所有边细分为同一长度，该长度可以是任意正整数。[同长细分](proofs/weighted-tree-colorings-diameter-six.zh-CN.md)
 
 对偶数阶树，若相邻分叉点之间恰有一段为奇长，且这一段包含某条直径的中心边，则在任意不全相等的正色权下，该树的合法染色总权重严格大于同阶路径。[奇连接段反射与深度判据](proofs/weighted-tree-colorings-odd-connector-reflection.zh-CN.md)
 

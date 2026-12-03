@@ -4,6 +4,14 @@
 
 Give each of $`q\ge3`$ colors a positive weight $`w_i`$. A proper coloring assigns different colors to adjacent vertices. Its weight is the product of the weights of the assigned colors, one factor per vertex. Write $`Z_T`$ for the sum of these products over all proper colorings of a tree $`T`$. The question asks whether $`Z_T\ge Z_{P_n}`$ for every tree on $`n`$ vertices. For positive integer weights, this counts homomorphisms to the complete multipartite graph with part sizes $`w_1,\ldots,w_q`$. The inequality for all positive real weights follows from the integer case by homogeneity and continuity. The general question remains open in these results. [Galvin et al., Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
 
+## Three-layer subdivisions and rooted trees of arbitrary height
+
+Choose a root at distance at most three from every vertex of the base tree. Replace each edge entering a given depth by a path of the same positive odd length. The length may differ across depths. Every resulting tree satisfies the comparison with the path of the same order. Alternatively, let edges draw lengths independently, using a separate finitely supported law on positive odd integers at each depth. If the sampled tree $`T'`$ has $`L`$ edges, then $`\mathbb E Z_{T'}\ge\mathbb E Z_{P_{L+1}}`$. At unequal weights both comparisons are strict for a nonpath base. A path base or equal weights give equality. [Three-layer subdivision theorem](weighted-tree-colorings-three-layers.md)
+
+Suppose the successive distance layers from a root have widths $`r,s,t`$, each for a positive odd number of layers, with $`2\le r\le s\le t`$. Every such tree satisfies the path comparison. Vertices at the same depth may have different numbers of children, and the diameter can be arbitrarily large. [Three intervals of constant width](weighted-tree-colorings-three-layers.md)
+
+For two rooted trees of the same order and arbitrary height, a system of linear constraints can certify a comparison at each fixed root color. One application covers every tree in which layers $`2j-1`$ and $`2j`$ each contain $`2^j`$ vertices for $`1\le j\le k`$. The bipartition sizes differ by one, and every nonpath has strictly greater weight than its same-order path at unequal weights. [Rooted comparison and equality](weighted-tree-colorings-rooted-comparison.md)
+
 ## Trees of diameter at most six and a bipartition criterion
 
 For any positive real weights on three or more colors, every tree of diameter at most six has total coloring weight at least that of the path on the same number of vertices. At unequal weights every nonpath gives strict inequality. The order, vertex degrees and multiplicities of equal weights are unrestricted. [Diameter six and equality](weighted-tree-colorings-diameter-six.md) · [The odd-order diameter-five proof](weighted-tree-colorings-diameter-five-all.md)
