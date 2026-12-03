@@ -32,6 +32,10 @@
 
 [等距重复还原到单块](proofs/four-point-exact-repetition.zh-CN.md) · [按坐标分解](proofs/four-point-coordinate-factorizations.zh-CN.md) · [和支撑点数与余类](proofs/four-point-output-residues.zh-CN.md)
 
+若和在其支撑上均匀，且四点加数的跨度为 $`w`$，则两个加数各自均匀当且仅当另一支撑没有相差 $`w`$ 的两点。若存在不公平分解，和支撑中必须出现两个在端点相接的四点支撑平移。有限群标记还可强制同一七点构型在每个非空输出层分别出现。
+
+[跨度充要条件与七点构型](proofs/four-point-required-span-difference.zh-CN.md) · [平移交数四定理](proofs/four-point-four-overlaps.zh-CN.md) · [标签差的连通性](proofs/four-point-label-collisions.zh-CN.md) · [固定交数判据的边界](proofs/four-point-label-limits.zh-CN.md) · [最小检测群阶](proofs/four-point-label-order.zh-CN.md)
+
 [中点定理](proofs/four-point-midpoint-all.zh-CN.md) · [有限权重候选](proofs/four-point-finite-candidates.zh-CN.md) · [其他支撑族](proofs/four-point-initial-progression.zh-CN.md) · [间距界](proofs/four-point-gap-bound.zh-CN.md) · [整数均值的例子](proofs/four-point-integer-mean-examples.zh-CN.md) · [半群判据](proofs/four-point-semigroup-boundary.zh-CN.md) · [逐支撑判定](proofs/four-point-fixed-support-decision.zh-CN.md) · [重叠传播](proofs/four-point-overlap-propagation.zh-CN.md) · [全实权重定理](proofs/four-point-totally-real-reflection.zh-CN.md) · [全一段的长度界](proofs/four-point-bounded-one-runs.zh-CN.md) · [重复块与有限判定](proofs/four-point-repeated-cells.zh-CN.md)
 
 </details>

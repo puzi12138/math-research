@@ -32,6 +32,10 @@ Repeating a block at a spacing greater than its span preserves exactly its nonun
 
 [Single-block reduction](proofs/four-point-exact-repetition.md) · [Coordinate factorizations](proofs/four-point-coordinate-factorizations.md) · [Output size and residue classes](proofs/four-point-output-residues.md)
 
+For a uniform sum with a four-point summand of span $`w`$, both summands are uniform exactly when the other support contains no two points a distance $`w`$ apart. In an unfair realization, the output must contain two translates of the four-point support that meet at an endpoint. Finite-group labels can force this same seven-point pattern into every output layer.
+
+[Span criterion and seven required sites](proofs/four-point-required-span-difference.md) · [Four-overlap labeling theorem](proofs/four-point-four-overlaps.md) · [Connected label differences](proofs/four-point-label-collisions.md) · [Limits of bounded overlaps](proofs/four-point-label-limits.md) · [Minimum group order](proofs/four-point-label-order.md)
+
 [Midpoint theorem](proofs/four-point-midpoint-all.md) · [Finite weight candidates](proofs/four-point-finite-candidates.md) · [Further support families](proofs/four-point-initial-progression.md) · [Gap bound](proofs/four-point-gap-bound.md) · [Integer-mean examples](proofs/four-point-integer-mean-examples.md) · [Semigroup test](proofs/four-point-semigroup-boundary.md) · [Fixed-support decision](proofs/four-point-fixed-support-decision.md) · [Overlap propagation](proofs/four-point-overlap-propagation.md) · [Totally real weights](proofs/four-point-totally-real-reflection.md) · [Bounded runs of ones](proofs/four-point-bounded-one-runs.md) · [Repeated blocks and finite decision](proofs/four-point-repeated-cells.md)
 
 </details>
