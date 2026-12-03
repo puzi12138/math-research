@@ -349,7 +349,7 @@ observation gives
 
 ```math
 \left\|O\sum_i\lambda_i^j a_i\right\|\le \delta=C_6 Q R^{-1/4}
- \qquad(0\le j<Q,\ c_{n_0+j}=0).
+ \qquad(0\le j\lt Q,\ c_{n_0+j}=0).
 ```
 
 Choose a residue $`b\in\{0,\ldots,D-1\}`$ containing at least $`N/(2H)`$ gaps.
@@ -358,7 +358,7 @@ On this residue the observation at $`j=b+D\ell`$ has the form
 ```math
 F(\ell)=\sum_g U_g\alpha_g^\ell,\qquad
  \alpha_g=\lambda_i^D\ (i\in g),\qquad
- U_g=O\sum_{i\in g}\lambda_i^b a_i,\qquad 0\le\ell<N ,
+ U_g=O\sum_{i\in g}\lambda_i^b a_i,\qquad 0\le\ell\lt N ,
 ```
 
 summing over ratio classes $`g`$. The ratio of $`\alpha_g`$ from different

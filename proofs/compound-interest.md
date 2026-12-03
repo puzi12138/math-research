@@ -21,9 +21,9 @@ $$
 
 The two table columns correspond to $N=9^9$ and $N=10^9$. For the five-digit expressions, take natural logarithms to obtain
 
-$$
+```math
 \log A(N)=\int_0^1 \frac{N}{N+t}\,dt.
-$$
+```
 
 For each $t\in(0,1]$, the integrand lies below $1$ and increases strictly with $N$. It follows that $\log A(N)<1$ and that $A(N)$ increases strictly with $N$. Hence $A(9^9)<A(10^9)<e$.
 
@@ -46,20 +46,20 @@ The signed error is the value of the expression minus $e$. The intervals below a
 
 | Expression | Signed error interval |
 | --- | ---: |
-| Listed, five digits | $[-3.508180257894649,\,-3.508180257894648]\times10^{-9}$ |
-| Improved, five digits | $[-1.359140912983644,\,-1.359140912983643]\times10^{-9}$ |
-| Listed, six digits | $[1.509204407419301,\,1.509204407419302]\times10^{-18}$ |
-| Improved, six digits | $[2.265234854783969,\,2.265234854783970]\times10^{-19}$ |
+| Listed, five digits | $`[-3.508180257894649,\,-3.508180257894648]\times10^{-9}`$ |
+| Improved, five digits | $`[-1.359140912983644,\,-1.359140912983643]\times10^{-9}`$ |
+| Listed, six digits | $`[1.509204407419301,\,1.509204407419302]\times10^{-18}`$ |
+| Improved, six digits | $`[2.265234854783969,\,2.265234854783970]\times10^{-19}`$ |
 
-The improvement factor is the listed expression's absolute error divided by the improved expression's absolute error. It lies in $[2.581174787972,\,2.581174787973]$ for five digits and in $[6.662463294841,\,6.662463294842]$ for six digits.
+The improvement factor is the listed expression's absolute error divided by the improved expression's absolute error. It lies in $`[2.581174787972,\,2.581174787973]`$ for five digits and in $`[6.662463294841,\,6.662463294842]`$ for six digits.
 
 ### Verification with rational arithmetic
 
 Let $H_m(u)$ be the sum of the first $m$ terms of $H(u)$. Each denominator in the tail is at least $2m+3$, so
 
-$$
-0<H(u)-H_m(u)\le \frac{u^{2m+2}}{(2m+3)(1-u^2)}.
-$$
+```math
+0\lt H(u)-H_m(u)\le \frac{u^{2m+2}}{(2m+3)(1-u^2)}.
+```
 
 Put $h=H(u)$ and $\alpha=1-\log A(N)$. The identity $\log A(N)=(1-u)\log B(N)$ gives $\alpha=u-(1-u)h$. The bound on the tail therefore gives rational intervals for both $h$ and $\alpha$.
 

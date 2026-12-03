@@ -38,7 +38,7 @@ We also need a bound for the leading coefficient $`c_d`$. Start with a largest s
 d=2m+\sum_X\deg Q_X,\qquad d\ge 2m .
 ```
 
-Here $`Q_X`$ counts the block as a tree by itself, and empty blocks have polynomial one.
+Here $`Q_X`$ counts the block as a tree by itself, and empty blocks have polynomial one. The [leaf-exchange argument](large-leaf-clusters.md) treats blocks with large leaf clusters.
 
 ## Three boundary conditions and the central coefficients
 
@@ -110,7 +110,7 @@ Indeed, the second multiplier is $`\theta^2+O(\theta^4)`$, whose leading Gaussia
 \log\frac{c_{k+1}}{c_k}=-\log t+O_J(N^{-1}).
 ```
 
-In particular, the original coefficients are strictly log-concave at each integer mean reached within a fixed compact range of tilts, for $`N`$ sufficiently large.
+In particular, the original coefficients are strictly log-concave at each integer mean reached within a fixed compact range of tilts, for $`N`$ sufficiently large. See also the [central estimate for bounded gaps](bounded-gaps.md).
 
 ## Joining the central interval to the two tails
 

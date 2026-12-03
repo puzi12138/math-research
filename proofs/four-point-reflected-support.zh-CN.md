@@ -2,7 +2,7 @@
 
 [English](four-point-reflected-support.md) · **简体中文** · [全实定理](four-point-totally-real-reflection.zh-CN.md)
 
-设有限多项式 $`P,B\in\mathbb R[x]`$ 非负、常数项均为 $`1`$，且 $`C=PB`$ 的系数都属于 $`\{0,1\}`$。记 $`E=\operatorname{supp}P`$、$`D=\operatorname{supp}B`$、$`w=\deg P`$，并写 $`P^*(x)=x^wP(1/x)`$。两个因子的系数都至多为 $`1`$，因为另一因子的常数项为 $`1`$。两因子的最高次系数之积为 $`1`$，故各自等于 $`1`$。
+设有限多项式 $`P,B\in\mathbb R[x]`$ 非负、常数项均为 $`1`$，且 $`C=PB`$ 的系数都属于 $`\{0,1\}`$。记 $`E=\mathop{\mathrm{supp}}\nolimits P`$、$`D=\mathop{\mathrm{supp}}\nolimits B`$、$`w=\deg P`$，并写 $`P^*(x)=x^wP(1/x)`$。两个因子的系数都至多为 $`1`$，因为另一因子的常数项为 $`1`$。两因子的最高次系数之积为 $`1`$，故各自等于 $`1`$。
 
 ## 差集与和集
 
@@ -16,7 +16,7 @@
 
 等号成立当且仅当两个因子均为二元多项式。该结论适用于任意有限支撑。
 
-令 $`Q=P^*B`$、$`m=C(1)`$、$`q_n=[x^n]Q`$。非负性给出 $`\operatorname{supp}C=E+D`$、$`\operatorname{supp}Q=w-E+D`$，其大小分别为 $`m`$ 和 $`|E-D|`$。因 $`P`$ 的系数为实数，单位圆上有 $`|P^*(z)|=|P(z)|`$。于是，由 Parseval 恒等式，
+令 $`Q=P^*B`$、$`m=C(1)`$、$`q_n=[x^n]Q`$。非负性给出 $`\mathop{\mathrm{supp}}\nolimits C=E+D`$、$`\mathop{\mathrm{supp}}\nolimits Q=w-E+D`$，其大小分别为 $`m`$ 和 $`|E-D|`$。因 $`P`$ 的系数为实数，单位圆上有 $`|P^*(z)|=|P(z)|`$。于是，由 Parseval 恒等式，
 
 
 ```math
@@ -30,7 +30,7 @@
 
 ```math
 |E-D|-|E+D|
-   =\sum_{n\in \operatorname{supp}Q}(q_n-1)^2.                \tag{1}
+   =\sum_{n\in \mathop{\mathrm{supp}}\nolimits Q}(q_n-1)^2.                \tag{1}
 ```
 
 
@@ -40,7 +40,7 @@
 
 
 ```math
-b_{e_0}+\sum_{0<i<e_0}p_i b_{e_0-i}=1-p_{e_0}\in(0,1).
+b_{e_0}+\sum_{0\lt i\lt e_0}p_i b_{e_0-i}=1-p_{e_0}\in(0,1).
 ```
 
 
@@ -72,8 +72,8 @@ $`r_-(n)=\#\{(e,d)\in E\times D:e-d=n\}`$。
 ```math
 \begin{aligned}
  |E-D|-|E+D|
- &=\sum_n\left(\binom{r_-(n)}3-\binom{r_-(n)}4\right)\\
- &\quad-\sum_n\left(\binom{r_+(n)}3-\binom{r_+(n)}4\right).
+ &=\sum_n\left(\binom{r_-(n)}3-\binom{r_-(n)}4\right)
+ \\ &\quad-\sum_n\left(\binom{r_+(n)}3-\binom{r_+(n)}4\right).
 \end{aligned}
 ```
 

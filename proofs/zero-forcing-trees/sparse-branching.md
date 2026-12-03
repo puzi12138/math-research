@@ -6,10 +6,10 @@ In a finite graph, an initial set of blue vertices is a *zero forcing set* if re
 
 **Theorem.** Let $(T_m)$ be a sequence of caterpillar trees. Let $M_m$ be the number of degree-two vertices of $T_m$ and $b_m$ the number of vertices of degree at least three. If
 
-$$
+```math
 M_m\longrightarrow\infty,
 \qquad b_m=o\!\left(\frac{\sqrt{M_m}}{\log M_m}\right),
-$$
+```
 
 then $(z_k(T_m))_k$ is weakly unimodal for all sufficiently large $m$. The numbers of leaves attached to the branching vertices are unrestricted.
 
@@ -34,9 +34,9 @@ $$
 
 Call $S\subseteq V(H)$ **eligible** if it is a zero forcing set of $G$ when all $N$ new vertices are also initially blue. At least $V(H)$ is eligible. Let
 
-$$
+```math
 r=\min\{|S|:S\text{ is eligible}\},\qquad w=s-r.
-$$
+```
 
 **Lemma.** If
 
@@ -49,18 +49,18 @@ then $(z_k(G))_k$ is weakly unimodal.
 
 **Proof.** Let $I$ be a set of initially blue new vertices. If $S\cup I$ forces all of $G$, then $S$ is eligible, because adding initial blue vertices preserves zero forcing. For an eligible $S$, write $F_S(x)$ for the polynomial counting its successful choices of $I$ by $|I|$. Define
 
-$$
+```math
 Z(x)=\sum_{\substack{S\subseteq V(H)\\S\text{ eligible}}}
 x^{|S|-r}F_S(x),\qquad
 P(x)=\sum_{\substack{S\subseteq V(H)\\S\text{ eligible}}}
 x^{|S|-r}(1+x)^N.
-$$
+```
 
 The ordinary zero forcing polynomial of $G$ is $x^rZ(x)$. Put $E=P-Z$. Its coefficients are nonnegative.
 
 If each new path contains two adjacent initially blue internal vertices, those vertices can force outwards along the path until all its internal vertices are blue. This can be done independently on each path. Hence, for any eligible $S$, a failed choice of $I$ must leave at least one new path without adjacent blue internal vertices.
 
-Fix an internal cardinality $t\ge N/3$ and select each new vertex independently with probability $p=t/N$. Conditional on choosing exactly $t$ vertices, the choice is uniform. Since $t$ is a mode of $\operatorname{Bin}(N,t/N)$, the conditioning event has probability at least $1/(N+1)$. On each path, the probability that none of its $h$ disjoint adjacent pairs is entirely blue is at most $(8/9)^h$. The union bound and conditioning therefore give a failure proportion at most
+Fix an internal cardinality $t\ge N/3$ and select each new vertex independently with probability $p=t/N$. Conditional on choosing exactly $t$ vertices, the choice is uniform. Since $t$ is a mode of $`\mathop{\mathrm{Bin}}\nolimits(N,t/N)`$, the conditioning event has probability at least $1/(N+1)$. On each path, the probability that none of its $h$ disjoint adjacent pairs is entirely blue is at most $(8/9)^h$. The union bound and conditioning therefore give a failure proportion at most
 
 $$
 \varepsilon=d(N+1)(8/9)^h
@@ -177,10 +177,10 @@ $$
 
 The function $[48\log_2(2M)+6]/\sqrt M$ is decreasing for $M\ge2^{30}$. Indeed, the sign of its derivative is the sign of $48/\ln2-24\log_2(2M)-3$, which is negative throughout that range. Since $M_0\ge2^{30}$, for every $M\ge M_0$ we have
 
-$$
-B<D<\frac{\sqrt M}{16},
+```math
+B\lt D<\frac{\sqrt M}{16},
 \qquad
 M-B>\frac M2>100D^2.
-$$
+```
 
 Thus (8) and hence the claimed explicit bound hold. For integer $M$, the threshold may be rounded up. The bound is sufficient, and no claim of optimality is made. Since $d\log_2(2d)$ increases for $d\ge1$, using $b=b_0$ in (7) gives the stated uniform threshold for all $b\le b_0$.

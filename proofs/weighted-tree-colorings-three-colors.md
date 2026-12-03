@@ -16,7 +16,7 @@ For positive integer weights, each proper coloring specifies one part of a compl
 
 ## 1. Path messages and merging arms
 
-Put $A_{ij}=w_j\mathbf 1_{\{i\ne j\}}$ and $M_\ell=A^\ell\mathbf 1$ for $\ell\ge0$, where $\mathbf 1$ is the vector of ones. With starting color $i$, an $\ell$-edge path contributes $M_\ell(i)$ after omitting the weight of the starting vertex. All these entries are positive. The kernel $A$ satisfies detailed balance, which extends to all its powers.
+Put $`A_{ij}=w_j\mathbf 1_{\{i\ne j\}}`$ and $M_\ell=A^\ell\mathbf 1$ for $\ell\ge0$, where $\mathbf 1$ is the vector of ones. With starting color $i$, an $\ell$-edge path contributes $M_\ell(i)$ after omitting the weight of the starting vertex. All these entries are positive. The kernel $A$ satisfies detailed balance, which extends to all its powers.
 
 $$
 \langle X,Y\rangle_w=\sum_i w_i X(i)Y(i),\qquad
@@ -65,7 +65,7 @@ Consider now a tree with exactly two branching vertices $u,v$, which are joined 
 
 ## 2. Reducing each path length to one or two
 
-It remains to prove strictness for unequal weights with an odd connector. Fix unequal positive weights and suppose a nonpath tree in the theorem satisfies $Z_T\le Z_{P_n}$. Among such trees take one with the smallest $n$, then with the smallest $D(T)=\sum_{v\in V(T)}\max\{\deg_T(v)-2,0\}$. There are finitely many tree shapes of each order. Section 1 shows that the chosen tree must have exactly two branching vertices.
+It remains to prove strictness for unequal weights with an odd connector. Fix unequal positive weights and suppose a nonpath tree in the theorem satisfies $Z_T\le Z_{P_n}$. Among such trees take one with the smallest $n$, then with the smallest $`D(T)=\sum_{v\in V(T)}\max\{\deg_T(v)-2,0\}`$. There are finitely many tree shapes of each order. Section 1 shows that the chosen tree must have exactly two branching vertices.
 
 Write $e_2=\sum_{i<j}w_iw_j$ and $e_3=w_1w_2w_3$. Expanding the determinant gives $\det(\lambda I-A)=\lambda^3-e_2\lambda-2e_3$. By Cayley–Hamilton,
 
@@ -108,12 +108,12 @@ $$
 
 The first inequality follows from $e_2>xz$. Put $g=M_2^k$, so $g(i)=r^k g(j)$. By (5), $y<xr^2$, and $r^{k-2}\le1$ since $0<r<1$ and $k\ge2$. Comparing the two terms in $Ag$ gives
 
-$$
+```math
 r^{k-2}(Ag)(i)
 =r^{k-2}\bigl(y g(j)+z g(h)\bigr)
-<x g(i)+z g(h)=(Ag)(j).
+\lt x g(i)+z g(h)=(Ag)(j).
 \tag{6}
-$$
+```
 
 Multiplying by $r^{m-k}$ gives $J(i)/J(j)<r^{m-k}\le1$. The strict inequality in (6) also covers $m=k=2$. At tied weights the entries agree by color symmetry. The arm merge therefore strictly decreases the total weight by (1).
 

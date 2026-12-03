@@ -34,11 +34,11 @@ For necessity, the contribution of each of the digits 1 through 9 to this weight
 
 These products are distinct by unique prime factorization. Grouping by $j=\lfloor b/2\rfloor+c+d$, the number of triples that sum to $j$ is $\binom{j+2}{2}$. For $j<L$, even and odd $b$ together give $(3(L-j)+1)+(3(L-j)-1)=6(L-j)$ choices for $a$. At $j=L$, only even $b$ contributes, with one choice of $a$. The count is therefore
 
-$$
+```math
 \binom{L+2}{2}+6\sum_{j=0}^{L-1}(L-j)\binom{j+2}{2}
 =\binom{L+2}{2}+6\binom{L+3}{4}
 =\binom{L+2}{2}^{\!2}.
-$$
+```
 
 The binomial sum reduces to $\binom{L+3}{4}$ by writing $L-j$ as a sum of ones and taking two successive binomial sums. Thus the search starts with $O((\log M)^4)$ product states even though the largest starting integer can have $O(\log M)$ digits.
 
@@ -70,6 +70,6 @@ The verifier adds edges in increasing order of multiplier. Upon adding $u\to v$,
 | 32–33 | 9,483,264 |
 | 34–50 | 78,962,688 |
 
-At cap 34, the maximum jumps from 9,483,264 to 78,962,688. The new maximum is a fixed point because $34\,P(78{,}962{,}688)=78{,}962{,}688$.
+At cap 34, the maximum jumps from 9,483,264 to 78,962,688. The new maximum is a fixed point because $`34\,P(78{,}962{,}688)=78{,}962{,}688`$.
 
 From the repository root, run `python code/verify_digit_product_cycles.py` to reproduce the three answers from Friedman's table. Run `python code/verify_digit_product_cycles.py 50` for all caps through 50. Both commands print a witness multiplier sequence for each cap. [Verification script](../code/verify_digit_product_cycles.py)

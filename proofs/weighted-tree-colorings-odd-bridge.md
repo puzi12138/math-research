@@ -16,7 +16,7 @@ For positive integer weights, $Z_T(w)$ counts homomorphisms to the complete mult
 
 ## 1. Weighted path sums
 
-Write $A_{ij}=w_j\mathbf 1_{\{i\ne j\}}$ and $M_\ell=A^\ell\mathbf 1$ for $\ell\ge0$, where $\mathbf 1$ is the vector of ones. Then $M_\ell(i)$ sums the weights of proper colorings of an $\ell$-edge path starting in color $i$, with the weight of the starting vertex omitted. The entries of $M_\ell$ are positive. Detailed balance makes $A$ and all its powers self-adjoint in the weighted inner product
+Write $`A_{ij}=w_j\mathbf 1_{\{i\ne j\}}`$ and $M_\ell=A^\ell\mathbf 1$ for $\ell\ge0$, where $\mathbf 1$ is the vector of ones. Then $M_\ell(i)$ sums the weights of proper colorings of an $\ell$-edge path starting in color $i$, with the weight of the starting vertex omitted. The entries of $M_\ell$ are positive. Detailed balance makes $A$ and all its powers self-adjoint in the weighted inner product
 
 $$
 \langle f,g\rangle_w=\sum_i w_i f(i)g(i),\qquad
@@ -25,7 +25,7 @@ $$
 
 Every entry of $A^2$ is positive. For distinct endpoints a two-step transition can use a third color, and for equal endpoints it can use any different color. Multiplication on the right by $A$ keeps a positive matrix positive because each column of $A$ contains a positive entry. Thus $(A^\ell)_{ij}>0$ for distinct $i,j$ and every $\ell\ge1$.
 
-Fix colors $i,j$ with $x=w_i>y=w_j$, and set $K_\ell=(A^{\ell+1})_{ij}/y$ for $\ell\ge0$. The decomposition $A=\mathbf 1w^{\mathsf T}-\operatorname{diag}(w)$ and detailed balance give two expressions for the same entry of $A^\ell A$ and $AA^\ell$.
+Fix colors $i,j$ with $x=w_i>y=w_j$, and set $K_\ell=(A^{\ell+1})_{ij}/y$ for $\ell\ge0$. The decomposition $`A=\mathbf 1w^{\mathsf T}-\mathop{\mathrm{diag}}\nolimits(w)`$ and detailed balance give two expressions for the same entry of $A^\ell A$ and $AA^\ell$.
 
 $$
 (A^{\ell+1})_{ij}
@@ -104,14 +104,14 @@ $$
 
 For any vector $J$, use $M_a=A^a\mathbf 1$ and $M_{a+b}=A^aM_b$ to expand the difference between the two arm configurations. Interchanging $i,j$ and averaging by detailed balance gives the Dirichlet identity
 
-$$
+```math
 \begin{aligned}
 \langle F-P,J\rangle_w
-&=\sum_{i,j}w_i(A^a)_{ij}\,J(i)\bigl(M_b(i)-M_b(j)\bigr)\\
-&=\frac12\sum_{i,j}w_i(A^a)_{ij}
+&=\sum_{i,j}w_i(A^a)_{ij}\,J(i)\bigl(M_b(i)-M_b(j)\bigr)
+\\ &=\frac12\sum_{i,j}w_i(A^a)_{ij}
       \bigl(J(i)-J(j)\bigr)\bigl(M_b(i)-M_b(j)\bigr).
 \end{aligned}
 \tag{5}
-$$
+```
 
 Take $J=A^d(G+Q)$ and apply the same identity at the other end with $J=A^d(F+P)$ and arm lengths $c,e$. By (1)–(3), both differences in each summand of (5) have the same sign. For any pair with unequal weights, both differences are nonzero and the off-diagonal matrix entry is positive. Thus (4) is nonnegative and is strictly positive whenever the weights are unequal. If all weights equal $s$, every tree on $n$ vertices has $q(q-1)^{n-1}$ proper colorings, each of weight $s^n$, giving equality.

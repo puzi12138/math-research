@@ -75,8 +75,8 @@ Both expressions are nonnegative. The even case gives equality when both disting
 
 ```math
 \begin{aligned}
-K&=(1+2y)A+\ell yG+(2\ell+t)y^2G,\\
-P&=(1+y)^{s+1}(1+2y)^{t-1}K .
+K&=(1+2y)A+\ell yG+(2\ell+t)y^2G,
+\\ P&=(1+y)^{s+1}(1+2y)^{t-1}K .
 \end{aligned}
 ```
 
@@ -101,9 +101,9 @@ The exact correction is
 ```math
 P-Q=
 \begin{cases}
-y^{D-1}\big[(s+1)+t y\big],&\ell=0,\\
-y^D,&\ell=1,\\
-0,&\ell\ge2.
+y^{D-1}\big[(s+1)+t y\big],&\ell=0,
+\\ y^D,&\ell=1,
+\\ 0,&\ell\ge2.
 \end{cases}
 ```
 

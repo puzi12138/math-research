@@ -14,7 +14,7 @@ R_\sigma(x)=\frac{P_\sigma^*(x)}{P_\sigma(x)}.
 
 
 ```math
-L_\sigma=\sum_{j\in\mathbb Z}|\operatorname{Im}r_{\sigma,j}|.
+L_\sigma=\sum_{j\in\mathbb Z}|\mathop{\mathrm{Im}}\nolimits r_{\sigma,j}|.
 ```
 
 
@@ -28,7 +28,7 @@ L_\sigma=\sum_{j\in\mathbb Z}|\operatorname{Im}r_{\sigma,j}|.
 ```math
 \sum_n q_n^2=\sum_n c_n^2=\sum_n c_n=\sum_n q_n,
 \qquad
-\sum_n\operatorname{Tr}_{K/\mathbb Q}(q_n^2-q_n)=0 .
+\sum_n\mathop{\mathrm{Tr}}\nolimits_{K/\mathbb Q}(q_n^2-q_n)=0 .
 ```
 
 
@@ -45,10 +45,10 @@ L_\sigma=\sum_{j\in\mathbb Z}|\operatorname{Im}r_{\sigma,j}|.
 
 
 ```math
-\operatorname{Tr}_{K/\mathbb Q}(q^2-q)
+\mathop{\mathrm{Tr}}\nolimits_{K/\mathbb Q}(q^2-q)
 =\frac{\sum_\sigma|\sigma(q)|^2+\sum_\sigma|\sigma(q-1)|^2-d}{2}
- -2\sum_\sigma(\operatorname{Im}\sigma(q))^2
->\frac d2-2\sum_\sigma(\operatorname{Im}\sigma(q))^2.
+ -2\sum_\sigma(\mathop{\mathrm{Im}}\nolimits\sigma(q))^2
+>\frac d2-2\sum_\sigma(\mathop{\mathrm{Im}}\nolimits\sigma(q))^2.
 ```
 
 
@@ -56,21 +56,21 @@ L_\sigma=\sum_{j\in\mathbb Z}|\operatorname{Im}r_{\sigma,j}|.
 
 
 ```math
-\operatorname{Im}\sigma(q_n)=\sum_j(\operatorname{Im}r_{\sigma,j})c_{n-j},
+\mathop{\mathrm{Im}}\nolimits\sigma(q_n)=\sum_j(\mathop{\mathrm{Im}}\nolimits r_{\sigma,j})c_{n-j},
 \qquad
-|\operatorname{Im}\sigma(q_n)|\le\frac{L_\sigma}{2}.
+|\mathop{\mathrm{Im}}\nolimits\sigma(q_n)|\le\frac{L_\sigma}{2}.
 ```
 
 
-最后一个界来自二元系数只选取部分项，而全序列正部与负部的绝对和均为 $`L_\sigma/2`$。实嵌入的虚部为零。因此若 $`\sum_{\sigma\ \mathrm{非实}}L_\sigma^2\le d`$，对每个 $`q_n\notin\{0,1\}`$ 都有 $`\operatorname{Tr}(q_n^2-q_n)>0`$，与总迹为零矛盾。特别地，若非二元系数有 $`f>0`$ 个，则任何实现都必须满足
+最后一个界来自二元系数只选取部分项，而全序列正部与负部的绝对和均为 $`L_\sigma/2`$。实嵌入的虚部为零。因此若 $`\sum_{\sigma\ \mathrm{非实}}L_\sigma^2\le d`$，对每个 $`q_n\notin\{0,1\}`$ 都有 $`\mathop{\mathrm{Tr}}\nolimits(q_n^2-q_n)>0`$，与总迹为零矛盾。特别地，若非二元系数有 $`f>0`$ 个，则任何实现都必须满足
 
 
 ```math
-\sum_{\sigma,n}(\operatorname{Im}\sigma(q_n))^2>\frac{df}{4}.
+\sum_{\sigma,n}(\mathop{\mathrm{Im}}\nolimits\sigma(q_n))^2>\frac{df}{4}.
 ```
 
 
-于是 $`Q`$ 也是二元多项式。对 $`PB`$ 与 $`P^*B`$ 而言，第 $`w`$ 次项均已由最高次项乘 $`b_0=1`$ 填满。因此对 $`\operatorname{supp}P\cup\operatorname{supp}P^*`$ 中的每个正指数 $`j\le w`$，都有 $`b_j=0`$。若 $`P`$ 有分数系数，设第一个为 $`p_j`$。在 $`PB=C`$ 中，低于 $`j`$ 次的递推给出所有 $`b_i`$ 为整数。第 $`j`$ 次因 $`b_j=0`$ 而等于 $`p_j`$ 加上一个整数，矛盾。故 $`P`$ 二元，再按次递推得 $`B`$ 二元。
+于是 $`Q`$ 也是二元多项式。对 $`PB`$ 与 $`P^*B`$ 而言，第 $`w`$ 次项均已由最高次项乘 $`b_0=1`$ 填满。因此对 $`\mathop{\mathrm{supp}}\nolimits P\cup\mathop{\mathrm{supp}}\nolimits P^*`$ 中的每个正指数 $`j\le w`$，都有 $`b_j=0`$。若 $`P`$ 有分数系数，设第一个为 $`p_j`$。在 $`PB=C`$ 中，低于 $`j`$ 次的递推给出所有 $`b_i`$ 为整数。第 $`j`$ 次因 $`b_j=0`$ 而等于 $`p_j`$ 加上一个整数，矛盾。故 $`P`$ 二元，再按次递推得 $`B`$ 二元。
 
 ## 一个非全实三次数域上的四点无限族
 
@@ -121,7 +121,7 @@ L_\sigma\le\frac{2m}{|A|-m}<1 .
 
 这些支撑本原，因为 $`\gcd(u,v)=\gcd(h+1,2h+1)=1`$。反射后两个内点的最大公因数也为 $`1`$，因为它们相差 $`h`$ 且都同余于 $`-1\bmod h`$。两个方向上最小正内点均大于 $`h`$，而两个正内点同余于 $`1\bmod h`$ 或同余于 $`-1\bmod h`$。若端点 $`mh`$ 有内点的非负整数组合表示，组合中内点总数须是 $`h`$ 的正倍数，同时小于 $`m<h`$，矛盾。因此两个方向都通过端点半群必要条件。两内点均非端点中点，支撑也非对称。另有 $`\gcd(v,w)\le m`$ 与 $`\gcd(w,w-u)\le m`$，因为 $`u,v`$ 各与 $`h`$ 互素。
 
-每个嵌入下，两个内权像相等且非零，所以每项模长严格小于其余三项模长之和。物理多项式对正实 $`x`$ 严格为正。非实嵌入的虚部是 $`(\operatorname{Im} A)x^u(1+x^h)`$，在正实 $`x`$ 上不为零。所有嵌入下正序和倒序多项式的非常数项指数至少为 $`h`$，其模长在 $`|x|\le1/2`$ 上的总和至多为
+每个嵌入下，两个内权像相等且非零，所以每项模长严格小于其余三项模长之和。物理多项式对正实 $`x`$ 严格为正。非实嵌入的虚部是 $`(\mathop{\mathrm{Im}}\nolimits A)x^u(1+x^h)`$，在正实 $`x`$ 上不为零。所有嵌入下正序和倒序多项式的非常数项指数至少为 $`h`$，其模长在 $`|x|\le1/2`$ 上的总和至多为
 
 
 ```math

@@ -22,13 +22,13 @@ The proof represents the complements of successful blue sets as common independe
 
 Fix an initial white set $W$. Let $L_v$ be the leaves attached to $v$. If two leaves in one $L_v$ are white, the blue set cannot force both of them, since $v$ is their only neighbor and cannot force either while the other remains white. Assume henceforth that every $L_v$ contains at most one white leaf, and define
 
-$$
+```math
 \begin{aligned}
 D&=\{v\in W:a_v=0\}\cup
-\{v\in W:a_v=1,\ L_v\subseteq W\},\\
-E&=\{v\in V(H):L_v\cap W=\varnothing\}.
+\{v\in W:a_v=1,\ L_v\subseteq W\},
+\\ E&=\{v\in V(H):L_v\cap W=\varnothing\}.
 \end{aligned}
-$$
+```
 
 Thus $D\cap E$ is exactly the set of initially white zero-leaf vertices. Use separate target and source copies of the vertices. Put a bipartite edge from target $d\in D$ to source $e\in E$ exactly when $d,e$ are adjacent in $H$.
 
@@ -44,7 +44,7 @@ Each source copy has its matching edge. A forest on these $2d$ copies has at mos
 
 ## Two transversal matroids
 
-Bipartition the skeleton as $H_0\sqcup H_1$. For each $p\in\{0,1\}$ construct a bipartite graph whose left ground set is $V(T)$ and whose right side consists of capacity-one slots. A subset of $V(T)$ is independent in $M_p$ if it can be matched injectively to these slots. Such a system is a transversal matroid.
+Bipartition the skeleton as $H_0\sqcup H_1$. For each $`p\in\{0,1\}`$ construct a bipartite graph whose left ground set is $V(T)$ and whose right side consists of capacity-one slots. A subset of $V(T)$ is independent in $M_p$ if it can be matched injectively to these slots. Such a system is a transversal matroid.
 
 For every $j\in H_{1-p}$ create a source slot $h_j$. All other slots mentioned below are distinct private slots. The available slots are as follows.
 

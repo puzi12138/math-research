@@ -283,7 +283,7 @@ $`C_2\log(2R)`$。引理 2 使选定坐标在子段中为零，矛盾。
 
 ```math
 \left\|O\sum_i\lambda_i^j a_i\right\|\le \delta=C_7 Q R^{-1/4}
- \qquad (0\le j<Q,\ c_{n_0+j}=0).
+ \qquad (0\le j\lt Q,\ c_{n_0+j}=0).
 ```
 
 选择模 $`D`$ 的一个余数 $`b\in\{0,\ldots,D-1\}`$ 含有至少 $`N/(2H)`$ 个缺项。
@@ -292,7 +292,7 @@ $`C_2\log(2R)`$。引理 2 使选定坐标在子段中为零，矛盾。
 ```math
 F(\ell)=\sum_g U_g\alpha_g^\ell,\qquad
  \alpha_g=\lambda_i^D\ (i\in g),\qquad
- U_g=O\sum_{i\in g}\lambda_i^b a_i,\qquad 0\le\ell<N ,
+ U_g=O\sum_{i\in g}\lambda_i^b a_i,\qquad 0\le\ell\lt N ,
 ```
 
 其中 $`g`$ 遍历比值类。相异组的 $`\alpha_g`$ 之比为无限阶。

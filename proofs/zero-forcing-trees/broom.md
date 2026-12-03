@@ -48,9 +48,9 @@ $$
 
 Thus $r_{j+1}\le r_j$ for every $j\ge m$. The coefficient of degree $j$ in the bracket in (1) is
 
-$$
+```math
 \binom qj+(a+b)\binom q{j-1}+ab\,r_{j-2}.
-$$
+```
 
 Each of these three terms is nonincreasing as $j$ increases from $m+2$. The bracket's unimodal prefix and nonincreasing tail meet at that degree, so its whole coefficient sequence is unimodal.
 

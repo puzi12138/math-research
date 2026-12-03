@@ -58,11 +58,11 @@ Conversely, take the selected spine vertices and all their leaves. For every uns
 
 We count colorings for which (2) has no nonzero solution. While reading letters from left to right, retain the set of all still possible triples
 
-$$
-(p,q,z)=\bigl(s_{i-1},s_i,\max_{j<i}s_j\bigr).
-$$
+```math
+(p,q,z)=\bigl(s_{i-1},s_i,\max_{j\lt i}s_j\bigr).
+```
 
-Initially this set is $\{(0,0,0),(0,1,0)\}$. For the letter $(e_i,d_i)$, try $r=s_{i+1}\in\{0,1\}$. A triple $(p,q,z)$ gives the new triple $(q,r,\max(z,q))$ exactly when
+Initially this set is $`\{(0,0,0),(0,1,0)\}`$. For the letter $(e_i,d_i)$, try $`r=s_{i+1}\in\{0,1\}`$. A triple $(p,q,z)$ gives the new triple $(q,r,\max(z,q))$ exactly when
 
 $$
 q\le e_i,\qquad q=1\ \text{or}\ d_i=1\ \text{or}\ p=r. \tag{3}
@@ -72,21 +72,21 @@ If $(0,0,1)$ occurs, there is already a nonempty admissible fort projection that
 
 For a compact verification, set
 
-$$
+```math
 O=(0,0,0),\quad P=(0,1,0),\quad Q=(0,1,1),\quad
 J=\{(1,0,1),(1,1,1)\}.
-$$
+```
 
-Starting from $\{O,P\}$, (3) gives precisely the six surviving states in the following table. The symbol $\times$ means that $(0,0,1)$ occurs and the coloring is discarded. The table explicitly records all 24 transitions.
+Starting from $`\{O,P\}`$, (3) gives precisely the six surviving states in the following table. The symbol $\times$ means that $(0,0,1)$ occurs and the coloring is discarded. The table explicitly records all 24 transitions.
 
 | State | $A$ | $B$ | $C$ | $D$ |
 | --- | --- | --- | --- | --- |
-| $U_1=\{O,P\}$ | $V$ | $W_1$ | $U_1$ | $W_2$ |
-| $U_2=\{O,Q\}$ | $V$ | $W_1$ | $U_1$ | $W_2$ |
-| $V=\{O\}$ | $V$ | $V$ | $U_1$ | $U_1$ |
-| $W_1=\{O\}\cup J$ | $U_2$ | $W_3$ | $\times$ | $\times$ |
-| $W_2=\{O,P\}\cup J$ | $U_2$ | $W_3$ | $\times$ | $\times$ |
-| $W_3=\{O,Q\}\cup J$ | $U_2$ | $W_3$ | $\times$ | $\times$ |
+| $`U_1=\{O,P\}`$ | $V$ | $W_1$ | $U_1$ | $W_2$ |
+| $`U_2=\{O,Q\}`$ | $V$ | $W_1$ | $U_1$ | $W_2$ |
+| $`V=\{O\}`$ | $V$ | $V$ | $U_1$ | $U_1$ |
+| $`W_1=\{O\}\cup J`$ | $U_2$ | $W_3$ | $\times$ | $\times$ |
+| $`W_2=\{O,P\}\cup J`$ | $U_2$ | $W_3$ | $\times$ | $\times$ |
+| $`W_3=\{O,Q\}\cup J`$ | $U_2$ | $W_3$ | $\times$ | $\times$ |
 
 The two $U$ states have the same transition classes, as do the three $W$ states. At the right boundary $s_{m+1}=0$, the $U$ and $V$ states contain no nonzero solution of (2), whereas every $W$ state contains $(1,0,1)$ and thus has one. Grouping the table into $U,V,W$ and multiplying each transition by its local polynomial gives (1). The accepted total is $U+V$. $\square$
 
@@ -117,16 +117,16 @@ Suppose a white fort meets an interval. Starting at its first selected vertex an
 
 Conversely, two marks in one open component produce a fort. Select their white leaves and all white interval vertices between the two marks. An intervening blue interval vertex has two selected spine neighbors. Each multi-leaf vertex strictly between the marks has two selected spine neighbors, while the two marked endpoints each have one selected spine neighbor and their selected leaf. Every vertex outside this set therefore has zero or at least two neighbors in it.
 
-The number of open interval colorings with $j$ white vertices is $\binom{j-1}{q-j}$, because the blue vertices must occupy distinct gaps between consecutive white vertices. Thus, if $J$ is a set of open intervals and $\operatorname{comp}([s],J)$ is the set of components of the corresponding subgraph of the path on $[s]$, then
+The number of open interval colorings with $j$ white vertices is $\binom{j-1}{q-j}$, because the blue vertices must occupy distinct gaps between consecutive white vertices. Thus, if $J$ is a set of open intervals and $`\mathop{\mathrm{comp}}\nolimits([s],J)`$ is the set of components of the corresponding subgraph of the path on $[s]$, then
 
-$$
+```math
 Q_T(y)=(1+y)^s
 \sum_{J\subseteq[s-1]}
 \left(\prod_{i\in J}H_{q_i}(y)\right)
 \left(\prod_{i\notin J}R_{q_i}(y)\right)
-\prod_{C\in\operatorname{comp}([s],J)}
+\prod_{C\in\mathop{\mathrm{comp}}\nolimits([s],J)}
 \left(1+y\sum_{i\in C}a_i\right). \tag{5}
-$$
+```
 
 The factor $(1+y)^s$ chooses the initial colors of the multi-leaf vertices. Formula (5) holds for arbitrary nonnegative gap lengths, independently of the short-gap assumption.
 

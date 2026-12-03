@@ -2,7 +2,7 @@
 
 **English** · [简体中文](four-point-reflected-support.zh-CN.md) · [Totally real theorem](four-point-totally-real-reflection.md)
 
-Let $`P,B\in\mathbb R[x]`$ be finite polynomials with nonnegative coefficients and constant terms $`1`$. Suppose $`C=PB`$ has coefficients in $`\{0,1\}`$. Let $`E=\operatorname{supp}P`$, $`D=\operatorname{supp}B`$, $`w=\deg P`$, and $`P^*(x)=x^wP(1/x)`$. The leading coefficients of both factors are $`1`$. Indeed, each coefficient is at most $`1`$ by comparison with $`C`$, and the two leading coefficients multiply to $`1`$.
+Let $`P,B\in\mathbb R[x]`$ be finite polynomials with nonnegative coefficients and constant terms $`1`$. Suppose $`C=PB`$ has coefficients in $`\{0,1\}`$. Let $`E=\mathop{\mathrm{supp}}\nolimits P`$, $`D=\mathop{\mathrm{supp}}\nolimits B`$, $`w=\deg P`$, and $`P^*(x)=x^wP(1/x)`$. The leading coefficients of both factors are $`1`$. Indeed, each coefficient is at most $`1`$ by comparison with $`C`$, and the two leading coefficients multiply to $`1`$.
 
 ## Difference and sum sets
 
@@ -16,7 +16,7 @@ Let $`P,B\in\mathbb R[x]`$ be finite polynomials with nonnegative coefficients a
 
 Equality holds exactly when both factors are binary. This applies to any two finite supports.
 
-Write $`Q=P^*B`$, $`m=C(1)`$, and $`q_n=[x^n]Q`$. Nonnegativity gives $`\operatorname{supp}C=E+D`$ and $`\operatorname{supp}Q=w-E+D`$, so their sizes are $`m`$ and $`|E-D|`$. On the unit circle, the real coefficients of $`P`$ imply $`|P^*(z)|=|P(z)|`$. Parseval therefore yields
+Write $`Q=P^*B`$, $`m=C(1)`$, and $`q_n=[x^n]Q`$. Nonnegativity gives $`\mathop{\mathrm{supp}}\nolimits C=E+D`$ and $`\mathop{\mathrm{supp}}\nolimits Q=w-E+D`$, so their sizes are $`m`$ and $`|E-D|`$. On the unit circle, the real coefficients of $`P`$ imply $`|P^*(z)|=|P(z)|`$. Parseval therefore yields
 
 
 ```math
@@ -30,7 +30,7 @@ It follows that
 
 ```math
 |E-D|-|E+D|
-   =\sum_{n\in \operatorname{supp}Q}(q_n-1)^2.                 \tag{1}
+   =\sum_{n\in \mathop{\mathrm{supp}}\nolimits Q}(q_n-1)^2.                 \tag{1}
 ```
 
 
@@ -40,7 +40,7 @@ If $`P`$ has a fractional coefficient, let $`e_0`$ be its first such exponent. T
 
 
 ```math
-b_{e_0}+\sum_{0<i<e_0}p_i b_{e_0-i}=1-p_{e_0}\in(0,1).
+b_{e_0}+\sum_{0\lt i\lt e_0}p_i b_{e_0-i}=1-p_{e_0}\in(0,1).
 ```
 
 
@@ -69,8 +69,8 @@ Let $`|E|=4`$, $`r_+(n)=\#\{(e,d)\in E\times D:e+d=n\}`$, and $`r_-(n)=\#\{(e,d)
 ```math
 \begin{aligned}
  |E-D|-|E+D|
- &=\sum_n\left(\binom{r_-(n)}3-\binom{r_-(n)}4\right)\\
- &\quad-\sum_n\left(\binom{r_+(n)}3-\binom{r_+(n)}4\right).
+ &=\sum_n\left(\binom{r_-(n)}3-\binom{r_-(n)}4\right)
+ \\ &\quad-\sum_n\left(\binom{r_+(n)}3-\binom{r_+(n)}4\right).
 \end{aligned}
 ```
 

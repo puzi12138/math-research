@@ -2,7 +2,7 @@
 
 **English** · [简体中文](four-point-overlap-propagation.zh-CN.md) · [Extremum lemma](four-point-extremal-triple.md)
 
-Let $`E=\{0,u,v,w\}`$ have unit endpoint weights and distinct interior weights in $`(0,1]`$. Suppose $`B`$ is finite and nonnegative with $`B(0)=1`$ and $`PB=C`$ binary. Write $`S=\operatorname{supp}B`$. Assume there exists a real embedding under which all weights $`a_e=\sigma(p_e)`$ are positive and the largest $`U=a_d`$ exceeds one. The maximum is unique. Totally positive algebraic integer interior weights suffice for this hypothesis by the [extremum lemma](four-point-extremal-triple.md).
+Let $`E=\{0,u,v,w\}`$ have unit endpoint weights and distinct interior weights in $`(0,1]`$. Suppose $`B`$ is finite and nonnegative with $`B(0)=1`$ and $`PB=C`$ binary. Write $`S=\mathop{\mathrm{supp}}\nolimits B`$. Assume there exists a real embedding under which all weights $`a_e=\sigma(p_e)`$ are positive and the largest $`U=a_d`$ exceeds one. The maximum is unique. Totally positive algebraic integer interior weights suffice for this hypothesis by the [extremum lemma](four-point-extremal-triple.md).
 
 Put $`z_j=\sigma(b_j)`$ on $`S`$. Draw an edge of weight $`a_e`$ from $`j`$ to each $`i=j+d-e\in S`$ with $`e\ne d`$. Let $`T_j`$ be the outgoing weight sum. Physical positivity at $`j+d`$ gives $`Uz_j+\sum_{j\to i}a_e z_i=1`$. No subset of the other three weights sums to $`U`$. The empty set and singletons are excluded by strict maximality. A larger subset contains an endpoint, so its physical sum exceeds one while $`p_d\le1`$.
 

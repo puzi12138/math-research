@@ -4,7 +4,7 @@
 
 Let $`q\ge3`$ colors have positive real weights $`w_1,\ldots,w_q`$. Let $`Z_T`$ be the sum over all proper colorings of a tree, with a coloring weighted by the product of its vertex weights. Write $`P_n`$ for the path on $`n`$ vertices.
 
-**Theorem.** Fix the entire palette, including its multiplicities. If a tree satisfies $`Z_T\lt Z_{P_{|T|}}`$, then a tree on at most $`10^{270}`$ vertices satisfies the same strict reverse inequality at these weights. If the weights are unequal and a nonpath satisfies $`Z_T\le Z_{P_{|T|}}`$, then a nonpath on at most $`10^{270}`$ vertices satisfies that nonpositive comparison at these weights. The order bound is independent of the number and multiplicities of the colors. The theorem gives a reduction. The resulting comparisons have not been evaluated.
+**Theorem.** Fix the entire palette, including its multiplicities. If a tree satisfies $`Z_T\lt Z_{P_{|T|}}`$, then a tree on at most $`10^{270}`$ vertices satisfies the same strict reverse inequality at these weights. If the weights are unequal and a nonpath satisfies $`Z_T\le Z_{P_{|T|}}`$, then a nonpath on at most $`10^{270}`$ vertices satisfies that nonpositive comparison at these weights. The order bound is independent of the number and multiplicities of the colors. The theorem gives a reduction. The resulting comparisons have not been evaluated. The [companion proof](weighted-tree-colorings-unrestricted-decision.md) bounds the number of colors needed to test all palettes.
 
 We invoke the previously established [absolute leaf bound and boundary theorems](weighted-tree-colorings-finite-decision.md). Set
 

@@ -50,19 +50,19 @@ The edge identity gives (1).
 
 Put $`T_n=T(n,n)`$ and $`q=\lfloor n/3\rfloor`$. Beregovsky recorded the constructive lower bound $`B_n=2q(2n-3q-2)+5`$ in A331968. The companion diagonal construction attains it for every $`n\ge3`$. In particular $`3B_n=2n^2-4n+15+2\,\mathbf{1}_{n\equiv1\pmod3}`$. For every $`n\ge11`$,
 
-$$
-\frac{2n-19}{3}\ \le\ \frac{2n^2}{3}-T_n\
-\le\ \frac{4n-15-2\,\mathbf{1}_{n\equiv1\pmod3}}3.
-$$
+```math
+\frac{2n-19}{3}\ \le\ \frac{2n^2}{3}-T_n
+\ \le\ \frac{4n-15-2\,\mathbf{1}_{n\equiv1\pmod3}}3.
+```
 
 Thus the loss from $`2n^2/3`$ has strictly linear order. Beluhov established the leading term with an $`O(n)`$ error. Inequality (1) supplies the sign and a linear lower bound for the loss. [OEIS A331968](https://oeis.org/A331968) · [Diagonal construction](grid-snakes-diagonal-family.md) · [Beluhov, Proposition 8.1](https://ecajournal.haifa.ac.il/Volume2023/ECA2023_S2A16.pdf#page=21)
 
 On an odd square a noncollinear snake invariant under reflection in a horizontal or vertical board midline has exactly one cell on that line. The reflection reverses the path and cannot interchange two adjacent cells across this axis. Removing its fixed middle cell leaves equal path arms on opposite sides. Thus $`L\le 1+2T(n,(n-1)/2)`$. For odd $`n\ge23`$ the half-board meets the dimension requirements of (1), giving
 
-$$
+```math
 3L\le 2n^2-5n+42,\qquad
 T_n-L\ge\left\lceil\frac{n-27+2\,\mathbf{1}_{n\equiv1\pmod3}}3\right\rceil. \qquad (3)
-$$
+```
 
 A straight snake has $`L\le n`$ and satisfies this inequality as well. Hence **for every odd $`n\ge29`$** a longest snake has neither horizontal nor vertical reflection symmetry. Every longest snake spans the square, so these board midlines are the only possible horizontal and vertical symmetry axes of its shape. A separate cut-insertion and central-edge contraction argument excludes these axes at every even side length. The argument here permits half-turn and diagonal-reflection symmetry on odd squares. The exact maximum and the two square shape counts at general side length remain open.
 

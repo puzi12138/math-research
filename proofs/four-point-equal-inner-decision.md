@@ -83,7 +83,7 @@ then every $`\|z_n\|`$ has an effective upper bound depending only on the finite
 
 This is positive since the list spans. Use caps $`\|y-g\|<\sqrt{\eta/2}`$ on its unit sphere with rational $`0<\eta<1`$ satisfying $`L\sqrt{2\eta}<\gamma_g/4`$. These caps cover the sphere. Indeed, at an arbitrary unit vector $`y`$ first choose $`\eta`$ with $`L\sqrt{2\eta}<\gamma_y/8`$. In the subspace cut out by the equations $`\langle g,h_j\rangle=0`$ for those $`h_j`$ orthogonal to $`y`$, take an algebraic unit vector arbitrarily near $`y`$. Such vectors are dense by algebraic linear algebra and normalization. For sufficiently close $`g`$ the other inner products stay above $`\gamma_y/2`$, so the cap is eligible and contains $`y`$. By compactness a finite subcover exists. Enumerate algebraic centers and rational $`\eta`$ and test coverage by real quantifier elimination to find one.
 
-Take a record $`R=\|z_N\|=\max_{0\le j\le N}\|z_j\|>0`$, and choose a cap containing $`z_N/R`$. Its center $`g`$ gives $`\operatorname{Re}\langle z_N,g\rangle>(1-\eta/4)R`$. Let $`i`$ start the last consecutive block ending at $`N`$ on which $`\operatorname{Re}\langle z_j,g\rangle>(1-\eta)R`$. Since $`z_0=0`$, $`i\ge1`$. Throughout this block $`\|z_j/R-g\|<\sqrt{2\eta}`$. If $`h_{j(n)}`$ is not orthogonal to $`g`$, then for every step $`i\le n<N`$ of that type
+Take a record $`R=\|z_N\|=\max_{0\le j\le N}\|z_j\|>0`$, and choose a cap containing $`z_N/R`$. Its center $`g`$ gives $`\mathop{\mathrm{Re}}\nolimits\langle z_N,g\rangle>(1-\eta/4)R`$. Let $`i`$ start the last consecutive block ending at $`N`$ on which $`\mathop{\mathrm{Re}}\nolimits\langle z_j,g\rangle>(1-\eta)R`$. Since $`z_0=0`$, $`i\ge1`$. Throughout this block $`\|z_j/R-g\|<\sqrt{2\eta}`$. If $`h_{j(n)}`$ is not orthogonal to $`g`$, then for every step $`i\le n<N`$ of that type
 
 ```math
 |\langle z_n,v_n\rangle|\ge R(\gamma_g-L\sqrt{2\eta})>3R\gamma_g/4 .
@@ -100,7 +100,7 @@ Expand $`1/P_A`$ in partial fractions. All unit-circle poles are simple, and the
 
 ## The finite decision
 
-Choose an integral basis $`\omega_1,\ldots,\omega_m`$ of the number field $`K`$. Each $`b_n`$ is integral, so $`\operatorname{Tr}_{K/\mathbb Q}(b_n\omega_j)`$ is an integer for every $`j`$. The bounds in all embeddings give finite ranges for these integers. Inverting the nonsingular trace matrix enumerates a finite alphabet containing every possible $`b_n`$. Retain values in $`[0,1]`$ in the original real embedding.
+Choose an integral basis $`\omega_1,\ldots,\omega_m`$ of the number field $`K`$. Each $`b_n`$ is integral, so $`\mathop{\mathrm{Tr}}\nolimits_{K/\mathbb Q}(b_n\omega_j)`$ is an integer for every $`j`$. The bounds in all embeddings give finite ranges for these integers. Inverting the nonsingular trace matrix enumerates a finite alphabet containing every possible $`b_n`$. Retain values in $`[0,1]`$ in the original real embedding.
 
 Initialize the last $`w`$ cofactor coefficients with $`b_0=1`$ and zero at all negative indices. Subsequently choose either binary digit $`c_n`$, compute $`b_n`$ by the recurrence, and keep the transition if $`b_n`$ belongs to the alphabet. The accepting state has $`w`$ consecutive zero cofactor coefficients. Every finite solution reaches it. Every path reaching it extends with zeros forever and supplies finite polynomials with exactly the required properties. The graph is finite and all comparisons are exact, proving the theorem.
 

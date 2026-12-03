@@ -48,12 +48,12 @@ Jérôme de Wouters d’Oplinter established the maximum, all equality configura
 
 Encode a column by the sum of the labels $`1,2,4`$ on its occupied top, middle and bottom cells. The complete list of extremal words is
 
-$$
+```math
 7\,5^a\,3\,6\,5^b\,7
 \quad\text{or}\quad
 7\,5^a\,6\,3\,5^b\,7,
 \qquad a,b\ge1,\quad a+b=n-4.
-$$
+```
 
 In the $`m`$ occupied columns let $`f`$ be the number of full columns and $`s`$ the number of singletons. The length is $`2m+f-s`$. An internal full column cannot have a horizontal neighbour at its middle cell. Its top and bottom cells can each have at most one horizontal neighbour, and connectivity requires crossings on each side. Its two neighbours are therefore singleton columns on opposite rows. For a nonempty set $`I`$ of internal full-column indices, the shifted sets $`I-1`$ and $`I+1`$ are distinct and have the same size. Their union contains at least $`|I|+1`$ singleton indices. Then $`f-s\le1`$. If $`I`$ is empty, $`f-s\le2`$. Equality at length $`2n+2`$ forces $`m=n`$, both end columns full and every interior column of size two. The two columns next to full ends are $`5`$.
 

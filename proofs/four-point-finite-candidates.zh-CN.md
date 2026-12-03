@@ -5,7 +5,7 @@
 本文给出一个有效的有限候选超集构造。它处理固定的四点支撑
 
 ```math
-\{0,u,v,w\},\qquad 0<u<v<w,
+\{0,u,v,w\},\qquad 0\lt u\lt v\lt w,
 ```
 
 若有限整数支撑的 $`X,Y`$ 独立，且 $`X+Y`$ 在自己的支撑上均匀，则 $`X`$ 的两个归一化内点权重 $`(s,t)`$ 必须落在一个只依赖 $`(u,v,w)`$ 的有效有限实代数点集中。对称支撑 $`u+v=w`$ 直接给出 $`(s,t)=(1,1)`$。对其余支撑，以下构造容许两个权重同时变化，且不需要 $`Y`$ 的跨度上界。候选点能否由非负有限支撑的余因子实现，仍须另行判定。
@@ -56,7 +56,7 @@ r=qv+\ell w,\qquad q,\ell\ge0,
 把 $`V(x)=(1-x)F(x)`$，并令
 
 ```math
-J_F(S,T)=\operatorname{Res}_x(P_{S,T},V).
+J_F(S,T)=\mathop{\mathrm{Res}}\nolimits_x(P_{S,T},V).
 ```
 
 下面给出共轭参数的显式有界性。实际 $`P_{s,t}`$ 是首一整系数多项式 $`C`$ 的首一因子，它的根是代数整数，故其系数 $`s,t`$ 也是代数整数。递推给出 $`b_n\in\mathbb Z[s,t]`$。于是对 $`\mathbb Q(s,t)`$ 的每个嵌入 $`\sigma`$，共轭因子仍整除同一个 $`C`$。其根 $`z`$ 满足 $`|z|<2`$，因为 $`|z|\ge2`$ 时 $`C`$ 的最高次项的模严格大于所有低次项模之和。由根的初等对称式，取
@@ -80,7 +80,7 @@ R_0=3^w
 否则若超过一半小于 $`R_0^{-1}`$，其余至多为 $`R_0`$，范数绝对值会小于 1。令
 
 ```math
-\delta=(4\cdot6^w)^{-1},\qquad c=1-\delta,qquad s_0=c^{1/w}.
+\delta=(4\cdot6^w)^{-1},\qquad c=1-\delta,\qquad s_0=c^{1/w}.
 ```
 
 对上述嵌入，若 $`P=P_{\sigma(s),\sigma(t)}`$ 的所有根模都至少为 $`s_0`$，则由全部根模之积为 1，每个子集的根模之积都落在 $`[c,c^{-1}]`$ 内。与倒序共轭多项式 $`P^*(x)=x^w\overline{P(1/\bar x)}`$ 比较，每个根乘积 $`z`$ 变为 $`1/\bar z`$。任意对应系数之差的模至多为 $`2^w(c^{-1}-c)<3\delta2^w<3^{-w}`$，但第 $`j_0`$ 项的差至少为 $`R_0^{-1}=3^{-w}`$，矛盾。因此至少一半的嵌入有根模小于 $`s_0`$，并且
@@ -209,7 +209,7 @@ T=-\zeta^{u-v}S-\zeta^{-v}(1+\zeta^w).
 
 ```math
 \widehat P_S=P_{S,T(S)}/D,
-\qquad \widehat J(S)=\operatorname{Res}(\widehat P_S,V).
+\qquad \widehat J(S)=\mathop{\mathrm{Res}}\nolimits(\widehat P_S,V).
 ```
 
 $`D`$ 可以从 $`P`$ 作为 $`S`$ 的一次式的两个系数多项式求首一最大公因式得到。由于常根都是代数整数单位，直线方程给出 $`T(S)\in\mathcal O_K[S]`$。首一除法给出 $`\widehat P_S\in\mathcal O_K[S][x]`$，故对实际代数整数 $`s`$，$`\widehat J(s)`$ 是代数整数。$`\widehat P_S`$ 没有常值根，故 $`\widehat J`$ 非零；其次数 $`m=\deg_x\widehat P_S\ge1`$，因为原首一多项式确随 $`S`$ 变化。

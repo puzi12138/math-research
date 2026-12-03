@@ -48,12 +48,12 @@ Jérôme de Wouters d’Oplinter 在 2015 年硕士论文的命题 6.3.1 和图 
 
 将每列所占的上、中、下三格分别赋值 $`1,2,4`$，用其和标记该列。例如，$`5`$ 表示上下两格，$`7`$ 表示全列。全部最长蛇的列序列恰为
 
-$$
+```math
 7\,5^a\,3\,6\,5^b\,7
 \quad\text{或}\quad
 7\,5^a\,6\,3\,5^b\,7,
 \qquad a,b\ge 1,\quad a+b=n-4 .
-$$
+```
 
 这里的 $`5^a`$ 表示连续 $`a`$ 列均标为 $`5`$。三行的最大格数及一个极值构造已见 Blondin Massé 和 Goupil 的定理 2、引理 7。下证直接分类所有取等者。Blondin Massé、Goupil 和 Lapointe 的表 1、2 与 Howroyd 的 A360916 已给出有限个长方形的带位置计数，其中三行数据与此相符。[早期数表](https://lapointemelodie.github.io/gascom2014.pdf#page=9) · [Blondin Massé–Goupil](https://arxiv.org/html/2606.13155v1#S5) · [A360916](https://oeis.org/A360916)
 

@@ -4,7 +4,7 @@
 
 *A finite graph proof for arbitrary drop patterns*
 
-[Integer verifier](../code/verify_midpoint_all.py) · [Independent check of the fixed potential](../code/crosscheck_midpoint_potential.py) · [Independent reconstruction of a potential](../code/verify_midpoint_all_independent.py)
+[Integer verifier](../code/verify_midpoint_all.py) · [Independent check of the fixed potential](../code/crosscheck_midpoint_potential.py) · [Independent reconstruction of a potential](../code/verify_midpoint_all_independent.py) · [Earlier partial midpoint theorem and finite verifier](four-point-midpoint.md)
 
 <a name="thm-main"></a>
 
@@ -24,7 +24,7 @@ Put $g=\gcd(r,m)$, $d=r/g$, and $M=m/g$. Keep the coefficients of $B,C$ whose in
 
 ```math
 C=P_a B,\qquad P_a(x)=1+ax^d+x^M+x^{2M},\qquad
-\gcd(d,M)=1,\quad 0<d<M,\quad B(0)=1.
+\gcd(d,M)=1,\quad 0\lt d\lt M,\quad B(0)=1.
 ```
 
 If $a=1$, coefficient comparison in ascending degree gives integral coefficients for the original $B$ as well. Thus both original factors have coefficients in $`\{0,1\}`$, as required. Assume henceforth that $0<a<1$.
@@ -46,7 +46,7 @@ The polynomial $P_a$ is monic and divides the monic integral polynomial $C$, so 
 1-\lambda\mathcal B\ \subseteq\ \mathcal B+\mathcal B+\mathcal B.
 ```
 
-For an original coefficient equal to zero, this follows from $1=1+0+0$. Taking diameters yields $R\,\operatorname{diam}(\mathcal B)\le3\,\operatorname{diam}(\mathcal B)$. Hence $1<R\le3$.
+For an original coefficient equal to zero, this follows from $1=1+0+0$. Taking diameters yields $`R\,\mathop{\mathrm{diam}}\nolimits(\mathcal B)\le3\,\mathop{\mathrm{diam}}\nolimits(\mathcal B)`$. Hence $1<R\le3$.
 
 <a name="sec-nine-rows"></a>
 
@@ -97,7 +97,7 @@ Apply the embedding $\sigma(a)=\lambda$ to the coefficient array of $B$. In the 
 U(y)=(1-y)^2(H(y)^2-R^2y^2)^2.
 ```
 
-Then $HF_j=pF_{j-1}+C_j-C_{j-1}$. Equivalently, the two-variable multiplier $G=H(y)+\lambda z$, with $z$ denoting a shift of one column, takes the bounded difference array $\mathcal D$ of $B$ to the difference array $`G*\mathcal D`$ of $C$. Its entries have absolute value at most one. By Lemma [1](#lem-fourier), the Fourier coefficient sequence $\widehat K$ of $K=U/G$ belongs to $\ell^1$ and $\|\widehat K\|_1<38R^3$. Since $G$ has finite support as a kernel and $\mathcal D$ is bounded, the convolutions can be associated as
+Then $HF_j=pF_{j-1}+C_j-C_{j-1}$. Equivalently, the two-variable multiplier $G=H(y)+\lambda z$, with $z$ denoting a shift of one column, takes the bounded difference array $\mathcal D$ of $B$ to the difference array $`G*\mathcal D`$ of $C$. Its entries have absolute value at most one. By Lemma [1](#lem-fourier), the Fourier coefficient sequence $\widehat K$ of $K=U/G$ belongs to $\ell^1$ and $`\|\widehat K\|_1<38R^3`$. Since $G$ has finite support as a kernel and $\mathcal D$ is bounded, the convolutions can be associated as
 
 ```math
 U*\mathcal D=(\widehat K*G)*\mathcal D=\widehat K*(G*\mathcal D).
@@ -233,9 +233,9 @@ The search for the table used shorter intervals. To prove the result, the suppli
 
 ```math
 \begin{gathered}
-256,\ 257,\ 258,\ 259,\ 260,\ 261,\ 262,\ 264,\ 266,\ 268,\ 269,\ 270,\ 271,\ 272,\\
-273,\ 274,\ 276,\ 280,\ 284,\ 288,\ 292,\ 296,\ 300,\ 304,\ 312,\ 320,\ 328,\ 336,\\
-344,\ 352,\ 368,\ 384,\ 416,\ 448,\ 480,\ 512,\ 576,\ 640,\ 704,\ 768 .
+256,\ 257,\ 258,\ 259,\ 260,\ 261,\ 262,\ 264,\ 266,\ 268,\ 269,\ 270,\ 271,\ 272,
+\\ 273,\ 274,\ 276,\ 280,\ 284,\ 288,\ 292,\ 296,\ 300,\ 304,\ 312,\ 320,\ 328,\ 336,
+\\ 344,\ 352,\ 368,\ 384,\ 416,\ 448,\ 480,\ 512,\ 576,\ 640,\ 704,\ 768 .
 \end{gathered}
 ```
 
@@ -277,12 +277,12 @@ Let $1\le R=|\lambda|\le3$, $X_0=R^2$, and
 
 ```math
 \begin{aligned}
-H(y)&=1+y+y^2,& Q(y)&=H(y)^2-X_0y^2,\\
-W(y)&=(1-y)^2,& U(y)&=W(y)Q(y)^2 .
+H(y)&=1+y+y^2,& Q(y)&=H(y)^2-X_0y^2,
+\\ W(y)&=(1-y)^2,& U(y)&=W(y)Q(y)^2 .
 \end{aligned}
 ```
 
-On the two-dimensional torus, set $F(y,z)=H(y)+\lambda z$. The quotient $K=U/F$ extends continuously by zero at the zeros of $F$, and $\|\widehat K\|_{\ell^1(\mathbb Z^2)}<38R^3$.
+On the two-dimensional torus, set $F(y,z)=H(y)+\lambda z$. The quotient $K=U/F$ extends continuously by zero at the zeros of $F$, and $`\|\widehat K\|_{\ell^1(\mathbb Z^2)}<38R^3`$.
 
 **Proof.**
 
@@ -292,8 +292,8 @@ At fixed $y$, expand $1/(b+Rz/y)$ by a geometric series. The coefficient of $z^s
 
 ```math
 \begin{aligned}
-g_j(b)&=\frac{(b^2-X_0)^2(-R)^j}{b^{j+1}}\qquad (|b|>R),\\
-g_{-j-1}(b)&=\frac{(b^2-X_0)^2(-b)^j}{R^{j+1}}\qquad (|b|<R).
+g_j(b)&=\frac{(b^2-X_0)^2(-R)^j}{b^{j+1}}\qquad (|b|>R),
+\\ g_{-j-1}(b)&=\frac{(b^2-X_0)^2(-b)^j}{R^{j+1}}\qquad (|b|\lt R).
 \end{aligned}
 ```
 
@@ -374,19 +374,19 @@ Parseval's identity gives the weighted square sum
                    |\partial_\theta(Wg_s)|^2\right\rangle ,
 ```
 
-where $\langle\cdot\rangle$ is the normalized mean in $\theta$. The cross term in $|\partial_\theta(Wg_s)|^2$ equals $\operatorname{Re}(W'\overline W)\partial_\theta(g_s(b)^2)$. Integrating by parts cancels the contribution of $|W'|^2g_s(b)^2$ and gives
+where $\langle\cdot\rangle$ is the normalized mean in $\theta$. The cross term in $|\partial_\theta(Wg_s)|^2$ equals $`\mathop{\mathrm{Re}}\nolimits(W'\overline W)\partial_\theta(g_s(b)^2)`$. Integrating by parts cancels the contribution of $|W'|^2g_s(b)^2$ and gives
 
 ```math
 \left\langle |\partial_\theta(Wg_s)|^2\right\rangle
  =\left\langle |W|^2(b')^2|g_s'(b)|^2
-          -\operatorname{Re}(W''\overline W)g_s(b)^2\right\rangle .
+          -\mathop{\mathrm{Re}}\nolimits(W''\overline W)g_s(b)^2\right\rangle .
 ```
 
 Here primes on $b,W$ denote angular derivatives and the prime on $g_s$ denotes differentiation in its scalar argument. Since $W=(1-e^{i\theta})^2$,
 
 ```math
 |W|^2=(3-b)^2,\qquad
--\operatorname{Re}(W''\overline W)=2(3-b)^2-2(3-b),\qquad
+-\mathop{\mathrm{Re}}\nolimits(W''\overline W)=2(3-b)^2-2(3-b),\qquad
 (b')^2=3+2b-b^2 .
 ```
 
@@ -395,8 +395,8 @@ Substituting [(7)](#eq-fourier-first-moment)–[(9)](#eq-fourier-derivative-mome
 ```math
 \begin{aligned}
 \mathcal E={}&\tfrac{25}{4}\big\langle(3-b)^2\mathcal M(h)\big\rangle
-           -2\big\langle(3-b)\mathcal M(h)\big\rangle\\
-        &+3X_0\big\langle(3-b)^2h(h+X_0)\big\rangle
+           -2\big\langle(3-b)\mathcal M(h)\big\rangle
+        \\ &+3X_0\big\langle(3-b)^2h(h+X_0)\big\rangle
            +\tfrac32\big\langle(3-b)^2(b')^2(3h^2+X_0^2)\big\rangle .
 \end{aligned}
 ```
@@ -408,10 +408,10 @@ Since $b=1+y+y^{-1}$, the mean $\langle b^k\rangle$ is the constant coefficient 
 ```math
 \begin{array}{c|rrrr}
 & 1 & X_0 & X_0^2 & X_0^3\\ \hline
-1 & 225/4 & -75/4 & -25/2 & 75/4\\
-2 & -30 & 6 & 2 & -2\\
-3 & 0 & 18 & 12 & 0\\
-4 & 54 & 0 & 15 & 0
+1 & 225/4 & -75/4 & -25/2 & 75/4
+\\ 2 & -30 & 6 & 2 & -2
+\\ 3 & 0 & 18 & 12 & 0
+\\ 4 & 54 & 0 & 15 & 0
 \end{array}
 ```
 

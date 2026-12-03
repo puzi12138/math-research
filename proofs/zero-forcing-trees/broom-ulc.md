@@ -6,11 +6,11 @@ Let $T_{a,b,q}$ consist of two distinct vertices joined by a path with $q\ge0$ i
 
 **Theorem.** For every $1\le k<n$,
 
-$$
+```math
 \left(\frac{z_k}{\binom nk}\right)^2\ge
 \frac{z_{k-1}}{\binom n{k-1}}\,
 \frac{z_{k+1}}{\binom n{k+1}}.
-$$
+```
 
 The same coefficients were previously shown to be log-concave by a direct argument. The proof below strengthens that result to ultra log-concavity and uses an exact integer-polynomial certificate. [Double-broom counting formula and log-concavity](broom.md)
 
@@ -20,7 +20,7 @@ At each endpoint, a successful initial set contains all but at most one of its l
 
 For $q\ge1$, a configuration with at most one white leaf at each endpoint fails precisely when each endpoint has one white leaf, both the first and last internal vertices are white, and the internal blue vertices are pairwise nonadjacent. Indeed, a blue vertex at either end of the internal path, or an adjacent pair of internal blue vertices, can force along that path. When neither occurs, no blue vertex on the path or at an endpoint can start a force. The $k$ internal blue vertices of a failed configuration form a $k$-element nonadjacent subset of the $q-2$ internal positions away from the path ends. Its number is $\binom{q-k-1}{k}$, interpreted as zero whenever the selection is impossible.
 
-Define $E_k=[x^k](a+x)(b+x)(1+x)^q$ for $0\le k\le q+2$, and define $f_k$ and $G_k$ by
+Define $`E_k=[x^k](a+x)(b+x)(1+x)^q`$ for $0\le k\le q+2$, and define $f_k$ and $G_k$ by
 
 $$
 \begin{aligned}

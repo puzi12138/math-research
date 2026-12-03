@@ -4,15 +4,15 @@
 
 Among sets of five distinct integers for which the sum of every three elements is a square, the **least total is $306{,}618$**. The unique set attaining it is
 
-$$
+```math
 \{-126{,}789,\ 36{,}507,\ 91{,}182,\ 108{,}507,\ 197{,}211\}.
-$$
+```
 
 The five integers may have either sign, and $0$ is allowed as a square. This is the minimum for the five-element entry in the square-triple variant of Erich Friedman's October 2010 Math Magic problem. [Math Magic problem and answers](https://erich-friedman.github.io/mathmagic/1010.html)
 
 ## Construction
 
-Jean Lagrange's 1971 paper reports Jean-Louis Nicolas's computations for sets with square pair sums. Its first five-element set is $\{-4878,4978,6903,12978,31122\}$, also credited to Nicolas in Friedman's table. Write these five numbers as $y_i$ and put $U=\sum_i y_i=51{,}103$. Set $x_i=3U-9y_i$. If $j,\ell$ are the two indices missing from a triple of indices $i_1,i_2,i_3$, then
+Jean Lagrange's 1971 paper reports Jean-Louis Nicolas's computations for sets with square pair sums. Its first five-element set is $`\{-4878,4978,6903,12978,31122\}`$, also credited to Nicolas in Friedman's table. Write these five numbers as $y_i$ and put $U=\sum_i y_i=51{,}103$. Set $x_i=3U-9y_i$. If $j,\ell$ are the two indices missing from a triple of indices $i_1,i_2,i_3$, then
 
 $$
 x_{i_1}+x_{i_2}+x_{i_3}=9(y_j+y_\ell).
@@ -42,11 +42,11 @@ Because $0\le t^2<a<b<c$, this implies $d<S$ and $2c<3S$. All three lower square
 
 The finite search lists every pair of squares in those bounds and groups them by their difference $d$. For each group, it chooses three distinct lower squares $a<b<c$ and every integer $t\ge0$ with $t^2<a$. If $u=(a+b+c-2t^2)/3$ is integral and $t^2+2u+d\le B$, the reconstruction is
 
-$$
+```math
 (x_1,x_2,x_3,u,v)
 =
 (t^2+u-c,\ t^2+u-b,\ t^2+u-a,\ u,\ u+d).
-$$
+```
 
 These entries are in strictly increasing order because $t^2<a<b<c$ and $d>0$. The definitions already ensure that seven triple sums are squares. The three sums containing both $u$ and $v$ are
 

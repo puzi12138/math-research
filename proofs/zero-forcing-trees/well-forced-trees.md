@@ -36,9 +36,9 @@ Let $`\mathcal Z(T)`$ be the set of sizes of inclusion-minimal successful blue s
 
 ```math
 \begin{aligned}
-\mathcal W(T)&=2+\sum_i\mathcal W(H_i),\\
-\mathcal Z(T)&=|L|-1+\sum_i\mathcal Z(H_i),\\
-\delta(T)&=\sum_i\delta(H_i).
+\mathcal W(T)&=2+\sum_i\mathcal W(H_i),
+\\ \mathcal Z(T)&=|L|-1+\sum_i\mathcal Z(H_i),
+\\ \delta(T)&=\sum_i\delta(H_i).
 \end{aligned}
 ```
 

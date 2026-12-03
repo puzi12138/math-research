@@ -14,7 +14,7 @@ Suppose that $`R_\sigma`$, after cancellation, has no pole on the unit circle fo
 
 
 ```math
-L_\sigma=\sum_{j\in\mathbb Z}|\operatorname{Im}r_{\sigma,j}|.
+L_\sigma=\sum_{j\in\mathbb Z}|\mathop{\mathrm{Im}}\nolimits r_{\sigma,j}|.
 ```
 
 
@@ -28,7 +28,7 @@ The monic divisor $`P`$ of the monic integer polynomial $`C`$ has algebraic inte
 ```math
 \sum_n q_n^2=\sum_n c_n^2=\sum_n c_n=\sum_n q_n,
 \qquad
-\sum_n\operatorname{Tr}_{K/\mathbb Q}(q_n^2-q_n)=0 .
+\sum_n\mathop{\mathrm{Tr}}\nolimits_{K/\mathbb Q}(q_n^2-q_n)=0 .
 ```
 
 
@@ -45,10 +45,10 @@ Equality in both would require $`|q|=|q-1|=1`$ at the original real embedding, w
 
 
 ```math
-\operatorname{Tr}_{K/\mathbb Q}(q^2-q)
+\mathop{\mathrm{Tr}}\nolimits_{K/\mathbb Q}(q^2-q)
 =\frac{\sum_\sigma|\sigma(q)|^2+\sum_\sigma|\sigma(q-1)|^2-d}{2}
- -2\sum_\sigma(\operatorname{Im}\sigma(q))^2
->\frac d2-2\sum_\sigma(\operatorname{Im}\sigma(q))^2 .
+ -2\sum_\sigma(\mathop{\mathrm{Im}}\nolimits\sigma(q))^2
+>\frac d2-2\sum_\sigma(\mathop{\mathrm{Im}}\nolimits\sigma(q))^2 .
 ```
 
 
@@ -56,21 +56,21 @@ For a nonreal embedding, the canceled $`R_\sigma`$ is analytic on an annulus con
 
 
 ```math
-\operatorname{Im}\sigma(q_n)=\sum_j(\operatorname{Im}r_{\sigma,j})c_{n-j},
+\mathop{\mathrm{Im}}\nolimits\sigma(q_n)=\sum_j(\mathop{\mathrm{Im}}\nolimits r_{\sigma,j})c_{n-j},
 \qquad
-|\operatorname{Im}\sigma(q_n)|\le \frac{L_\sigma}{2}.
+|\mathop{\mathrm{Im}}\nolimits\sigma(q_n)|\le \frac{L_\sigma}{2}.
 ```
 
 
-The binary sequence selects a subset of the imaginary parts. The positive and negative parts each have absolute mass $`L_\sigma/2`$. Every real embedding contributes zero. The hypothesis on the sum of the $`L_\sigma^2`$ now implies $`\operatorname{Tr}(q_n^2-q_n)>0`$ at each $`q_n\notin\{0,1\}`$, contradicting the zero total trace. More generally, if there are $`f>0`$ nonbinary coefficients, a realization must satisfy
+The binary sequence selects a subset of the imaginary parts. The positive and negative parts each have absolute mass $`L_\sigma/2`$. Every real embedding contributes zero. The hypothesis on the sum of the $`L_\sigma^2`$ now implies $`\mathop{\mathrm{Tr}}\nolimits(q_n^2-q_n)>0`$ at each $`q_n\notin\{0,1\}`$, contradicting the zero total trace. More generally, if there are $`f>0`$ nonbinary coefficients, a realization must satisfy
 
 
 ```math
-\sum_{\sigma,n}(\operatorname{Im}\sigma(q_n))^2>\frac{df}{4}.
+\sum_{\sigma,n}(\mathop{\mathrm{Im}}\nolimits\sigma(q_n))^2>\frac{df}{4}.
 ```
 
 
-Thus $`Q`$ is binary. The leading term times $`b_0=1`$ already fills degree $`w`$ in both $`PB`$ and $`P^*B`$. It follows that $`b_j=0`$ for each positive $`j`$ in $`\operatorname{supp}P\cup\operatorname{supp}P^*`$. If $`p_j`$ is the first fractional coefficient of $`P`$, recurrence in $`PB=C`$ shows that every $`b_i`$ for $`i<j`$ is integral. The coefficient at $`j`$ then equals $`p_j`$ plus an integer, since $`b_j=0`$. This contradicts binary $`C`$. Hence $`P`$ is binary, and recurrence gives the same for $`B`$.
+Thus $`Q`$ is binary. The leading term times $`b_0=1`$ already fills degree $`w`$ in both $`PB`$ and $`P^*B`$. It follows that $`b_j=0`$ for each positive $`j`$ in $`\mathop{\mathrm{supp}}\nolimits P\cup\mathop{\mathrm{supp}}\nolimits P^*`$. If $`p_j`$ is the first fractional coefficient of $`P`$, recurrence in $`PB=C`$ shows that every $`b_i`$ for $`i<j`$ is integral. The coefficient at $`j`$ then equals $`p_j`$ plus an integer, since $`b_j=0`$. This contradicts binary $`C`$. Hence $`P`$ is binary, and recurrence gives the same for $`B`$.
 
 ## An infinite four-point family over a cubic field with a nonreal conjugate pair
 
@@ -121,7 +121,7 @@ Indeed, $`\|E\|_1=m/|A|<1`$, so the geometric expansion converges absolutely in 
 
 The support is primitive because $`\gcd(u,v)=\gcd(h+1,2h+1)=1`$. The two reflected interior exponents differ by $`h`$ and are both congruent to $`-1\bmod h`$, so they too are coprime. In both orientations the interior exponents exceed $`h`$ and are congruent to $`1`$ or to $`-1\bmod h`$, respectively. A representation of $`mh`$ as a nonnegative integer combination of these exponents would have a positive number of summands divisible by $`h`$. The number would also be less than $`m<h`$. Thus both orientations pass the endpoint semigroup condition. Neither interior point is a midpoint, and the support is asymmetric. Also $`\gcd(v,w)\le m`$ and $`\gcd(w,w-u)\le m`$, since both $`u`$ and $`v`$ are coprime to $`h`$.
 
-In each embedding, the interior weights coincide and are nonzero, so every coefficient modulus is strictly less than the sum of the other three. The physical polynomial is positive at positive real $`x`$. At a nonreal embedding its imaginary part is $`(\operatorname{Im}A)x^u(1+x^h)`$, which is nonzero for positive $`x`$. In every embedding the positive exponents of both the original and reversed polynomials are at least $`h`$. On $`|x|\le1/2`$, the sum of the moduli of their nonconstant terms is at most
+In each embedding, the interior weights coincide and are nonzero, so every coefficient modulus is strictly less than the sum of the other three. The physical polynomial is positive at positive real $`x`$. At a nonreal embedding its imaginary part is $`(\mathop{\mathrm{Im}}\nolimits A)x^u(1+x^h)`$, which is nonzero for positive $`x`$. In every embedding the positive exponents of both the original and reversed polynomials are at least $`h`$. On $`|x|\le1/2`$, the sum of the moduli of their nonconstant terms is at most
 
 
 ```math

@@ -13,11 +13,11 @@ The maximum lengths and placement counts are available in public tables and repr
 
 ![A 77-cell snake invariant under a 180° rotation. A dark green line connects consecutive cells, and brown dots mark the endpoints.](../figures/grid-snake-11.png)
 
-*Figure 1. A 77-cell longest snake on an $11\times11$ board. A 180° rotation about the center of the board swaps the snake's endpoints.*
+*Figure 1. A 77-cell longest snake on an* $`11\times11`$ *board. A 180° rotation about the center of the board swaps the snake's endpoints.*
 
 ## Snakes and board symmetries
 
-Represent a cell by coordinates $(x,y)\in\{0,\ldots,n-1\}^2$. Two cells are adjacent when they share an edge, which is equivalent to a Manhattan distance of 1. A snake is a set of cells whose adjacency graph is an undirected path. When these cells are visited along the path, only consecutive cells may share an edge. Length is measured in cells. Either direction of traversal describes the same placement.
+Represent a cell by coordinates $`(x,y)\in\{0,\ldots,n-1\}^2`$. Two cells are adjacent when they share an edge, which is equivalent to a Manhattan distance of 1. A snake is a set of cells whose adjacency graph is an undirected path. When these cells are visited along the path, only consecutive cells may share an edge. Length is measured in cells. Either direction of traversal describes the same placement.
 
 Let $T(m,n)$ be the maximum number of cells in a snake inside an $m\times n$ rectangle. The known values $T(10,11)=71<77$ and $T(11,12)=86<92$ imply that every longest snake fills the bounding square in both dimensions. A snake with a smaller bounding rectangle would fit on a board with one row or column removed and would violate the corresponding bound. A grid isometry taking one longest snake to another must carry the bounding square to itself. It therefore suffices to consider the eight symmetries of the square. [Tong Niu's preprint, Table 2](https://arxiv.org/html/2611.26640v1#S3.T2)
 
@@ -27,17 +27,17 @@ A path with at least two cells has two automorphisms. One fixes every cell, and 
 
 Write $M$ for the number of longest placements on the board. Let $a,d,h$ be the counts fixed by one axial reflection, one diagonal reflection, and a half-turn, respectively. The two axial reflections have the same count since rotating the board by 90° pairs their fixed placements. The same argument applies to the two diagonals. Thus $F=2a+2d+h$ is the number of placements with a nonidentity symmetry. By orbit–stabilizer, the symmetric placements form orbits of size four, and the others form orbits of size eight. Hence
 
-$$
+```math
 \#\text{all shapes}=\frac{M-F}{8}+\frac F4=\frac{M+F}{8},
 \qquad
 \#\text{symmetric shapes}=\frac F4.
-$$
+```
 
 This gives the Burnside calculation for the problem. It remains to count the placements fixed by the three types of symmetry. [Burnside's lemma and orbit sizes](https://www.math.toronto.edu/~herzig/burnside.pdf)
 
 ## Exhaustive enumeration of fixed placements
 
-Let $g$ be one of the nonidentity symmetries with $g^2=1$. When $g$ preserves a snake, it swaps the $i$th cell from one end with the $i$th cell from the other. Group the cells into these symmetric counterparts.
+Let $`g`$ be one of the nonidentity symmetries with $`g^2=1`$. When $`g`$ preserves a snake, it swaps the $`i`$th cell from one end with the $`i`$th cell from the other. Group the cells into these symmetric counterparts.
 
 - For odd length $L$, the center group $C$ is the unique middle cell, fixed by $g$.
 - For even $L$, the center group $C$ is the pair of adjacent cells swapped by $g$ at the middle edge.
@@ -47,7 +47,7 @@ For a specified center group $C$, define $E(u,v)$ as the number of grid edges be
 
 ### Counting recurrence
 
-Write $D(t,A,r)$ for the number of completions when $t$ is the current last group, $A$ is the set of available groups, and $r$ more groups must be appended. Define $N_2(t)=\{u\mid E(t,u)=2\}$ and $N_+(t)=\{u\mid E(t,u)>0\}$. Initially $t=C$, $A$ contains all eligible noncenter groups, and $r=k-1$. The recurrence is
+Write $`D(t,A,r)`$ for the number of completions when $`t`$ is the current last group, $`A`$ is the set of available groups, and $`r`$ more groups must be appended. Define $`N_2(t)=\{u\mid E(t,u)=2\}`$ and $`N_+(t)=\{u\mid E(t,u)>0\}`$. Initially $`t=C`$, $`A`$ contains all eligible noncenter groups, and $`r=k-1`$. The recurrence is
 
 $$
 \begin{aligned}

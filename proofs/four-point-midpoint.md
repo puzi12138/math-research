@@ -6,9 +6,9 @@
 
 **Theorem.** Let $X$ and $Y$ be independent, finitely supported integer-valued random variables. Suppose $X+Y$ is uniform on its support and
 
-$$
-\operatorname{supp}X=\{0,r,m,2m\},\qquad 0<r<m.
-$$
+```math
+\mathop{\mathrm{supp}}\nolimits X=\{0,r,m,2m\},\qquad 0\lt r\lt m.
+```
 
 Put $g=\gcd(r,m)$, $d=r/g$, and $M=m/g$. If
 
@@ -17,21 +17,21 @@ d\le5\qquad\text{or}\qquad M>12\lfloor d/3\rfloor,
 \tag{1}
 $$
 
-then $X$ and $Y$ are each uniform on their own supports. This includes $\{0,3,7,14\}$ and its positive integer dilates, and every support of the displayed form with $m\ge4r$. For $m>4r$ the second condition applies. At $m=4r$ one has $d=1$.
+then $X$ and $Y$ are each uniform on their own supports. This includes $`\{0,3,7,14\}`$ and its positive integer dilates, and every support of the displayed form with $m\ge4r$. For $m>4r$ the second condition applies. At $m=4r$ one has $d=1$.
 
 ## 1. Normalization and residue classes
 
 Translate $Y$ so that its minimum is zero. Divide each probability generating polynomial by its constant coefficient, and call the resulting factors $A,B$. The minimum of $X+Y$ has a unique representation. Independence and uniformity of $X+Y$ therefore make every coefficient of $C=AB$ either $0$ or $1$. Both factors have constant coefficient $1$. Their coefficients are nonnegative and at most $1$, since each contributes to a coefficient of $C$ through multiplication by the other factor's constant term. The leading coefficients multiply to $1$, so both are $1$.
 
-Write $A=1+ax^r+bx^m+x^{2m}$ with $0<a,b\le1$. Reverse the coefficients of both factors and of the product, using their respective degrees. The reversed factors still have constant and leading coefficients $1$. In degree $2m$, the product of the leading term of $A^*$ and the constant term of $B^*$ already contributes $1$. Since $A^*$ has a positive coefficient $b$ at $m$, this forces $[x^m]B^*=0$. The reversed product's coefficient at degree $m$ is then $b$, since the term with coefficient $a$ has degree $2m-r>m$. Thus $b=1$.
+Write $A=1+ax^r+bx^m+x^{2m}$ with $0<a,b\le1$. Reverse the coefficients of both factors and of the product, using their respective degrees. The reversed factors still have constant and leading coefficients $1$. In degree $2m$, the product of the leading term of $`A^*`$ and the constant term of $`B^*`$ already contributes $1$. Since $`A^*`$ has a positive coefficient $`b`$ at $`m`$, this forces $`[x^m]B^*=0`$. The reversed product's coefficient at degree $m$ is then $b$, since the term with coefficient $a$ has degree $2m-r>m$. Thus $b=1$.
 
-The exponents of $A$ are multiples of $g$. Splitting $B$ by its exponents modulo $g$ splits $AB$ into the corresponding residue classes, each with coefficients in $\{0,1\}$. Restrict to the class containing the constant term and divide the exponents there by $g$. In these reduced coordinates write
+The exponents of $A$ are multiples of $g$. Splitting $B$ by its exponents modulo $g$ splits $AB$ into the corresponding residue classes, each with coefficients in $`\{0,1\}`$. Restrict to the class containing the constant term and divide the exponents there by $g$. In these reduced coordinates write
 
-$$
+```math
 A=1+ax^d+x^M+x^{2M},\qquad
 B=\sum_n b_n x^n,\qquad C=\sum_n c_n x^n,
-\qquad 0<d<M,\quad \gcd(d,M)=1 .
-$$
+\qquad 0\lt d\lt M,\quad \gcd(d,M)=1 .
+```
 
 It suffices to show $a=1$. Then the original factor $A$ has integer coefficients and constant coefficient $1$. Equating coefficients from low to high in the original product makes the original $B$ integral as well. Since its coefficients lie in $[0,1]$, both original probability distributions are uniform on their supports.
 
@@ -52,13 +52,13 @@ $$
 
 If $D_j>0$, then $e_{j+1}-d<e_j$ is below the minimum in the previous residue class. At $n=e_{j+1}$, all terms in (2) except $b_{e_{j+1}}$ vanish, so $b_{e_{j+1}}=1$. A drop of size $1$ or $2$ would place this unit contribution at degree $e_j+d$ alongside $a b_{e_j}>0$. Hence every positive $D_j$ is at least $3$. This already rules out $d=1,2$.
 
-We also use bounds on the conjugates of $a$. The factor $A$ is monic and its roots are roots of the monic integer polynomial $C$. Its coefficients, including $a$, are algebraic integers. Because $0<a<1$, the nonzero integer norm of $a$ forces at least one conjugate $\lambda$ with $R=|\lambda|>1$. To bound every conjugate, first use (2) to see that each $b_n$ belongs to $\mathbb Q(a)$. Given an embedding $\sigma$ of this field into $\mathbb C$, let $E=\{\sigma(b_n):n\in\mathbb Z\}$. This is a finite set containing $0,1$. For $b_n>0$ one has $c_{n+d}=1$, so (2) gives $1-\sigma(a)\sigma(b_n)\in E+E+E$. The same holds for $b_n=0$, since $1=1+0+0$. Taking diameters in
+We also use bounds on the conjugates of $a$. The factor $A$ is monic and its roots are roots of the monic integer polynomial $C$. Its coefficients, including $a$, are algebraic integers. Because $0<a<1$, the nonzero integer norm of $a$ forces at least one conjugate $\lambda$ with $R=|\lambda|>1$. To bound every conjugate, first use (2) to see that each $b_n$ belongs to $\mathbb Q(a)$. Given an embedding $\sigma$ of this field into $\mathbb C$, let $`E=\{\sigma(b_n):n\in\mathbb Z\}`$. This is a finite set containing $0,1$. For $b_n>0$ one has $c_{n+d}=1$, so (2) gives $1-\sigma(a)\sigma(b_n)\in E+E+E$. The same holds for $b_n=0$, since $1=1+0+0$. Taking diameters in
 
 $$
 1-\sigma(a)E\ \subseteq\ E+E+E
 $$
 
-gives $|\sigma(a)|\operatorname{diam}(E)\le3\operatorname{diam}(E)$. Thus all conjugates have modulus at most $3$.
+gives $`|\sigma(a)|\mathop{\mathrm{diam}}\nolimits(E)\le3\mathop{\mathrm{diam}}\nolimits(E)`$. Thus all conjugates have modulus at most $3$.
 
 ## 2. A bound on the distance between drops
 
@@ -103,10 +103,10 @@ $$
 
 Consequently
 
-$$
+```math
 (U*\Delta)_{2,j}=(-\lambda)^j
-\left(\frac{(j-2)(j-3)}2-2x_0\right)\qquad(0\le j<k).
-$$
+\left(\frac{(j-2)(j-3)}2-2x_0\right)\qquad(0\le j\lt k).
+```
 
 For $j\ge12$ put $A_j=(j-2)(j-3)/2\ge45$ and $b=(j-3)/2\ge9/2$. On $1\le t\le9$, the derivative of $t^b(A_j-2t)$ is positive, since $bA_j-2(b+1)t\ge27b-18>0$. At $t=R^2$, the absolute value of the displayed array entry divided by $R^3$ is therefore at least $A_j-2\ge43$, contradicting (5). Hence $k\le12$. Summing the block lengths over a period proves
 
@@ -121,9 +121,9 @@ This excludes every putative counterexample satisfying the second condition of (
 
 For $3\le d\le5$, (3) forces exactly one drop in a period, of depth $d$. If the drop had occurred by column $j<M$, the exponent $e_j=jd-dM$ would be negative. Thus $e_j=jd$ for $0\le j<M$. The supports of $B,C$ are contained in
 
-$$
+```math
 \mathcal S=\{id+kM:i,k\in\mathbb Z_{\ge0}\}.
-$$
+```
 
 Each element of $\mathcal S$ has a unique form $iM+jd$ with $0\le j<M$ and $i\ge0$. Define the reference series
 
@@ -145,10 +145,10 @@ $$
 
 In particular $t_2=a(1-2a)\ge0$. A rational algebraic integer is integral, so $a\ne1/2$ and in fact $a<1/2$. The recurrences give $p_j\ge1-a$ and $t_j\le a$, hence $t_j>0$ for $1\le j<M$. Row $3$ of the product is then also $1$ in these columns. Subtracting row $2$ from row $3$ in (4) gives
 
-$$
+```math
 b_{3,j}=p_j+a(v_{j-1}-b_{3,j-1})\ge1-2a>0,
-\qquad 1\le j<M.
-$$
+\qquad 1\le j\lt M.
+```
 
 This forces row $4$ of the product to be $1$ in these columns. Every position $iM+jd\le dM$ in $\mathcal S$ is either in column $0$ or satisfies $i\le4$. Thus the coefficients through degree $dM$ agree with (7). The support containment and the confirmed missing terms of column $0$ also prove $C\le L_d$. Since $C$ is finite and $L_d$ has infinitely many ones, there is a first missing term, at an index $N>dM$ where $[x^N]L_d=1$ and $c_N=0$.
 
@@ -162,7 +162,7 @@ $$
 
 divides $C$, by applying the field embedding to $C=AB$. We first find a root $\xi$ of $P_\lambda$ with $0<|\xi|\le(5/6)^{1/M}$.
 
-Set $c=5/6$ and $s=c^{1/M}$. If all roots of $P_\lambda$ had modulus greater than $s$, the polynomial $f(z)=z^{2M}P_\lambda(s/z)$ would have all roots inside the unit circle. Let $f^*(z)=z^{2M}\overline{f(1/\bar z)}$. On the unit circle $|f^*|=|f|$, so Rouché's theorem places all roots of $f-c^2 f^*$ inside as well. Its constant term cancels, and $d<M<2M-d$. Thus after dividing by $z^d$, the leading coefficient is $1-c^4$ and the constant coefficient is $-c^2\bar\lambda s^d$. Its modulus is greater than $c^3>1-c^4$, using $d<M$. The product of the root moduli of this quotient would exceed $1$, contrary to their location. This proves the small-root bound.
+Set $c=5/6$ and $s=c^{1/M}$. If all roots of $P_\lambda$ had modulus greater than $s$, the polynomial $f(z)=z^{2M}P_\lambda(s/z)$ would have all roots inside the unit circle. Let $`f^*(z)=z^{2M}\overline{f(1/\bar z)}`$. On the unit circle $`|f^*|=|f|`$, so Rouché's theorem places all roots of $f-c^2 f^*$ inside as well. Its constant term cancels, and $d<M<2M-d$. Thus after dividing by $z^d$, the leading coefficient is $1-c^4$ and the constant coefficient is $-c^2\bar\lambda s^d$. Its modulus is greater than $c^3>1-c^4$, using $d<M$. The product of the root moduli of this quotient would exceed $1$, contrary to their location. This proves the small-root bound.
 
 Write $y=\xi^M$, $z=\xi^d$, and $E_d(y)=\sum_{k=3}^{d-1}y^k$. Thus $|y|\le c$, $0<|z|<1$, and $1+y+y^2=-\lambda z$. Formula (7) gives
 
@@ -172,14 +172,14 @@ $$
 
 For $d=3,4$, one has $|E_d(y)|\le c^3<7/8$. For $d=5$, one has $E_d(y)=y^3(1+y)$. If $|1+y|\le3/2$, then $|E_d(y)|\le(3/2)c^3<7/8$. Otherwise write $y=v e^{i\theta}$. The inequality $|1+y|>3/2$ gives $\cos\theta>(5/4-v^2)/(2v)$ and therefore
 
-$$
+```math
 \begin{aligned}
 |1+y+y^2|
-&\ge \operatorname{Re}[e^{-i\theta}(1+y+y^2)]
-=v+(1+v^2)\cos\theta\\
-&>\tfrac58(v+v^{-1})+\tfrac12 v(1-v^2)\ge 5/4.
+&\ge \mathop{\mathrm{Re}}\nolimits[e^{-i\theta}(1+y+y^2)]
+=v+(1+v^2)\cos\theta
+\\ &>\tfrac58(v+v^{-1})+\tfrac12 v(1-v^2)\ge 5/4.
 \end{aligned}
-$$
+```
 
 Then $|\lambda|>5/4$ and $|E_d(y)|\le c^3(1+c)<(7/8)(5/4)$. In each case $|E_d(y)|<(7/8)|\lambda|$, and $|1-z|<2$ yields
 
@@ -223,7 +223,7 @@ The checker computes just these integer values. To obtain $[x^i]L_d(x)$, take th
 | 4 | 2,560 | 11,000 |
 | 5 | 4,187 | 11,000 |
 
-All 10,392 gcds are positive. Their maxima contradict the necessary divisibility, completing the proof of (1). For the particular support $\{0,3,7,14\}$, the reduced parameters are $d=3$, $M=7$. The reference series is $(1+x^7+x^{14})/(1-x^3)$, and the 567 indices from $22$ through $588$ have maximum gcd $9$.
+All 10,392 gcds are positive. Their maxima contradict the necessary divisibility, completing the proof of (1). For the particular support $`\{0,3,7,14\}`$, the reduced parameters are $d=3$, $M=7$. The reference series is $(1+x^7+x^{14})/(1-x^3)$, and the 567 indices from $22$ through $588$ have maximum gcd $9$.
 
 ## Fourier multiplier estimate
 
@@ -233,13 +233,13 @@ Write $y=e^{i\theta}$ and $b=1+2\cos\theta$, so $H=yb$ and $Q=y^2(b^2-x_0)$. On 
 
 For fixed $y$, expand the inverse of $b+Rz/y$ as a geometric series in $z/y$ when $|b|>R$ and in $y/z$ when $|b|<R$. The coefficient of $z^s$ in $K$, after removing a factor $y^{3-s}$, is $W(y)g_s(b)$, where for $j\ge0$
 
-$$
+```math
 g_j(b)=\frac{(b^2-x_0)^2(-R)^j}{b^{j+1}}\quad(|b|>R),
 \qquad
-g_{-j-1}(b)=\frac{(b^2-x_0)^2(-b)^j}{R^{j+1}}\quad(|b|<R).
-$$
+g_{-j-1}(b)=\frac{(b^2-x_0)^2(-b)^j}{R^{j+1}}\quad(|b|\lt R).
+```
 
-Each expression is zero off its stated region. The zero extensions are continuously differentiable because the numerator has a double zero at the boundary. The monomial $y^{3-s}$ only shifts the Fourier indices within the $s$th column. In particular, by Fubini's theorem for the continuous function $K$,
+Each expression is zero off its stated region. The zero extensions are continuously differentiable because the numerator has a double zero at the boundary. The monomial $y^{3-s}$ only shifts the Fourier indices within the $`s`$th column. In particular, by Fubini's theorem for the continuous function $K$,
 
 $$
 \lVert\widehat K\rVert_1
@@ -305,18 +305,18 @@ $$
 
 where angular brackets denote normalized angular mean. In the derivative term integrate the cross term by parts. Its resulting contribution cancels $|W'|^2g_s^2$ and leaves
 
-$$
+```math
 \left\langle |W|^2(b')^2(g_s'(b))^2
--\operatorname{Re}(W''\overline W)g_s(b)^2\right\rangle .
-$$
+-\mathop{\mathrm{Re}}\nolimits(W''\overline W)g_s(b)^2\right\rangle .
+```
 
 Here $W''$ and $b'$ are angular derivatives. Direct calculation gives
 
-$$
+```math
 |W|^2=(3-b)^2,\qquad
--\operatorname{Re}(W''\overline W)=2(3-b)^2-2(3-b),\qquad
+-\mathop{\mathrm{Re}}\nolimits(W''\overline W)=2(3-b)^2-2(3-b),\qquad
 (b')^2=3+2b-b^2.
-$$
+```
 
 Using (8) therefore gives
 

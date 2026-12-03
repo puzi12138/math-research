@@ -79,11 +79,11 @@ After the reduction, an odd connector has $`d=1`$ or $`d=3`$. Suppose an externa
 
 The move removes one external arm. It leaves a spider when the other center drops below degree three, and otherwise leaves two trivalent centers at odd distance. Thus these cases are covered by the preceding lemmas.
 
-It remains to consider the case where no external arm has length $d$. Since all reduced lengths are in $\{1,2,3\}$, the remaining arm lengths are
+It remains to consider the case where no external arm has length $d$. Since all reduced lengths are in $`\{1,2,3\}`$, the remaining arm lengths are
 
-$$
+```math
 \{2,3\}\quad(d=1),\qquad \{1,2\}\quad(d=3).
-$$
+```
 
 There are three arms at one center and two at the other. Up to permutations within each center, this gives $4\cdot3=12$ profiles for each connector length, hence 24 profiles in total.
 

@@ -75,8 +75,8 @@ b_{m+1}-b_m=
 
 ```math
 \begin{aligned}
-K&=(1+2y)A+\ell yG+(2\ell+t)y^2G,\\
-P&=(1+y)^{s+1}(1+2y)^{t-1}K .
+K&=(1+2y)A+\ell yG+(2\ell+t)y^2G,
+\\ P&=(1+y)^{s+1}(1+2y)^{t-1}K .
 \end{aligned}
 ```
 
@@ -101,9 +101,9 @@ P=(1+y)^{s+1}(1+2y)^{t-1}\big[(1+\ell y)(1+2y)+t y^2\big].
 ```math
 P-Q=
 \begin{cases}
-y^{D-1}\big[(s+1)+t y\big],&\ell=0,\\
-y^D,&\ell=1,\\
-0,&\ell\ge2.
+y^{D-1}\big[(s+1)+t y\big],&\ell=0,
+\\ y^D,&\ell=1,
+\\ 0,&\ell\ge2.
 \end{cases}
 ```
 

@@ -104,10 +104,10 @@ $$
 
 The negative term in (5) dominates the error term in (6). In fact,
 
-$$
+```math
 \left(\frac2{\sqrt3}\right)^q
 >2^{q/8}>2^{s+6}q(q+1).
-$$
+```
 
 For the first inequality use $(2/\sqrt3)^8=256/81>2$. For the second, $q\ge100(s+2)^2\ge1600$ implies both $q/16>s+6$ and $q(q+1)\le2^{q/16}$. The latter holds at $q=1600$ and thereafter because $q/16-2\log_2(q+1)$ increases.
 

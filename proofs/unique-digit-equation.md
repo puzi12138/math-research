@@ -2,7 +2,7 @@
 
 **English** · [简体中文](unique-digit-equation.zh-CN.md)
 
-Erich Friedman's June 2012 Math Magic puzzle asks for short equations with a unique filling using exactly a specified number of distinct decimal digits. The table leaves the set $\{1,8,9\}$ open. The following six-slot equation fills that entry. [Original puzzle and table](https://erich-friedman.github.io/mathmagic/0612.html)
+Erich Friedman's June 2012 Math Magic puzzle asks for short equations with a unique filling using exactly a specified number of distinct decimal digits. The table leaves the set $`\{1,8,9\}`$ open. The following six-slot equation fills that entry. [Original puzzle and table](https://erich-friedman.github.io/mathmagic/0612.html)
 
 $$
 \Box^{\left(\Box\Box-\Box\right)}=\Box\Box.
@@ -18,7 +18,7 @@ $$
 
 Write the equation as $a^{10b+c-d}=10e+f$, with $b,e\ge1$, and let $k=10b+c-d$. We have $k\ge1$. Since the result has two digits, $a\ge2$ and $k\ge2$. Since $2^7>99$, we also have $k\le6$. If $b\ge2$, then $k\ge20-9=11$, so $b=1$ and $d-c=10-k$.
 
-For each two-digit power $a^k$, first count the distinct digits in $\{1,a,e,f\}$. Checking $2\le a\le9$ and $2\le k\le6$ gives the following eight cases with at most three distinct digits. Each has exactly three, so $c$ and $d$ must both come from the set in the middle column.
+For each two-digit power $a^k$, first count the distinct digits in $`\{1,a,e,f\}`$. Checking $2\le a\le9$ and $2\le k\le6$ gives the following eight cases with at most three distinct digits. Each has exactly three, so $c$ and $d$ must both come from the set in the middle column.
 
 | $a^k=10e+f$ | Available digits for $c,d$ | Required $d-c$ |
 | --- | --- | ---: |

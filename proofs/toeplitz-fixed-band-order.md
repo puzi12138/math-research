@@ -4,41 +4,41 @@
 
 For real $n\times n$ Toeplitz matrices $X,Y$ with offsets $-b,\ldots,b$, write
 
-$$
+```math
 D_{n,b}=\|X\|_F^2\|Y\|_F^2-\langle X,Y\rangle_F^2,\qquad
 \Phi_{n,b}=D_{n,b}-\tfrac12\|XY-YX\|_F^2 .
-$$
+```
 
 Let $b_{\rm SOS}(n)$ be the largest half-bandwidth for which $\Phi_{n,b}$ is a sum of squares of real polynomials in the diagonal coefficients. Setting coefficients to zero gives the same property at every smaller bandwidth. Write $P\succeq_{\rm SOS} Q$ if $P-Q$ is a polynomial sum of squares.
 
 **Theorem.** Put $A_0=124/125$, $A_1=99201/100000$, $N_0=500000$ and $\kappa=3/2000$. For every $n\ge N_0$ and $b/n\le A_1$, comparison in the same raw coefficients gives
 
-$$
+```math
 \Phi_{n,b}-\Phi_{n-1,b}
-\succeq_{\rm SOS}\kappa\sum_{-b\le i<j\le b}(2n-|i|-|j|)\,z_{ij}^{\,2},
+\succeq_{\rm SOS}\kappa\sum_{-b\le i\lt j\le b}(2n-|i|-|j|)\,z_{ij}^{\,2},
 \qquad z_{ij}=x_i y_j-x_jy_i .
 \tag{1}
-$$
+```
 
 In particular, SOS at order $n-1$ implies SOS at order $n$ at the same bandwidth throughout this range. If the bandwidth ratio $b_{\rm SOS}(n)/n$ fails to converge, its lower limit is at least $A_1>0.992$. Thus a lower limit at most $124/125$ guarantees convergence. These constants bound the region in which nonconvergence is possible. The value of the limiting bandwidth, and unconditional convergence at the original coefficient, remain open.
 
-**Input from the continuum result.** Let $\gamma_{n,b}$ be the least $\lambda\ge0$ for which $\Phi_{n,b}+(\lambda-1)D_{n,b}$ is SOS. For every $b/n\to a<1$ with $n\to\infty$, the least multiplier converges to a continuous, nondecreasing function $\gamma(a)$. The set $\{\gamma=1\}$ is a nonempty closed interval $[a_-,a_+]\subset(4/5,1)$ and contains all accumulation points of $b_{\rm SOS}(n)/n$. The previously established condition for convergence was a lower limit strictly below approximately $0.93328608$. We use these results only to deduce the asymptotic conclusion from (1). [Prior continuum theorem](toeplitz-sos-bandwidth-limit.md)
+**Input from the continuum result.** Let $\gamma_{n,b}$ be the least $\lambda\ge0$ for which $\Phi_{n,b}+(\lambda-1)D_{n,b}$ is SOS. For every $b/n\to a<1$ with $n\to\infty$, the least multiplier converges to a continuous, nondecreasing function $\gamma(a)$. The set $`\{\gamma=1\}`$ is a nonempty closed interval $[a_-,a_+]\subset(4/5,1)$ and contains all accumulation points of $b_{\rm SOS}(n)/n$. The previously established condition for convergence was a lower limit strictly below approximately $0.93328608$. We use these results only to deduce the asymptotic conclusion from (1). [Prior continuum theorem](toeplitz-sos-bandwidth-limit.md)
 
 ## A fixed-bandwidth comparison between consecutive orders
 
-Use the same raw Toeplitz coefficients at orders $n$ and $n-1$. Assume $0\le b\le n-2$, put $c=n-b$, and write $w_i=n-|i|$. For the nonzero offsets, use depths $r,s,R,S$ in $I=\{c,\ldots,n-1\}$. Let $W_{rs}$ be the wedge of the positive offset of depth $r$ with the negative offset of depth $s$. Let $U_{r,r+\ell}$ and $V_{s,s+\ell}$ be the positive-positive and negative-negative wedges in increasing depth order.
+Use the same raw Toeplitz coefficients at orders $n$ and $n-1$. Assume $0\le b\le n-2$, put $c=n-b$, and write $w_i=n-|i|$. For the nonzero offsets, use depths $r,s,R,S$ in $`I=\{c,\ldots,n-1\}`$. Let $W_{rs}$ be the wedge of the positive offset of depth $r$ with the negative offset of depth $s$. Let $U_{r,r+\ell}$ and $V_{s,s+\ell}$ be the positive-positive and negative-negative wedges in increasing depth order.
 
 For two opposite shifts, their commutator is supported on the two ends of one output diagonal, with opposite signs. The end intervals have common length equal to the minimum of the two magnitudes and their two depths. On a fixed output diagonal the intervals at either end are nested, so half the Frobenius pairing is the smaller of the two lengths. Same-sign shifts commute. The raw commutator Gram has entries only between mixed pairs with $s-r=S-R$. On such a class, the entry at $(r,s),(R,S)$ is the minimum of the four depths and the four magnitudes. When the order decreases to $n-1$, the depths decrease by one and the magnitudes stay fixed. For $r\le R$ we also have $s\le S$, so the entry is $\min(\min(r,s), n-\max(R,S))$ at order $n$. It decreases by one exactly when $\min(r,s)+\max(R,S)\le n$. This sum is $r+S=R+s$, regardless of which sign has the smaller depths. The same criterion holds with the two pairs reversed. The diagonal wedge metric changes by $w_iw_j-(w_i-1)(w_j-1)=w_i+w_j-1$. Thus the exact polynomial identity is
 
-$$
+```math
 \begin{aligned}
 \Phi_{n,b}-\Phi_{n-1,b}
-&=\sum_{i<j}(w_i+w_j-1)z_{ij}^2-Q,\\
-Q&=\sum_{\substack{r,s,R,S\in I\\s-r=S-R}}
+&=\sum_{i\lt j}(w_i+w_j-1)z_{ij}^2-Q,
+\\ Q&=\sum_{\substack{r,s,R,S\in I\\s-r=S-R}}
 \mathbf 1_{\{r+S\le n\}}W_{rs}W_{RS}.
 \end{aligned}
 \tag{F1}
-$$
+```
 
 The signed labels in the first sum include zero. Its commutator entries vanish at both orders.
 
@@ -53,23 +53,23 @@ $$
 
 Split the diagonal terms between the first two sums below with fractions $1-\theta_0$ and $\theta_0$. The mixed products created by the transfer have fixed depth sum $\sigma=r+s+\ell\le n$, and each off-diagonal pair of that sum occurs once before accounting for the two orders of its factors. As a polynomial in the Toeplitz coefficients, $Q=Q_{\rm diff}+Q_{\rm sum}+Q_{\rm same}$, where
 
-$$
+```math
 \begin{aligned}
 Q_{\rm diff}
 &=\sum_{\substack{r,s,R,S\in I\\s-r=S-R}}
-(1-\theta_{|r-R|})\mathbf 1_{\{r+S\le n\}}W_{rs}W_{RS},\\
-Q_{\rm sum}
+(1-\theta_{|r-R|})\mathbf 1_{\{r+S\le n\}}W_{rs}W_{RS},
+\\ Q_{\rm sum}
 &=\sum_{\substack{r,s,R,S\in I\\r+s=R+S}}
-\theta_{|r-R|}\mathbf 1_{\{r+s\le n\}}W_{rs}W_{RS},\\
-Q_{\rm same}
+\theta_{|r-R|}\mathbf 1_{\{r+s\le n\}}W_{rs}W_{RS},
+\\ Q_{\rm same}
 &=2\sum_{\ell\ge1}\theta_\ell
 \sum_{\substack{r,r+\ell,s,s+\ell\in I\\r+s+\ell\le n}}
 U_{r,r+\ell}V_{s,s+\ell}.
 \end{aligned}
 \tag{F3}
-$$
+```
 
-In (F3) divide each mixed matrix entry by $\sqrt{(r+s)(R+S)}$. Divide the entry joining the two same-sign wedges of gap $\ell$ by $\sqrt{(2r+\ell)(2s+\ell)}$. Dropping the indicators and extending the depths to every integer from $\lceil n/125\rceil$ to $n-1$ gives entrywise nonnegative comparison matrices for $b/n\le A_0$. A symmetric matrix dominated entrywise in absolute value by a nonnegative symmetric matrix has at most its operator norm, by applying the quadratic form to the absolute values of the coordinates. The fixed-gap rectangular block for the two sign families has norm at most $\theta_\ell L_\ell$ with $L_\ell=\sum_{r:\,r,r+\ell\ {\rm retained}}(2r+\ell)^{-1}$, by weighted Cauchy–Schwarz. It remains to control these coefficients and the sum of the two mixed matrices. All subsequent finite calculations concern these larger matrices.
+In (F3) divide each mixed matrix entry by $\sqrt{(r+s)(R+S)}$. Divide the entry joining the two same-sign wedges of gap $\ell$ by $\sqrt{(2r+\ell)(2s+\ell)}$. Dropping the indicators and extending the depths to every integer from $\lceil n/125\rceil$ to $n-1$ gives entrywise nonnegative comparison matrices for $b/n\le A_0$. A symmetric matrix dominated entrywise in absolute value by a nonnegative symmetric matrix has at most its operator norm, by applying the quadratic form to the absolute values of the coordinates. The fixed-gap rectangular block for the two sign families has norm at most $\theta_\ell L_\ell$ with $`L_\ell=\sum_{r:\,r,r+\ell\ {\rm retained}}(2r+\ell)^{-1}`$, by weighted Cauchy–Schwarz. It remains to control these coefficients and the sum of the two mixed matrices. All subsequent finite calculations concern these larger matrices.
 
 ## Finite upper bounds for the normalized matrices
 
@@ -85,9 +85,9 @@ The depth constraints give $0\le j<J,\ j\le k<K-j$.
 Indeed, the scaled difference is at most $(r+s)/n-2/125$ and strictly less than $2-(r+s)/n$.
 Take $a_i=\lceil R/(P+i)\rceil$ and
 
-$$
-L(q)=\frac{1}{2R}\sum_{i=q}^{K-1-q}a_i\qquad(0\le q<J).
-$$
+```math
+L(q)=\frac{1}{2R}\sum_{i=q}^{K-1-q}a_i\qquad(0\le q\lt J).
+```
 
 For a fixed nonnegative gap $\ell$ with cell $j=\lfloor H\ell/n\rfloor$, the normalized sum $L_\ell$ is at most $(1+2H/n)L(j)$. The admissible sum indices are $j,\ldots,K-1-j$. Within any such cell the raw sums $2r+\ell$ range along an integer sequence of step two, so there are at most $n/(2H)+1$ terms. Each reciprocal is at most $H/[n(P+i)]\le H a_i/(nR)$.
 
@@ -101,19 +101,19 @@ on the interval beginning at $q/H$. Stop at level one or when $q\ge J$. Put $\th
 
 For an array $w$ that is positive on the valid cells and zero elsewhere, set $v_{rs}=w_{j,k}/\sqrt{r+s}$. Write $\Theta_{\max}$ for the last level. For the mixed matrix of equal differences, its row applied to $v$, divided by $(r+s)^{-1/2}$, is at most $(1+2H/n)(Aw)_{j,k}$, where
 
-$$
+```math
 (Aw)_{j,k}=
 \frac{1}{2R}\sum_{i=0}^{K-1}
 a_iw_{j,i}
 \left(1-\Theta_{\max}
 +\sum_q\Delta_q\mathbf1_{\{|i-k|\le 2q\}}\right).
-$$
+```
 
 The raw sums again have step two. The scaled gap is half the distance between the two scaled sums. If their cells satisfy $|i-k|\ge2q+1$, their gap exceeds $q/H$. The corresponding jump can then be omitted when bounding the residual coefficient $1-\Theta$ above.
 
 For the mixed matrix of equal sums, the same row quotient is at most $(1+2H/n)(Bw)_{j,k}$, where
 
-$$
+```math
 (Bw)_{j,k}=
 \frac{1}{2(P+k)}\sum_{i=0}^{J-1}w_{i,k}
 \left(
@@ -122,7 +122,7 @@ $$
 \mathbf1_{\{|i-j|\le2q-1\}}+\mathbf1_{\{i+j\le2q-2\}}
 \right]
 \right).
-$$
+```
 
 Split the target signed differences into two branches according to their sign relative to the source. The two branches can both include zero when taking the upper bound. Within each branch the absolute differences have step two. The scaled gap is half the distance between the two absolute differences on the same-sign branch and half their sum on the opposite-sign branch. The inequalities in the two indicators force the corresponding gap to be strictly below $q/H$. On either branch, counting each cell by $n/(2H)+1$ and using the lower bound $n(P+k)/H$ for the fixed raw sum gives the common factor.
 
@@ -135,9 +135,9 @@ $\lceil Aw\rceil+\lceil Bw\rceil\le(497/500)w$ on all 246512 valid cells. There 
 
 For each $n\ge500000$, both normalized block bounds are below $499/500$, since
 
-$$
+```math
 (1+2H/n)\max\{199/200,497/500\}<499/500.
-$$
+```
 
 For the symmetric, nonnegative mixed matrix $M$, the row inequality gives $Mv\le(499/500)v$ with $v>0$. The Schur bound follows by applying $2|x_i x_j|\le(v_j/v_i)x_i^2+(v_i/v_j)x_j^2$ to its quadratic form. The same-sign estimate is already an SOS inequality.
 
@@ -179,7 +179,7 @@ $$
 \tag{2}
 $$
 
-Indeed $(m-|i|)/(n-|i|)\le m/n$ for every retained offset. Put $t=\max\{1,\gamma_{m,b}\}$. The identity
+Indeed $(m-|i|)/(n-|i|)\le m/n$ for every retained offset. Put $`t=\max\{1,\gamma_{m,b}\}`$. The identity
 
 $$
 \begin{aligned}
@@ -189,7 +189,7 @@ $$
 \end{aligned}
 $$
 
-expresses the left side as a sum of three SOS polynomials. Hence $\gamma_{n,b}\le\max\{1,\gamma_{m,b}\}-\delta$.
+expresses the left side as a sum of three SOS polynomials. Hence $`\gamma_{n,b}\le\max\{1,\gamma_{m,b}\}-\delta`$.
 
 Take $0<a<s\le A_1$, $b=\lfloor an\rfloor$ and $m=\lceil an/s\rceil$, so $b/m\le s$. Passing to the multiplier limits at both sequences of orders gives, whenever $\gamma(a)\ge1$,
 

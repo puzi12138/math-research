@@ -38,7 +38,7 @@ Call a maximal consecutive block of columns at one lowest row a strip. Starting 
 In a strip of width $L$ use local columns $0\le j<L$ and place the bottom at row 0. The previous column has a strictly higher bottom, so the first bottom coefficient equals 1. At every $1\le j<L$, the previous bottom contributes positively to product rows $0,q,k$, and all three product coefficients equal 1. Let $B_j(y)$ denote the conjugate cofactor column, viewed as a finite Laurent polynomial with the row as exponent, and put $F_j=B_j-B_{j-1}$. For $1\le j<L$, all negative powers of $F_j$ vanish. The bottom obeys $b_{0,j}=1-t b_{0,j-1}$, so
 
 ```math
-[y^0]F_j=(-\tau)^j\qquad (1\le j<L).
+[y^0]F_j=(-\tau)^j\qquad (1\le j\lt L).
 ```
 
 ## 2. Bound a Fourier multiplier independently of the exponents
@@ -56,12 +56,12 @@ In the quotient rule for a second angular derivative, replace $|\ell|/|G_0|$ by 
 
 | Term in the quotient rule | Bound divided by $R^7$ |
 |---|---:|
-| $\lvert\partial_{ab}U_0\rvert/\lvert G_0\rvert$ | $16\cdot6\cdot25^3+4(8\cdot30+48)\cdot6\cdot25^2+12\cdot30^2\cdot6\cdot25=7\,440\,000$ |
-| $(\lvert\partial_a U_0\rvert\lvert\partial_b G_0\rvert+\lvert\partial_b U_0\rvert\lvert\partial_a G_0\rvert)/\lvert G_0\rvert^2$ | $2\cdot5(4\cdot6^2\cdot25^2+4\cdot30\cdot6^2\cdot25)=1\,980\,000$ |
-| $\lvert U_0\rvert\lvert\partial_{ab}G_0\rvert/\lvert G_0\rvert^2$ | $5\cdot6^2\cdot25^2=112\,500$ |
-| $2\lvert U_0\rvert\lvert\partial_a G_0\rvert\lvert\partial_b G_0\rvert/\lvert G_0\rvert^3$ | $2\cdot5^2\cdot6^3\cdot25=270\,000$ |
+| $\lvert\partial_{ab}U_0\rvert/\lvert G_0\rvert$ | $`16\cdot6\cdot25^3+4(8\cdot30+48)\cdot6\cdot25^2+12\cdot30^2\cdot6\cdot25=7\,440\,000`$ |
+| $(\lvert\partial_a U_0\rvert\lvert\partial_b G_0\rvert+\lvert\partial_b U_0\rvert\lvert\partial_a G_0\rvert)/\lvert G_0\rvert^2$ | $`2\cdot5(4\cdot6^2\cdot25^2+4\cdot30\cdot6^2\cdot25)=1\,980\,000`$ |
+| $\lvert U_0\rvert\lvert\partial_{ab}G_0\rvert/\lvert G_0\rvert^2$ | $`5\cdot6^2\cdot25^2=112\,500`$ |
+| $2\lvert U_0\rvert\lvert\partial_a G_0\rvert\lvert\partial_b G_0\rvert/\lvert G_0\rvert^3$ | $`2\cdot5^2\cdot6^3\cdot25=270\,000`$ |
 
-The sum is $9\,802\,500R^7$, and $|K_0|\le6\cdot25^3R^7=93\,750R^7$. The same product and quotient rules, using $|\ell|\le6R|G_0|$ in all numerator factors, bound $K_0$ and its first and second derivatives by constants times $|G_0|^3$, $|G_0|^2$, and $|G_0|$, respectively. At a zero of $G_0$, the local estimate $|G_0|=O(|\delta|)$ in the angular displacement $\delta$ therefore gives first and second derivatives of the extension equal to zero. The second derivative bound gives continuity there. Thus $K_0$ is $C^2$ on the torus.
+The sum is $`9\,802\,500R^7`$, and $`|K_0|\le6\cdot25^3R^7=93\,750R^7`$. The same product and quotient rules, using $|\ell|\le6R|G_0|$ in all numerator factors, bound $K_0$ and its first and second derivatives by constants times $|G_0|^3$, $|G_0|^2$, and $|G_0|$, respectively. At a zero of $G_0$, the local estimate $|G_0|=O(|\delta|)$ in the angular displacement $\delta$ therefore gives first and second derivatives of the extension equal to zero. The second derivative bound gives continuity there. Thus $K_0$ is $C^2$ on the torus.
 
 Use normalized torus measure. By Cauchy–Schwarz and Parseval, with $\Delta$ the sum of the three second angular derivatives,
 
@@ -114,17 +114,17 @@ Below exponent $q$, the only possible positive powers in $U=P^4$ are $y^{ar}$ fo
 
 For any row $i$ with $0<i<q$, the original product equation within the strip reduces to $c_{i,j}=b_{i,j}+t b_{i,j-1}$ for $1\le j<L$. A positive $b_{i,j-1}$ makes $c_{i,j}=1$ and $b_{i,j}=1-t b_{i,j-1}>0$. A positive $c_{i,j}$ also implies $b_{i,j}>0$, since either $b_{i,j-1}>0$ or $b_{i,j}=1$. Thus $c_{i,j}$ switches at most once from 0 to 1. On every transition without a switch, the adjacent-column difference equation gives $g_{i,j}=g_{i,j-1}$.
 
-Write $m=L-2$ for the number of transitions with $2\le j<L$. At most four transitions involve switches in any of the lower rows entering $e_{q,j}$. The remaining transitions contain a consecutive run of length at least $(m-4)/5$. On each transition of the run, $e_{q,j}-e_{q,j-1}=\tau^4\sigma/\tau$. Both endpoint values of $e_q$ have modulus at most $B_*$. For $m\ge8$, the run has length at least $m/10$, so $m|\sigma/\tau|\le20B_*$.
+Write $m=L-2$ for the number of transitions with $2\le j<L$. At most four transitions involve switches in any of the lower rows entering $e_{q,j}$. The remaining transitions contain a consecutive run of length at least $(m-4)/5$. On each transition of the run, $e_{q,j}-e_{q,j-1}=\tau^4\sigma/\tau$. Both endpoint values of $e_q$ have modulus at most $`B_*`$. For $`m\ge8`$, the run has length at least $`m/10`$, so $`m|\sigma/\tau|\le20B_*`$.
 
 If $m<160B_*$, the width is already less than $2^{80}$. Otherwise $|\sigma|\le1/4$, using $R<2$. Put $J(y)=\tau+\sigma y^q+\tau\bar\sigma y^r$. After factoring out $\tau$, the remaining two nonconstant terms have coefficients with absolute sum at most $|\sigma/\tau|+|\sigma|\le1/2$. This bound still holds if $q=r$ and the terms are combined. The geometric series and $|\tau|\ge1$ give an absolute coefficient sum of at most 2 for $J^{-1}$ and at most 16 for $J^{-4}$.
 
-As $U\equiv J^4\pmod{y^k}$, multiplication by $J^{-4}$ recovers each $g_{i,j}$ with $0\le i<k$ from the coefficients $e_{i,j}$. In particular $|g_{i,j}|\le16B_*$. At row $k$, the same multiplication gives $g_{k,j}+4(R^2+|\sigma|^2)g_{0,j}/\tau$. The correction has modulus less than 17 since $1<R<2$, $|\sigma|\le1/4$, and $g_{0,j}=1$. Thus $|g_{k,j}|\le17B_*$. Sum the row-$k$ difference equation across the $m$ transitions. Since $r<k$,
+As $U\equiv J^4\pmod{y^k}$, multiplication by $J^{-4}$ recovers each $g_{i,j}$ with $0\le i<k$ from the coefficients $e_{i,j}$. In particular $`|g_{i,j}|\le16B_*`$. At row $`k`$, the same multiplication gives $`g_{k,j}+4(R^2+|\sigma|^2)g_{0,j}/\tau`$. The correction has modulus less than 17 since $`1\lt R<2`$, $`|\sigma|\le1/4`$, and $`g_{0,j}=1`$. Thus $`|g_{k,j}|\le17B_*`$. Sum the row-$`k`$ difference equation across the $m$ transitions. Since $r<k$,
 
 ```math
 \frac{m}{R}\le34B_*+16B_* m|\sigma/\tau|\le34B_*+320B_*^2.
 ```
 
-It follows that $L<2+68B_*+640B_*^2<2^{80}$. The same bound includes width 1 and the case $R\ge2$. There are at most $p$ strips in a period, so $h\le2^{80}p$. In the original coordinates this is $\gcd(u,v)\le2^{80}(w-v)$.
+It follows that $`L<2+68B_*+640B_*^2<2^{80}`$. The same bound includes width 1 and the case $R\ge2$. There are at most $p$ strips in a period, so $h\le2^{80}p$. In the original coordinates this is $\gcd(u,v)\le2^{80}(w-v)$.
 
 ## 4. Reflection and fairness when $u$ divides $v$
 

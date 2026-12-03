@@ -24,7 +24,7 @@ For positive integer weights, $Z_T(w)$ counts homomorphisms into the complete mu
 
 ## 1. Log-concavity for paths of odd edge length
 
-Write $w=(w_1,\ldots,w_q)^{\mathsf T}$, let $\mathbf 1$ denote the vector of ones, and use the transfer matrix $A_{ij}=w_j\mathbf 1_{\{i\ne j\}}$. Detailed balance $w_i A_{ij}=w_j A_{ji}$ makes $A$ self-adjoint for
+Write $w=(w_1,\ldots,w_q)^{\mathsf T}$, let $\mathbf 1$ denote the vector of ones, and use the transfer matrix $`A_{ij}=w_j\mathbf 1_{\{i\ne j\}}`$. Detailed balance $w_i A_{ij}=w_j A_{ji}$ makes $A$ self-adjoint for
 
 $$
 \langle f,g\rangle_w=\sum_{i=1}^q w_i f_i g_i,\qquad
@@ -33,7 +33,7 @@ $$
 
 The final identity follows by starting at one endpoint of the path. The weight of the first color is included in the inner product, and every transition supplies the weight of the next color.
 
-Let $D=\operatorname{diag}(\sqrt{w_1},\ldots,\sqrt{w_q})$. The symmetric matrix
+Let $`D=\mathop{\mathrm{diag}}\nolimits(\sqrt{w_1},\ldots,\sqrt{w_q})`$. The symmetric matrix
 
 $$
 DAD^{-1}=D(\mathbf 1\mathbf 1^{\mathsf T}-I)D
@@ -41,7 +41,7 @@ $$
 
 has one positive eigenvalue $\lambda$ and $q-1$ negative eigenvalues $\lambda_2,\ldots,\lambda_q$ by Sylvester's law of inertia. Indeed, $\mathbf 1\mathbf 1^{\mathsf T}-I$ has eigenvalue $q-1$ along $\mathbf 1$ and eigenvalue $-1$ on its orthogonal complement. The entries of $A^2$ are all positive. A walk of two edges between distinct colors can use a third color, and a walk returning to its starting color can use any other color. Perron–Frobenius for the nonnegative matrix $A$ with a positive power gives $|\lambda_j|<\lambda$ for $j=2,\ldots,q$.
 
-Choose an eigenbasis of $A$ orthonormal for $\langle\cdot,\cdot\rangle_w$, and write $b_j$ for the coordinate of $\mathbf 1$ on the $j$th eigenvector, with $j=1$ corresponding to $\lambda$. Define, for real $x\ge0$,
+Choose an eigenbasis of $A$ orthonormal for $\langle\cdot,\cdot\rangle_w$, and write $b_j$ for the coordinate of $\mathbf 1$ on the $`j`$th eigenvector, with $j=1$ corresponding to $\lambda$. Define, for real $x\ge0$,
 
 $$
 F(x)=\lambda b_1^2-\sum_{j=2}^q (-\lambda_j)b_j^2
@@ -49,7 +49,7 @@ F(x)=\lambda b_1^2-\sum_{j=2}^q (-\lambda_j)b_j^2
 L_{2p+1}=\lambda^{2p}F(p)\quad(p=0,1,2,\ldots).
 $$
 
-Every base $\lambda_j^2/\lambda^2$ lies strictly between zero and one. Its $x$th power is decreasing and strictly convex. Thus $F$ is nondecreasing and concave, and $F(x)\ge F(0)=L_1>0$. The function
+Every base $\lambda_j^2/\lambda^2$ lies strictly between zero and one. Its $`x`$th power is decreasing and strictly convex. Thus $F$ is nondecreasing and concave, and $F(x)\ge F(0)=L_1>0$. The function
 
 $$
 G(x)=2x\log\lambda+\log F(x)
@@ -67,14 +67,14 @@ $$
 
 Detailed balance for $A^d$ makes $\pi$ symmetric in $i,j$. With expectation denoted by $\mathbb E_\pi$, summing over the connector and the arms gives
 
-$$
+```math
 \begin{aligned}
 \frac{Z_T(w)}{L_d}
- &=\mathbb E_\pi\!\left[\frac{z_i^m z_j^k+z_j^m z_i^k}{2}\right]\\
- &\ge \mathbb E_\pi[(z_i z_j)^t]
+ &=\mathbb E_\pi\!\left[\frac{z_i^m z_j^k+z_j^m z_i^k}{2}\right]
+ \\ &\ge \mathbb E_\pi[(z_i z_j)^t]
  \ge \bigl(\mathbb E_\pi[z_i z_j]\bigr)^t.
 \end{aligned}
-$$
+```
 
 The first inequality is the arithmetic–geometric mean inequality. The second follows from convexity of $s^t$ for $s>0$, since each center has at least two arms and therefore $t\ge2$. Self-adjointness of $A$ gives
 
@@ -118,22 +118,22 @@ $$
 
 Order the color indices so that $w_1\le\cdots\le w_q$. Under $\pi$ with $d=1$, each pair of distinct colors occurs in both orders with equal mass. Let $(I,J)$ be the increasing rearrangement of this pair, so $I<J$ and $\mathbb P(I=i,J=j)=2w_iw_j/L_1$ for $i<j$. Put $Y_a=M_a(I)M_a(J)$ and $t_a=h_a/2$. Averaging the two orders of the endpoint colors and applying the arithmetic–geometric mean inequality gives
 
-$$
+```math
 \frac{Z_T(w)}{L_1}\ge \mathbb E\!\left[\prod_a Y_a^{t_a}\right].
-$$
+```
 
-Indeed, a length-$a$ arm contributes one factor of $M_a$ at its center. The product of the weights in the two orders contains exactly $h_a$ factors of each of $M_a(I)$ and $M_a(J)$. Taking the square root gives the exponent $t_a$.
+Indeed, a length-$`a`$ arm contributes one factor of $M_a$ at its center. The product of the weights in the two orders contains exactly $h_a$ factors of each of $M_a(I)$ and $M_a(J)$. Taking the square root gives the exponent $t_a$.
 
-For functions $f,g$ of $(I,J)$ that are nonincreasing in each coordinate, $\operatorname{Cov}(f,g)\ge0$. Conditional on $I=i$, the distribution of $J$ gives weights proportional to $w_j$ on $j>i$. This distribution is stochastically nondecreasing with $i$, since changing $i$ upward deletes smaller $j$ from the support. Hence the conditional means of $f$ and $g$ are both nonincreasing in $i$. At every fixed $i$, the conditional covariance is nonnegative by the one-variable covariance inequality for functions monotone in the same direction. The covariance of the conditional means is also nonnegative by that inequality, so the law of total covariance proves the assertion. The one-variable inequality follows by taking an independent copy $X'$ of $X$ and writing $2\operatorname{Cov}(u(X),v(X))=\mathbb E[(u(X)-u(X'))(v(X)-v(X'))]$.
+For functions $f,g$ of $(I,J)$ that are nonincreasing in each coordinate, $`\mathop{\mathrm{Cov}}\nolimits(f,g)\ge0`$. Conditional on $I=i$, the distribution of $J$ gives weights proportional to $w_j$ on $j>i$. This distribution is stochastically nondecreasing with $i$, since changing $i$ upward deletes smaller $j$ from the support. Hence the conditional means of $f$ and $g$ are both nonincreasing in $i$. At every fixed $i$, the conditional covariance is nonnegative by the one-variable covariance inequality for functions monotone in the same direction. The covariance of the conditional means is also nonnegative by that inequality, so the law of total covariance proves the assertion. The one-variable inequality follows by taking an independent copy $X'$ of $X$ and writing $`2\mathop{\mathrm{Cov}}\nolimits(u(X),v(X))=\mathbb E[(u(X)-u(X'))(v(X)-v(X'))]`$.
 
 Each $Y_a$ is positive and nonincreasing in both coordinates by the induction above. Products of these functions, including their positive powers, have the same monotonicity. Repeatedly applying the covariance inequality and then Jensen's inequality with $t_a\ge1$ yields
 
-$$
+```math
 \mathbb E\!\left[\prod_a Y_a^{t_a}\right]
 \ge \prod_a \mathbb E[Y_a^{t_a}]
 \ge \prod_a \bigl(\mathbb E[Y_a]\bigr)^{t_a}
 =\prod_a \left(\frac{L_{1+2a}}{L_1}\right)^{t_a}.
-$$
+```
 
 The final identity is the same transfer calculation as in Section 2 with $d=1$, because $M_a(i)M_a(j)$ is symmetric in the two colors.
 
@@ -159,11 +159,11 @@ $$
 
 Thus $r=M_2(i)/M_2(j)$ is a convex combination of $1$ and $y/x$, with weight $C/(C+xU)>1/2$ on $1$. In particular $1>r>(1+y/x)/2\ge\sqrt{y/x}$. Set $S=\sum_{b\ne i,j}w_b M_2(b)^k$ and $B=xM_2(i)^k$. Both are positive. The ratio of the remaining contributions is
 
-$$
+```math
 \frac{H(i)}{H(j)}
 =r^{m-2}\frac{S+yM_2(j)^k}{S+xM_2(i)^k}
 =\frac{S}{S+B}\,r^{m-2}+\frac{B}{S+B}\,\frac{y}{x}r^{m-2-k}.
-$$
+```
 
 The first value in this convex combination is at most one. The second is at most $(y/x)r^{-2}<1$, since $m\ge k$ and $r<1$. Hence $H(i)<H(j)$ for every $w_i>w_j$. If $w_i=w_j$, exchanging the two colors gives $H(i)=H(j)$.
 

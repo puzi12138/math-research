@@ -37,7 +37,7 @@ $$
 
 Every coefficient of $E$ is nonnegative. If every internal path contains an adjacent pair of initially blue vertices, each pair forces along its own path until all internal vertices of that path are blue. All forcing vertices used here have degree two, and their previously reached neighbors are blue. Thus an eligible $S$ together with such an internal set always succeeds.
 
-Fix $t\ge q/3$ and choose uniformly a $t$-element subset of the internal vertices. To bound the probability that a specified path contains no blue pair, first choose every internal vertex independently with probability $p=t/q$, then condition on choosing exactly $t$ vertices. The conditioned distribution is uniform. The integer $t$ is a mode of $\operatorname{Bin}(q,t/q)$, so the conditioning event has probability at least $1/(q+1)$. The case $t=q$ is included.
+Fix $t\ge q/3$ and choose uniformly a $t$-element subset of the internal vertices. To bound the probability that a specified path contains no blue pair, first choose every internal vertex independently with probability $p=t/q$, then condition on choosing exactly $t$ vertices. The conditioned distribution is uniform. The integer $t$ is a mode of $`\mathop{\mathrm{Bin}}\nolimits(q,t/q)`$, so the conditioning event has probability at least $1/(q+1)$. The case $t=q$ is included.
 
 Each subdivided path contains at least $h$ disjoint adjacent pairs. Under independent selection the probability that none of these pairs is entirely blue is at most
 
@@ -155,9 +155,9 @@ Theorem 1 applies to $H'$ and all its remaining long paths. The bound depends on
 
 **Corollary 3.** Let $(T_n)$ be a sequence of trees with $n\to\infty$ and let $\ell_n$ be the number of leaves of $T_n$. If
 
-$$
+```math
 \ell_n=o\!\left(\frac{\sqrt n}{\log n}\right),
-$$
+```
 
 then the ordinary zero forcing coefficients of $T_n$ are weakly unimodal for all sufficiently large $n$. Consequently, for each fixed integer $L$, only finitely many isomorphism types of trees with at most $L$ leaves can fail to have weakly unimodal coefficients.
 
