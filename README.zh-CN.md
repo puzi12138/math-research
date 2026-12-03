@@ -108,6 +108,15 @@
 
 ### 已有定理与反例
 
+<details>
+<summary><strong><a href="https://github.com/puzi12138/enclosing-triangle-stability/blob/main/README.zh-CN.md">用旋转三角形恢复凸体的稳定性</a></strong> · 已证明 · Proved</summary>
+
+固定等腰三角形，在每个转角量取它平移后包住凸体所需的最小尺度。若法向角与 π 的比为部分商有界的无理数，单位圆盘内两凸体在一致数据误差 $`\varepsilon`$ 下，最佳平移对齐后的最坏 Hausdorff 距离为 $`\varepsilon^{2/3}`$ 阶。对任意无理角，相邻的连分数收敛分母给出逐尺度双边界。
+
+[定理与证明](https://github.com/puzi12138/enclosing-triangle-stability/blob/529f1c3433e680b6688f65aaac3243ae81b51040/README.zh-CN.md)
+
+</details>
+
 <a name="m001"></a>
 
 <details>
