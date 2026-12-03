@@ -25,16 +25,18 @@ b_t(f)=\frac{\langle f,K^t f\rangle_w}{N_t}.
 
 The weighted symmetric form of $`A`$ is congruent to $`{\bf1}{\bf1}^{\mathsf T}-I`$. It has one positive and $`q-1`$ negative eigenvalues. The same inertia holds for odd powers. The orthogonal complement of $`F`$ for the form $`\langle \cdot,K^d\cdot\rangle_w`$ is negative definite because $`\langle F,K^dF\rangle_w\gt 0`$. Applying this to $`G-\langle F,K^dG\rangle_w F/\langle F,K^dF\rangle_w`$ gives
 
+**(1)**
+
 ```math
 \frac{Z_T}{\lambda^{d+S}N_d}\ \ge\ \sqrt{b_d(F)b_d(G)} .
-\tag{1}
 ```
 
 Under the symmetric endpoint law $`\pi_t(i,j)=w_i(K^t)_{ij}/N_t`$, $`b_t(f)=\mathbb E[f(I)f(J)]`$. At each vertex with at least two children assume either that all child messages $`f_l`$ are nonincreasing in color weight, or that the rooted child subtrees are mutually isomorphic. One can choose the alternative separately at each vertex. Then
 
+**(2)**
+
 ```math
 b_t\!\left(\prod_l f_l\right)\ \ge\ \prod_l b_t(f_l).
-\tag{2}
 ```
 
 In the first case, the positive functions $`f_l(I)f_l(J)`$ and their products are nonincreasing in each coordinate of the sorted pair. The association theorem for odd $`t`$ applies successively, including when color weights repeat. In the second case all messages equal some $`f`$; apply Jensen's inequality to the appropriate positive integer power of $`f(I)f(J)`$. Vertices with one child require no comparison, regardless of the ordering of its message. [Sorted endpoint association, §2](weighted-tree-colorings-endpoint-association.md#2-association-of-the-sorted-endpoint-colors)
@@ -58,21 +60,23 @@ b_t(Kf)=\frac{N_{t+2}}{N_t}\,b_{t+2}(f).
 
 Use this identity once per edge in (2), starting from (1). An edge at depth $`j`$ is reached after $`j`$ applications of the shift $`t\mapsto t+2`$. The empty products contribute $`b_t({\bf1})=1`$. Thus
 
+**(3)**
+
 ```math
 \frac{Z_T}{\lambda^{d+S}N_d}
 \ \ge\ \prod_{j\ge0}
 \left(\frac{N_{d+2j+2}}{N_{d+2j}}\right)^{m_j/2}.
-\tag{3}
 ```
 
 At unequal weights, (3) is strict for any nonpath under the local hypotheses of (2). Choose a vertex of greatest depth among those with at least two children, treating both base endpoints as depth zero. Each of its children starts a positive-length path arm. For either of two such arms define $`Y_a=M_a(I)M_a(J)`$. It strictly decreases under each genuine coordinate increase of a sorted pair of **weights**. All functions are constant on ties. On this finite partially ordered set one can therefore choose $`\epsilon\gt 0`$ so that $`Y_b-\epsilon Y_a`$ is still nonincreasing. Applying association to $`Y_a,Y_b-\epsilon Y_a`$ yields $`\mathrm{Cov}(Y_a,Y_b)\ge\epsilon\mathrm{Var}(Y_a)\gt 0`$. For the last inequality take two different-weight colors and pair each with the same third color; every off-diagonal pair has positive mass. This argument uses path messages only at the deepest split. With isomorphic children the strict Jensen inequality there gives the same conclusion. All remaining factors are positive.
 
 Suppose $`S=2k`$. A sufficient condition for (3) to compare $`T`$ to the path is
 
+**(4)**
+
 ```math
 P(z)=\sum_{j\ge0}m_j z^j-2\sum_{j=0}^{k-1}z^j\ \ge0
 \qquad(0\lt z\lt 1).
-\tag{4}
 ```
 
 Indeed, write $`C=\|\Pi_\lambda{\bf1}\|_w^2`$, where $`\Pi_\lambda`$ denotes orthogonal Perron projection. Since $`A^2`$ is positive for $`q\ge3`$, every other eigenvalue is $`-\lambda u_\nu`$ with $`0\lt u_\nu\lt 1`$. For odd $`d`$,
@@ -99,9 +103,10 @@ Integration from $`0`$ to $`-\log z`$, followed by division by $`1-z`$, yields (
 
 For a branched example, take any odd base connector, put two leaves at one end, and put a leaf and a two-edge connector at the other end. The far end of that two-edge connector has $`l`$ leaf children, with $`l\ge5`$ odd. Then $`s=(l+2,1,1,1)`$, $`m=(4,1,l)`$, and $`2\sum s_i^2-S^2=l^2-2l-11\gt 0`$. Still every depth prefix satisfies
 
+**(5)**
+
 ```math
 \sum_{j\lt r}m_j\ge\min(2r,S)\qquad(r\ge0,\ r\ \text{integer}).
-\tag{5}
 ```
 
 The coefficients of $`P(z)/(1-z)`$ are precisely the differences in (5) for $`r=1,2,\ldots`$. Hence (5) suffices.

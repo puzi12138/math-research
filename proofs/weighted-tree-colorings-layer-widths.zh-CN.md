@@ -24,23 +24,25 @@ N_t=\langle{\bf1},Q^t{\bf1}\rangle_w=\lambda^{-t}Z_{P_{t+1}},
 
 令 $`g_j`$ 是第 $`j`$ 层全体 $`H_v`$ 的几何平均。每个下一层顶点恰有一个父点，因此
 
+**(1)**
+
 ```math
 g_j=
 \left(\prod_{u\text{ 在第 }j+1\text{ 层}}(QH_u)^{1/c_{j+1}}\right)^{c_{j+1}/c_j}
 \ge (Qg_{j+1})^{c_{j+1}/c_j}.
-\tag{1}
 ```
 
 这里对 $`Q`$ 的每一行使用广义 Hölder 不等式 $`Q(\prod H_u^{1/m})\le\prod(QH_u)^{1/m}`$，其中 $`m=c_{j+1}`$。第 $`j`$ 层提前终止的枝贡献空乘积。令 $`f_h={\bf1}`$、$`f_j=(Qf_{j+1})^{c_{j+1}/c_j}`$，其中 $`1\le j\lt h`$。对任意正层宽均有 $`g_j\ge f_j`$。
 
 记基路径长为 $`d`$，$`S=\sum_jc_j`$，两端外向消息乘积分别为 $`F,G`$。在对称的端点颜色分布 $`\pi_t(i,j)=w_i(Q^t)_{ij}/N_t`$ 下，把基路径倒转前后的两项配对，用算术–几何平均不等式得到
 
+**(2)**
+
 ```math
 \frac{Z_T}{\lambda^{d+S}N_d}
 =\mathbb E_{\pi_d}[F(I)G(J)]
 \ge b_d(\sqrt{FG})
 \ge b_d\!\left((Qf_1)^{c_1/2}\right).
-\tag{2}
 ```
 
 最后一步用到 $`FG=\prod_{u\text{ 在第 }1\text{ 层}}QH_u`$，再用一次 Hölder。这个只依赖层宽的递归下界也适用于存在下降的正层宽序列。
@@ -49,21 +51,23 @@ g_j=
 
 注意 $`b_t(Y)=\mathbb E_{\pi_t}[Y(I)Y(J)]`$。对任意实数 $`a\ge1`$，Jensen 不等式给出 $`b_t(Y^a)\ge b_t(Y)^a`$。自伴性给出 $`b_t(QY)=(N_{t+2}/N_t)b_{t+2}(Y)`$。在定理第一种条件下，式 (2) 的首指数和各层宽比均至少为一。逐层使用这两个公式得到
 
+**(3)**
+
 ```math
 \log\frac{Z_T}{\lambda^{d+S}N_d}
 \ge\frac12\sum_{j=0}^{h-1}c_{j+1}\Delta_j,\qquad
 \Delta_j=\log\frac{N_{d+2j+2}}{N_{d+2j}} .
-\tag{3}
 ```
 
 奇数 $`d`$ 时，$`\Delta_j`$ 非负且非增。实际上，$`Q`$ 相似于 $`(vv^{\mathsf T}-\mathrm{diag}(w))/\lambda`$，其中 $`v_i=\sqrt{w_i}`$，恰有一个正特征值 $`1`$。由于 $`Q^2`$ 逐项为正，其他特征值均在 $`(-1,0)`$。对非负整数 $`x`$ 有谱表示 $`N_{d+2x}=C-\sum_\nu a_\nu u_\nu^{2x}`$，其中 $`C\gt 0,\ a_\nu\ge0,\ 0\lt u_\nu\lt 1`$。右边延拓到实数 $`x\ge0`$ 后保持为正、非减且凹，对数仍凹。这就给出了所需的增量次序。对任意非负实数 $`m_j`$ 满足 $`\sum_jm_j=S=2K`$，按前缀和分部求和可得
+
+**(4)**
 
 ```math
 \sum_{j\lt r}m_j\ge\min(2r,S)\quad(r\ge1)
 \quad\Longrightarrow\quad
 \frac12\sum_jm_j\Delta_j\ge\sum_{j\lt K}\Delta_j
 =\log(N_{d+S}/N_d).
-\tag{4}
 ```
 
 此处深度下标从零开始，式 (4) 中的 $`r`$ 为整数。因为 $`n=1+d+S`$ 为偶数，$`S`$ 为偶数。每个非空层的大小至少为二，取 $`m_j=c_{j+1}`$ 即满足式 (4)，从而完成弱比较。

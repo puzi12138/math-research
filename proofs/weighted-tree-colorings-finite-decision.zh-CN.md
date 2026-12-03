@@ -21,9 +21,11 @@
 * 由 $`\lambda\ge M`$ 时的路径极小性，失败时 $`\lambda<M`$，且 $`M>1`$。若 $`M\le1`$，最大权至多等于其余权之和，已在该定理范围内。[Perron 权重条件](weighted-tree-colorings-perron.zh-CN.md)
 * 当 $`M\ge10^{20}`$ 时已有严格比较，所以失败时 $`M<10^{20}`$。[绝对主导色定理](weighted-tree-colorings-dominant-color.zh-CN.md)
 * 取 $`\delta=10^{-67}`$。若第三色及以下的权重总和至多为 $`\delta w_2`$，则任意非路径的比较严格成立，覆盖所有 $`w_1/w_2`$、全部树阶和任意色数。因而在失败情形 $`p_2<1/(1+\delta)`$，进而
+
+**(1)**
+
 ```math
  \rho\ge1-p_2>\frac{\delta}{1+\delta}.
-\tag{1}
 ```
 此处用 $`\sum_{i\ge2}p_i^2\le p_2`$。近两色定理先在前两权之比的紧区间用孤立稀色点的两种暂定标记证明，再以七、八边段的凸组合处理任意长段，最后与绝对主导色定理拼接。[近两色全树定理和有效常数](weighted-tree-colorings-two-color-boundary.zh-CN.md)
 
@@ -43,16 +45,20 @@
  c=\sum_i\pi_i\{\log(PY)_i-(P\log Y)_i\}.
 ```
 对于有 $`L`$ 片叶的树，平稳树链的叶条件化给出
+
+**(2)**
+
 ```math
  \log(Z_T/Z_{P_n})\ge Lc-2\log(1+t).
-\tag{2}
 ```
 具体地，取 Perron 向量 $`u_i\propto1/Y_i`$，设 $`g_i=\log u_i-\mathbb E_\pi\log u`$。同阶各树相差的因子是 $`\mathbb E_T\exp(\sum_v(\deg(v)-2)g(C_v))`$，其中各子点依 $`P`$ 分支取色。给定所有非叶颜色，先独立积分各片叶子，再用 Jensen，这一因子的对数至少为 $`Lc`$。路径只有两端的因子 $`e^{-g}`$，乘积至多为 $`(\max Y/\min Y)^2\le(1+t)^2`$。[树链恒等式](weighted-tree-colorings-leaf-bound.zh-CN.md)
 
 下证在剩余区域中
+
+**(3)**
+
 ```math
  c\ge\frac{\rho}{1152\sqrt M}.
-\tag{3}
 ```
 因为 $`(-\log y)''\ge1/Y_1^2`$ 在所有 $`Y`$ 值之间成立，各行的 Jensen 差至少是该行 $`Y`$ 方差除以 $`2Y_1^2`$。在第 $`i`$ 个余色行，仅保留方差中主色与另一个余色 $`j\ne i`$ 的项。代入 $`\pi_i,P_{i1},P_{ij}`$，再用 $`1/(1-a_i)\ge1`$，得
 ```math

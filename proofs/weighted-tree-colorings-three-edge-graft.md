@@ -31,10 +31,11 @@ Starting with $`f=\mathbf 1`$, inductively these identities give both $`M_\ell(i
 
 Let $`X`$ be the path contribution of the moved arm, $`F`$ the product of the contributions of the arms that stay at $`u`$, and $`Y`$ the product of the contributions of the arms at $`v`$ other than the arm to $`z`$. Vector products are coordinatewise. In particular, $`X,F,Y`$ are positive and nonincreasing in the weight order. Conditioning on the color $`r`$ of $`v`$ gives
 
+**(1)**
+
 ```math
 \Delta=Z_T(w)-Z_{T'}(w)
 =\sum_r w_rY_r\left[M_1(r)(A^3(FX))_r-(AX)_r(A^3F)_r\right].
-\tag{1}
 ```
 
 In $`T`$, the moved arm is counted at the end of the three-edge path from $`v`$ to $`u`$. In $`T'`$, it is counted at the endpoint of the edge from $`v`$ to $`z`$.
@@ -43,9 +44,10 @@ In $`T`$, the moved arm is counted at the end of the three-edge path from $`v`$ 
 
 For a set of colors $`J`$, put $`E_J=\sum_{a<b,\ a,b\notin J}w_aw_b`$, and write $`e_2=E_\varnothing`$. Summing the length-three color walks gives $`A^3=e_2A+C`$, where
 
+**(2)**
+
 ```math
 C_{ii}=2w_i E_{\{i\}},\qquad C_{ij}=w_j E_{\{i,j\}}\quad(i\ne j).
-\tag{2}
 ```
 
 For $`i\ne j`$, the two intermediate colors are distinct. They may both be outside $`\{i,j\}`$, exactly one may be outside, or the two may be $`j,i`$ in that order. Consequently
@@ -60,30 +62,33 @@ When $`i=j`$, each distinct pair of intermediate colors outside $`\{i\}`$ has tw
 
 The part of (1) obtained by replacing $`A^3`$ by $`e_2 A`$ is
 
+**(3)**
+
 ```math
 e_2\sum_r w_r Y_r
 \sum_{\substack{i\lt j\\i,j\ne r}}w_iw_j(F_i-F_j)(X_i-X_j).
-\tag{3}
 ```
 
 All terms are nonnegative by the weight order. If the weights are unequal, choose $`i<j`$ with $`w_i<w_j`$ and take any third color for $`r`$. The moved arm has positive length, and at least one positive-length arm stays at $`u`$. Therefore $`X_i>X_j`$ and $`F_i>F_j`$, so (3) is strictly positive.
 
 To handle the contribution of $`C`$, replace $`A^3`$ by $`C`$ in (1) and expand. For fixed $`r,i`$ the terms are $`w_rY_rC_{ri}F_i\sum_{j\ne r}w_j(X_i-X_j)`$. For the diagonal, sum the terms from roots $`i`$ and $`j`$ for the pair $`i<j`$ to get
 
+**(4)**
+
 ```math
 2w_iw_j(X_i-X_j)
 \left(w_i E_{\{i\}}Y_iF_i-w_j E_{\{j\}}Y_jF_j\right).
-\tag{4}
 ```
 
 Use $`E_{\{i\}}=E_{\{i,j\}}+w_j\sum_{h\ne i,j}w_h`$ and its version with $`i,j`$ interchanged. The terms containing $`\sum_{h\ne i,j}w_h`$ are nonnegative because they contain the factor $`Y_iF_i-Y_jF_j\ge0`$. The remaining terms contain $`E_{\{i,j\}}`$.
 
 For the off-diagonal part, keep $`r`$ fixed and pair the two orientations of $`i<j`$ outside $`r`$. Their sum is
 
+**(5)**
+
 ```math
 w_rw_iw_jY_r(X_i-X_j)
 \left(E_{\{r,i\}}F_i-E_{\{r,j\}}F_j\right).
-\tag{5}
 ```
 
 Use $`E_{\{r,i\}}=E_{\{r,i,j\}}+w_j\sum_{h\notin\{r,i,j\}}w_h`$ and its version with $`i,j`$ interchanged. The terms involving the common factor $`E_{\{r,i,j\}}`$ are nonnegative because $`F_i-F_j\ge0`$.
@@ -92,13 +97,14 @@ Use $`E_{\{r,i\}}=E_{\{r,i,j\}}+w_j\sum_{h\notin\{r,i,j\}}w_h`$ and its version 
 
 The remaining diagonal terms for $`i,j`$ select two further colors from $`E_{\{i,j\}}`$. The remaining off-diagonal terms for $`i,j`$ select the root $`r`$ and a further color from the sum outside $`\{r,i,j\}`$. Group by the resulting set $`Q`$ of four colors. After taking out the positive factor $`\prod_{h\in Q}w_h`$, the group contributes
 
+**(6)**
+
 ```math
 \sum_{\substack{i\lt j\\ i,j\in Q}}(X_i-X_j)
 \left[
 (w_j F_i-w_i F_j)\sum_{r\in Q\setminus\{i,j\}}Y_r
 +2(w_iF_iY_i-w_jF_jY_j)
 \right].
-\tag{6}
 ```
 
 The first term in brackets sums the two available roots in (5). The second is the remainder from (4). For $`q=3`$ there are no such groups.

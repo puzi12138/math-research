@@ -12,9 +12,10 @@
 
 Put $g=\gcd(r,m)$, $d=r/g$, and $M=m/g$. If
 
+**(1)**
+
 $$
 d\le5\qquad\text{or}\qquad M>12\lfloor d/3\rfloor,
-\tag{1}
 $$
 
 then $X$ and $Y$ are each uniform on their own supports. This includes $`\{0,3,7,14\}`$ and its positive integer dilates, and every support of the displayed form with $m\ge4r$. For $m>4r$ the second condition applies. At $m=4r$ one has $d=1$.
@@ -37,17 +38,19 @@ It suffices to show $a=1$. Then the original factor $A$ has integer coefficients
 
 Suppose instead that $0<a<1$. Extend $b_n,c_n$ by zero outside their supports. The coefficient recurrence is
 
+**(2)**
+
 $$
 c_n=b_n+a b_{n-d}+b_{n-M}+b_{n-2M}.
-\tag{2}
 $$
 
 Let $e_j$ be the least exponent in the support of $B$ congruent to $jd$ modulo $M$, when it exists. One has $e_0=0$. If $e_j$ exists, then $c_{e_j+d}=1$ and its contribution $a b_{e_j}$ is strictly between $0$ and $1$. At least one of the other three terms in (2) is positive, so $e_{j+1}$ exists and is at most $e_j+d$. All classes occur because $\gcd(d,M)=1$. Extend $e_j$ periodically with period $M$. Then
 
+**(3)**
+
 $$
 D_j=\frac{e_j+d-e_{j+1}}{M}\in\mathbb Z_{\ge0},
 \qquad \sum_{j=0}^{M-1}D_j=d .
-\tag{3}
 $$
 
 If $D_j>0$, then $e_{j+1}-d<e_j$ is below the minimum in the previous residue class. At $n=e_{j+1}$, all terms in (2) except $b_{e_{j+1}}$ vanish, so $b_{e_{j+1}}=1$. A drop of size $1$ or $2$ would place this unit contribution at degree $e_j+d$ alongside $a b_{e_j}>0$. Hence every positive $D_j$ is at least $3$. This already rules out $d=1,2$.
@@ -64,10 +67,11 @@ gives $`|\sigma(a)|\mathop{\mathrm{diam}}\nolimits(E)\le3\mathop{\mathrm{diam}}\
 
 Lay out the coefficients in an array by writing $b_{i,j}=b_{iM+jd}$ and $c_{i,j}=c_{iM+jd}$, for $i,j\in\mathbb Z$. In these coordinates (2) becomes
 
+**(4)**
+
 $$
 c_{i,j}=b_{i,j}+b_{i-1,j}+b_{i-2,j}+a b_{i,j-1},
 \qquad b_{i,j+M}=b_{i+d,j}.
-\tag{4}
 $$
 
 The lowest occupied row in column $j$ is $(e_j-jd)/M$. By (3) it is nonincreasing, drops a total of $d$ over a period, and has at most $\lfloor d/3\rfloor$ drops per period. Consider a block of $k$ consecutive columns at one height, beginning just after a drop. Use local coordinates $0\le j<k$ with bottom row $0$. Column $-1$ then has lowest occupied row at least $3$. The argument following (3) gives $b_{0,0}=1$. Equation (4) gives $b_{1,0}=b_{2,0}=0$, since $b_{0,0}$ contributes $1$ to both corresponding product coefficients. The coefficients $c_{i,j}$ for $i=0,1,2$ and $0\le j<k$ all equal $1$, since each is positive through the occupied bottom entry of its column.
@@ -89,9 +93,10 @@ $$
 
 This array has absolute values at most $1$. The array $\Delta$ is bounded because the original factor has only finitely many coefficients. Thus convolution with the Fourier coefficients of $U/F$ is absolutely convergent, and the identity $U=(U/F)F$ gives
 
+**(5)**
+
 $$
 |(U*\Delta)_{i,j}|<38R^3.
-\tag{5}
 $$
 
 In the selected block, column differences below row $0$ vanish. Work modulo $y^3$ and set $T_j(y)=\sum_{i=0}^2\Delta_{i,j}y^i$. The entries at the start give $T_0=1$. The first three product rows are constant through the block, so $H T_j=-\lambda T_{j-1}$ for $1\le j<k$. Since $(1-y)H(y)=1-y^3$,
@@ -110,9 +115,10 @@ Consequently
 
 For $j\ge12$ put $A_j=(j-2)(j-3)/2\ge45$ and $b=(j-3)/2\ge9/2$. On $1\le t\le9$, the derivative of $t^b(A_j-2t)$ is positive, since $bA_j-2(b+1)t\ge27b-18>0$. At $t=R^2$, the absolute value of the displayed array entry divided by $R^3$ is therefore at least $A_j-2\ge43$, contradicting (5). Hence $k\le12$. Summing the block lengths over a period proves
 
+**(6)**
+
 $$
 M\le12\lfloor d/3\rfloor.
-\tag{6}
 $$
 
 This excludes every putative counterexample satisfying the second condition of (1).
@@ -127,10 +133,11 @@ For $3\le d\le5$, (3) forces exactly one drop in a period, of depth $d$. If the 
 
 Each element of $\mathcal S$ has a unique form $iM+jd$ with $0\le j<M$ and $i\ge0$. Define the reference series
 
+**(7)**
+
 $$
 L_d(x)=\frac{1-x^{dM}}{(1-x^d)(1-x^M)}
 -\sum_{k=3}^{d-1}x^{kM}.
-\tag{7}
 $$
 
 The fraction is the indicator series of $\mathcal S$. We show that $C\le L_d$ coefficientwise and the two agree through degree $dM$.
@@ -248,6 +255,8 @@ $$
 
 The hats on the right refer to angle $\theta$, with normalized circle measure. Put $\ell_s=|s+1/2|$, $h=b^2$, and $\mathcal M(u)=(u+x_0)(u-x_0)^2/2$. For $h\ne x_0$ the three sums needed below are
 
+**(8)**
+
 $$
 \begin{aligned}
 \sum_s\ell_s g_s(b)^2
@@ -257,7 +266,6 @@ $$
 \sum_s\ell_s|\partial_b g_s(b)|^2
 &=\tfrac32(3h^2+x_0^2).
 \end{aligned}
-\tag{8}
 $$
 
 To derive them, take real $v$ near $b$ in the same region, put $u=bv$, and use $\sum_{j\ge0}(j+1/2)q^j=(1+q)/(2(1-q)^2)$. Then

@@ -27,8 +27,10 @@ Q(x)Q(1/x)=C(x)C(1/x),
 比较常数项即得 $`\sum_n q_n^2=\sum_n c_n^2=M`$。因此
 
 
+**(1)**
+
 ```math
-\sum_n q_n(q_n-1)=0. \tag{1}
+\sum_n q_n(q_n-1)=0.
 ```
 
 
@@ -66,9 +68,11 @@ q_w=\sum_{e\in\mathrm{supp}\,P}p_e b_e .
 若有不公平分解，$`J=\{n:q_n\notin\{0,1\}\}`$ 非空。用 $`r_2`$ 记 $`L`$ 的复嵌入对数。以下严格不等式的和遍历全部 $`d`$ 个嵌入，包括每对的两个成员：
 
 
+**(2)**
+
 ```math
 \sum_{n\in J}\sum_\sigma (\mathrm{Im}\,\sigma(q_n))^2
- > \frac{d|J|}{4}. \tag{2}
+ > \frac{d|J|}{4}.
 ```
 
 

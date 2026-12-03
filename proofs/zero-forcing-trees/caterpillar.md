@@ -31,12 +31,14 @@ The local generating polynomials count colorings by their number of blue vertice
 
 **Theorem 1.** Start with $(U,V,W)=(1,0,0)$. For $i=1,\ldots,m$ replace these three polynomials simultaneously by
 
+**(1)**
+
 $$
 \begin{aligned}
 U'&=C_iU+(C_i+D_i)V+A_iW,\\
 V'&=A_iU+(A_i+B_i)V,\\
 W'&=(B_i+D_i)U+B_iW.
-\end{aligned} \tag{1}
+\end{aligned}
 $$
 
 After the final step, $Z_T(x)=U+V$.
@@ -47,9 +49,11 @@ A *fort* is a nonempty vertex set $F$ such that every vertex outside $F$ has eit
 
 For a fixed coloring with $d_i\le1$, a white fort exists exactly when there is a nonzero binary sequence $s_1,\ldots,s_m$ satisfying $s_0=s_{m+1}=0$ and
 
+**(2)**
+
 $$
 s_i\le e_i,\qquad
-s_i=0,\ d_i=0\ \Longrightarrow\ s_{i-1}=s_{i+1}. \tag{2}
+s_i=0,\ d_i=0\ \Longrightarrow\ s_{i-1}=s_{i+1}.
 $$
 
 To see necessity, put $s_i=1$ when $v_i$ is in the fort. Every leaf of a selected spine vertex must also belong to the fort, since otherwise that leaf outside the fort would have exactly one neighbor in it. Hence $s_i\le e_i$. At an unselected spine vertex with no white leaf, its two spine neighbors cannot contribute exactly one fort neighbor, giving (2). A fort cannot consist of leaves alone, because each cluster contains at most one white leaf.
@@ -64,8 +68,10 @@ We count colorings for which (2) has no nonzero solution. While reading letters 
 
 Initially this set is $`\{(0,0,0),(0,1,0)\}`$. For the letter $(e_i,d_i)$, try $`r=s_{i+1}\in\{0,1\}`$. A triple $(p,q,z)$ gives the new triple $(q,r,\max(z,q))$ exactly when
 
+**(3)**
+
 $$
-q\le e_i,\qquad q=1\ \text{or}\ d_i=1\ \text{or}\ p=r. \tag{3}
+q\le e_i,\qquad q=1\ \text{or}\ d_i=1\ \text{or}\ p=r.
 $$
 
 If $(0,0,1)$ occurs, there is already a nonempty admissible fort projection that can be completed by zeros, so discard that coloring. A set of possible triples is processed as one state. Thus a coloring with several possible forts is never counted more than once.
@@ -96,9 +102,11 @@ Now let $u_1,\ldots,u_s$, $s\ge1$, be the multi-leaf spine vertices, with $a_i\g
 
 Let $Q_T(y)=y^n Z_T(1/y)$ count successful initial colorings by the number of white vertices, where $n=|V(T)|$. Put $H_0(y)=0$ and, for $q\ge1$,
 
+**(4)**
+
 $$
 H_q(y)=\sum_{j=1}^{q}\binom{j-1}{q-j}y^j,\qquad
-R_q(y)=(1+y)^q-H_q(y). \tag{4}
+R_q(y)=(1+y)^q-H_q(y).
 $$
 
 Binomial coefficients outside their usual range are zero. An interval is called *open* when it has positive length, its two endpoint vertices are white, and no two adjacent internal vertices are blue. Here the word “internal” refers to vertices of the interval, rather than to the two multi-leaf endpoints.
@@ -119,13 +127,15 @@ Conversely, two marks in one open component produce a fort. Select their white l
 
 The number of open interval colorings with $j$ white vertices is $\binom{j-1}{q-j}$, because the blue vertices must occupy distinct gaps between consecutive white vertices. Thus, if $J$ is a set of open intervals and $`\mathop{\mathrm{comp}}\nolimits([s],J)`$ is the set of components of the corresponding subgraph of the path on $[s]$, then
 
+**(5)**
+
 ```math
 Q_T(y)=(1+y)^s
 \sum_{J\subseteq[s-1]}
 \left(\prod_{i\in J}H_{q_i}(y)\right)
 \left(\prod_{i\notin J}R_{q_i}(y)\right)
 \prod_{C\in\mathop{\mathrm{comp}}\nolimits([s],J)}
-\left(1+y\sum_{i\in C}a_i\right). \tag{5}
+\left(1+y\sum_{i\in C}a_i\right).
 ```
 
 The factor $(1+y)^s$ chooses the initial colors of the multi-leaf vertices. Formula (5) holds for arbitrary nonnegative gap lengths, independently of the short-gap assumption.

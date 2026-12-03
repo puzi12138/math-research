@@ -16,8 +16,10 @@ $$
 
 where binomial coefficients outside their usual range are zero. Then
 
+**(1)**
+
 $$
-Q_T(y)=(1+y)^2\left[(1+ay)(1+by)(1+y)^q-ab y^2H_q(y)\right]. \tag{1}
+Q_T(y)=(1+y)^2\left[(1+ay)(1+by)(1+y)^q-ab y^2H_q(y)\right].
 $$
 
 The sequences of coefficients of $Q_T$ and $Z_T$ are log-concave and weakly unimodal. The first proof below establishes unimodality directly, and the final section proves log-concavity.
@@ -91,9 +93,11 @@ Each factor is nonnegative and nonincreasing on this range. Thus $g$ is log-conc
 
 Write $b_j=\binom qj$, extended by zero, and put $P=(1+y)^q$, $B=yP$ and $C=y^2R_q$. The bracket in (1) is $F=P+(a+b)B+abC$. We use two inequalities. For all applicable indices,
 
+**(2)**
+
 $$
 b_j r_{j+1}\le b_{j+1}r_j,\qquad
-b_{j+2}r_{j-1}\le b_{j+1}r_j. \tag{2}
+b_{j+2}r_{j-1}\le b_{j+1}r_j.
 $$
 
 The first follows by double-counting inclusions in the downward-closed family of successful white sets. For the second, put $t=q-j$. Every successful $(t+1)$-element blue set contains a successful subset of size at most two, so at least $t-1$ of its $t$-element subsets are successful. Each successful $t$-set has at most $q-t$ supersets of size $t+1$. Hence $(t-1)r_{j-1}\le(q-t)r_j$. For $t\ge2$ this implies the displayed inequality because $b_{j+2}/b_{j+1}=(t-1)/(q-t+2)$. The cases $t=0,1$ and out-of-range indices hold directly.

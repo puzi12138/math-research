@@ -14,9 +14,11 @@ A middle vertex of a diameter is within distance $`\lceil\mathrm{diam}(T)/2\rcei
 
 Divide all weights by the Perron eigenvalue of $`A_{ij}=w_j{\bf1}_{i\ne j}`$, and use $`w_i,A`$ for the rescaled quantities. This multiplies the partition function of each $`n`$-vertex tree by $`\lambda^{-n}`$, where $`\lambda`$ is the original Perron eigenvalue. The rescaled matrix has Perron eigenvalue one throughout Sections 1–3. Write $`\int f=\sum_iw_if_i`$, $`W=\int1`$, $`M_j=A^j{\bf1}`$, and $`N_j=\int M_j=Z_{P_{j+1}}`$. In particular $`N_0=W`$. The matrix is self-adjoint for $`\langle f,h\rangle=\int fh`$. Its symmetric conjugate is congruent to $`{\bf1}{\bf1}^{\mathsf T}-I`$, and $`A^2`$ is entrywise positive. All other eigenvalues are therefore $`-t`$ with $`0\lt t\lt 1`$. The Perron vector $`p_i=1/(1+w_i)`$ has $`\int p=1`$ by the secular equation. Hence
 
+**(1)**
+
 ```math
  N_j=C+(-1)^j B_j,\qquad B_j=\sum_t c_t t^j,\qquad
- C=\frac{(\int p)^2}{\int p^2}\gt 1.                                           \tag{1}
+ C=\frac{(\int p)^2}{\int p^2}\gt 1.
 ```
 
 Here $`c_t\ge0`$ is the squared norm of the projection of $`{\bf1}`$ on the corresponding eigenspace. The bound on $`C`$ follows from $`0\lt p_i\lt 1`$. At unequal weights at least one $`c_t`$ is positive, since the row sums of $`A`$ are unequal. In particular $`N_1\lt C`$, $`N_j\le W`$, and $`N_j\le N_2`$ for $`j\ge2`$.

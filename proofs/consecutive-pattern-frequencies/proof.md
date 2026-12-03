@@ -32,25 +32,31 @@ For $`\pi\in\mathcal A_n`$ let $`K`$ be its number of ascents, and let $`L`$ and
 
 The allowed length-three patterns are exactly $`213`$, $`231`$ and $`321`$. A noninitial ascent closes exactly one window, of pattern $`213`$, and a nonfinal ascent starts exactly one window, of pattern $`231`$. Therefore, for every $`n\ge3`$ and every $`\pi\in\mathcal A_n`$,
 
+**(1)**
+
 ```math
 N_{213}=K-L,\qquad N_{231}=K-R,\qquad
-N_{321}=S-2+L+R. \tag{1}
+N_{321}=S-2+L+R.
 ```
 
 The last identity follows because the three counts sum to $`n-2`$. In particular,
 
+**(2)**
+
 ```math
 S-2\le N_{321}\le S,\qquad
-|N_{213}-N_{231}|\le1. \tag{2}
+|N_{213}-N_{231}|\le1.
 ```
 
 ## 2. Counting by the number of unpaired positions
 
 Let $`a_{n,s}`$ count the permutations in $`\mathcal A_n`$ with $`S=s`$. We prove that there exist absolute constants $`b,B,\eta\gt 0`$ such that, for all sufficiently large $`n`$,
 
+**(3)**
+
 ```math
 \Pr\!\left(b\frac n{\log n}\le S\le B\frac n{\log n}\right)
-\ge1-e^{-\eta n}. \tag{3}
+\ge1-e^{-\eta n}.
 ```
 
 **Upper bound.** Write each ascending pair as $`(x,h)`$, where $`x\lt h`$. If the pair has a successor $`z`$, the window $`(x,h,z)`$ must be $`231`$, and hence $`z\lt x`$. Delete the right endpoint $`h`$ of every ascending pair. The remaining values occur in strictly decreasing order. Indeed, consecutive retained values were either adjacent and descending, or appeared as $`x,h,z`$ and satisfy $`z\lt x`$.
@@ -59,8 +65,10 @@ If two consecutive retained values $`x,y`$ are both left endpoints of ascending 
 
 For fixed $`s`$ and $`k=(n-s)/2`$, assign each of the $`n`$ values one of three identities, namely left endpoint, right endpoint, or singleton. This has at most $`3^n`$ possibilities. For each such assignment the retained values are forced into decreasing order. Assign each of the $`k`$ right endpoints to one of the $`s+1`$ slots, then place the assigned values in increasing order. An assignment determines at most one original permutation, even if it fails to produce a valid one. Thus, whenever $`s`$ is feasible,
 
+**(4)**
+
 ```math
-a_{n,s}\le 3^n(s+1)^{(n-s)/2}. \tag{4}
+a_{n,s}\le 3^n(s+1)^{(n-s)/2}.
 ```
 
 **Lower bound.** Choose an integer $`s_0`$ of the same parity as $`n`$ with $`|s_0-n/\log n|\le2`$. Put $`k=(n-s_0)/2`$ and $`g=s_0+1`$. For large $`n`$ we have $`k\ge g`$. Choose nonnegative integers $`q_1,\ldots,q_g`$ with sum $`k`$ and differing by at most one. Put the smallest $`n-k`$ values in decreasing order, using $`q_i`$ of them as consecutive left endpoints in slot $`i`$ and inserting one singleton between successive slots. Partition the largest $`k`$ values into labeled groups of sizes $`q_i`$. Sort each group increasingly and insert its entries immediately after the corresponding left endpoints.
@@ -76,30 +84,36 @@ a_n\ge\frac{k!}{\prod_{i=1}^g q_i!}
 
 There is therefore an absolute $`C_0\gt 0`$ for which, for all sufficiently large $`n`$,
 
+**(5)**
+
 ```math
 \log a_n\ge H-C_0 n,\qquad
-H=\frac n2\log\!\left(\frac n{\log n}\right). \tag{5}
+H=\frac n2\log\!\left(\frac n{\log n}\right).
 ```
 
 To see the last estimate, use $`s_0=n/\log n+O(1)`$, $`g=n/\log n+O(1)`$ and $`k=n/2+O(n/\log n)`$ in $`k\log(g/(2e))`$.
 
 **Tail comparison.** Put $`L_n=\log n`$. If $`s\le bn/L_n`$, inequality (4) gives
 
+**(6)**
+
 ```math
 \log a_{n,s}
-\le H+n\log3+\frac n2\log\!\left(b+\frac{L_n}{n}\right). \tag{6}
+\le H+n\log3+\frac n2\log\!\left(b+\frac{L_n}{n}\right).
 ```
 
 Choose a fixed $`b\gt 0`$ small enough that, for all sufficiently large $`n`$, the right-hand side is at most $`H-(C_0+2)n`$.
 
 For the other tail, let $`s\ge Bn/L_n`$ and set $`z=(s+1)L_n/n`$. For any fixed $`B\gt 0`$ and all sufficiently large $`n`$, $`\log(s+1)\ge L_n/2`$. Therefore
 
+**(7)**
+
 ```math
 \begin{aligned}
 \frac{n-s}{2}\log(s+1)
 &=H+\frac n2\log z-\frac s2\log(s+1)
 \\ &\le H+\frac n2\left(\log z-\frac z2\right)+\frac{L_n}{4}.
-\end{aligned} \tag{7}
+\end{aligned}
 ```
 
 The function $`\log z-z/2`$ decreases to $`-\infty`$ for $`z\ge2`$. Choose a fixed sufficiently large $`B`$ so that (4) and (7) again give $`\log a_{n,s}\le H-(C_0+2)n`$ for all sufficiently large $`n`$. In both tails, a zero count is harmless. Dividing by (5) and summing over at most $`n+1`$ values of $`s`$ proves (3), for example with any fixed $`0\lt \eta\lt 2`$ once $`n`$ is sufficiently large. $`\square`$
@@ -127,12 +141,14 @@ F_{n,j}(u)=\sum_{\substack{\pi\in\mathcal A_n\\ \pi_n=j}}u^{N_{321}(\pi)},
 
 and let $`w_1=u`$ and $`w_r=1`$ for $`r\ge2`$. For $`n\ge4`$,
 
+**(8)**
+
 ```math
 \begin{aligned}
 F_{n,1}(u)&=\sum_{r=1}^{n-1}w_rF_{n-1,r}(u),
 \\ F_{n,j}(u)&=\sum_{r=1}^{j-2}w_rF_{n-2,r}(u)
 \quad(2\le j\le n).
-\end{aligned} \tag{8}
+\end{aligned}
 ```
 
 Empty sums are zero. The initial rows in increasing final-value order are $`(1,1)`$ at $`n=2`$ and $`(1+u,0,1)`$ at $`n=3`$.

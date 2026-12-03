@@ -13,8 +13,10 @@ Here the designated color is indexed by $`0`$. Thus $`\rho>0`$ is the probabilit
 
 **Theorem.** If $`X/S\ge10^{20}`$, every nonpath tree $`T`$ with $`n`$ vertices and $`L`$ leaves satisfies
 
+**(1)**
+
 ```math
-\log\frac{Z_T}{Z_{P_n}}\ge\frac{L\rho}{800t^2}>0. \tag{1}
+\log\frac{Z_T}{Z_{P_n}}\ge\frac{L\rho}{800t^2}>0.
 ```
 
 In particular, the path is the unique minimizing tree of every order, up to isomorphism. The threshold is independent of the number of colors, the number of distinct weights, their multiplicities, and the distribution of $`S`$. It is a sufficient constant for the weighted-coloring problem of Galvin, Marmorino, McMillon, Nir and Redlich. [Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
@@ -34,18 +36,22 @@ H=\begin{pmatrix}0&t v^{\mathsf T}\\t v&G\end{pmatrix},
 
 Let $`\lambda`$ be its Perron eigenvalue. We use
 
+**(2)**
+
 ```math
 t\le\lambda\le t+\rho,\qquad
-Z_{P_n}/t^n\le(t+t^{-1})e^{x/t}. \tag{2}
+Z_{P_n}/t^n\le(t+t^{-1})e^{x/t}.
 ```
 
 Indeed, $`\|v\|=1`$, $`\|G\|\le\|G\|_{\mathrm F}=\sqrt{\rho}\le1`$, $`v^{\mathsf T}Gv=\rho`$, and $`\|Gv\|^2=\sum_i p_i(1-p_i)^2\le\rho`$. The Rayleigh quotient at $`(1,v)/\sqrt2`$ gives $`\lambda\ge t`$. Eliminating the lower block of a Perron vector yields $`\lambda^2=t^2\lambda v^{\mathsf T}(\lambda I-G)^{-1}v\le t^2(1+\rho/(\lambda-1))`$, by the geometric series and $`|v^{\mathsf T}G^jv|\le\rho`$ for $`j\ge1`$. Thus $`\lambda-t\le t\rho/[2(t-1)]\le\rho`$. The path identity $`Z_{P_n}=b^{\mathsf T}H^{n-1}b`$, where $`b=(b_i)_i`$, proves (2).
 
 For a nonpath tree, let $`\mathcal V`$ be the set of vertices adjacent to leaves and let $`g=|\mathcal V|`$. Write $`k_v`$ for the number of leaf neighbors of $`v\in\mathcal V`$ and $`\ell_v=\deg v-k_v`$. Since these vertices all have degree at least two and $`\sum_v(\deg v-2)_+=L-2`$,
 
+**(3)**
+
 ```math
 \sum_{v\in\mathcal V}k_v=L,\qquad
-\sum_{v\in\mathcal V}\ell_v\le 2g-2\le2L-2. \tag{3}
+\sum_{v\in\mathcal V}\ell_v\le 2g-2\le2L-2.
 ```
 
 Split the remaining colors into two disjoint sets of masses $`\beta`$ and $`o=1-\beta`$ so that $`\beta\ge1/2`$ and $`a=o\beta^2\ge\rho/8`$. If one $`p_i\ge1/2`$, take it alone for the first set. Then $`\rho\le1-\beta^2\le2(1-\beta)`$ and $`\beta^2\ge1/4`$. Otherwise find a set of mass in $`[1/3,2/3]`$. A singleton of mass at least $`1/3`$ works, and if all masses are smaller, add colors until their mass first reaches $`1/3`$. Use the larger of that set and its complement for the first set. Now $`\beta\in[1/2,2/3]`$ and $`\beta^2(1-\beta)\ge1/8\ge\rho/8`$.
@@ -65,21 +71,27 @@ F'(1)=\frac{2a\log t}{1+a}\ge a\ge F(1),
 
 since $`a=\beta^2(1-\beta)\le4/27`$ and $`2\log2>1+4/27`$. Because $`L/g\ge1`$, the tangent inequality gives $`gF(L/g)\ge LF(1)`$. Using $`a\ge\rho/8`$ and $`\log(1+u)\ge u/(1+u)`$ yields
 
+**(4)**
+
 ```math
-Z_T/t^n\ge(1+\rho/8)^{L/2}\ge e^{y/18}. \tag{4}
+Z_T/t^n\ge(1+\rho/8)^{L/2}\ge e^{y/18}.
 ```
 
 Assume for the rest of this section that $`n\le28L`$. If $`y\ge72\log t`$, then $`x\le28y`$, $`28/t\le1/72`$ and $`\log(t+t^{-1})\le2\log t\le y/36`$. Equations (2) and (4) give $`\log(Z_T/Z_{P_n})\ge(1/18-1/72-1/36)y=y/72`$.
 
 It remains to consider
 
+**(5)**
+
 ```math
-y\lt 72\log t,\qquad x\le U=2016\log t. \tag{5}
+y\lt 72\log t,\qquad x\le U=2016\log t.
 ```
 
 At $`t_*=10^{10}`$ we have $`U<47000`$. Since $`\log(t)/t`$ decreases for $`t\ge t_*`$, throughout (5) we have $`x/t<4.7\cdot10^{-6}`$, $`e^{2x/t}<2`$ and $`Z_{P_n}/t^n<2t`$. If the two bipartition sizes differ by at least two, assigning the designated color to the larger class gives $`Z_T/t^n\ge t^2`$. In that case $`\log(Z_T/Z_{P_n})\ge\log(t/2)\ge y/(384t^2)`$ by (5).
 
 Suppose now that the two class sizes differ by at most one. This balance, positivity of the remaining colors, $`t\ge4`$ and $`x/t\le1/4`$ suffice for the following local estimates.
+
+**(6)**
 
 ```math
 \begin{aligned}
@@ -90,26 +102,30 @@ Suppose now that the two class sizes differ by at most one. This balance, positi
 &\ge \frac{(L-2)\rho}{4t}-E_{\rm o},
 & E_{\rm o}&=\frac{12x^2(1+x)^2e^{2x/t}}{t^3}
 && (n\ \text{odd}).
-\end{aligned} \tag{6}
+\end{aligned}
 ```
 
 In even order the first term comes from one defect and from pairs of incident edges with balanced components after deletion. In odd order the first term comes from comparing single defects, paired defects at degree-two vertices in the smaller bipartition class, and three-edge stars centered in the larger class. A defect is an edge both of whose endpoints avoid the designated color. The estimates for the remaining path terms and the combinatorial proofs of (6) are given in Sections 3–5 of the companion proof, equations (7)–(12). [Local path and tree estimates](weighted-tree-colorings-dominant-color-defects.md)
 
 Since $`L\ge3`$ and $`n\le28L`$, we have $`n/(L-2)\le84`$. Therefore
 
+**(7)**
+
 ```math
 \frac{E_{\rm e}}{(L-2)\rho/2}
 \le\frac{168(1+U)(1+12U)}{t^2},
 \qquad
 \frac{E_{\rm o}}{(L-2)\rho/(4t)}
-\le\frac{8064U(1+U)^2}{t^2}. \tag{7}
+\le\frac{8064U(1+U)^2}{t^2}.
 ```
 
 At $`t=t_*`$, substituting $`47000`$ for $`U`$ puts the right sides below $`5\cdot10^{-8}`$ and $`0.009`$, respectively. They decrease thereafter because $`(\log t)^j/t^2`$ decreases for $`0\le j\le3`$ on this range. In particular, each is less than $`1/8`$. By (6) the normalized surplus is at least $`(L-2)\rho/4`$ in even order and $`(L-2)\rho/(8t)`$ in odd order. In either case it is at least $`(L-2)\rho/(32t)`$. Divide by $`Z_{P_n}/t^n<2t`$ and use $`L-2\ge L/3`$. This gives $`Z_T/Z_{P_n}\ge1+y/(192t^2)`$. By (5) the added term is less than one, so $`\log(1+u)\ge u/2`$ applies. Together with the large-$`y`$ and unbalanced cases, this proves
 
+**(8)**
+
 ```math
 \log(Z_T/Z_{P_n})\ge y/(384t^2)
-\qquad\text{for every nonpath with }n\le28L. \tag{8}
+\qquad\text{for every nonpath with }n\le28L.
 ```
 
 ## 2. A relative entry estimate for long path segments
@@ -125,25 +141,31 @@ Fix an integer $`d>14`$. The number $`\zeta^d`$ lies between $`\zeta^{13}`$ and 
 
 On the $`1`$ and $`\zeta`$ eigenspaces the operators $`K^d`$ and $`Q_d`$ agree. At every other eigenvalue $`h`$ the absolute scalar difference is at most $`2h^2\eta^{11}`$. Thus $`K^d-Q_d=K E K`$ for a symmetric matrix $`E`$ of norm at most $`2\eta^{11}`$, by spectral decomposition. The $`i`$th standard basis vector $`e_i`$ satisfies $`\|Ke_i\|^2=w_i\sum_{j\ne i}w_j/\lambda^2\le5w_i/4`$ for $`t\ge2`$. It follows that
 
+**(9)**
+
 ```math
-|(K^d-Q_d)_{ij}|\le(5/2)b_i b_j(\sqrt{\rho}/t)^{11}. \tag{9}
+|(K^d-Q_d)_{ij}|\le(5/2)b_i b_j(\sqrt{\rho}/t)^{11}.
 ```
 
 To compare this with the entry itself, consider length-three walks. When $`i=j=0`$, summing over their two internal colors gives $`(H^3)_{00}/b_0^2=\rho`$. If precisely one endpoint is $`0`$, choosing the internal vertex farther from it to be $`0`$ gives a lower bound $`t^2`$ for $`(H^3)_{ij}/(b_i b_j)`$. When both endpoints are other colors, choosing the first internal vertex to be $`0`$ gives a lower bound $`t^2(1-p_j)`$. Here $`1-p_j\ge\rho/2`$ since $`\rho\le1-p_j^2`$. Thus $`H^3\ge(\rho/2)bb^{\mathsf T}`$ entrywise.
 
 The Perron equation for $`H`$ gives $`\sum_i w_i/(\lambda+w_i)=1`$ and the Perron vector $`u_i=b_i/(\lambda+w_i)`$. Since $`b\ge\lambda u`$ and $`K`$ is nonnegative, $`K^{d-3}b\ge\lambda u`$ for every $`d\ge3`$. Multiplying the length-three bound on the left by $`K^{d-3}`$ and including its normalization gives
 
+**(10)**
+
 ```math
 (K^d)_{ij}\ge
 \frac{\rho b_i b_j}{2\lambda^2(\lambda+t^2)}
-\ge\frac{\rho b_i b_j}{9t^4}. \tag{10}
+\ge\frac{\rho b_i b_j}{9t^4}.
 ```
 
 For the second inequality use $`\lambda\le t+1`$, $`t\ge2`$. Dividing (9) by (10) bounds the relative error by $`(45/2)\rho^{9/2}/t^7\le23\rho/t^7`$. In particular,
 
+**(11)**
+
 ```math
 (1-\varepsilon)K^d\le Q_d\le(1+\varepsilon)K^d
-\quad\text{entrywise},\qquad \varepsilon=23\rho/t^7. \tag{11}
+\quad\text{entrywise},\qquad \varepsilon=23\rho/t^7.
 ```
 
 The factor $`\rho`$ in this relative error permits comparison with (8) even arbitrarily close to the two-color boundary.

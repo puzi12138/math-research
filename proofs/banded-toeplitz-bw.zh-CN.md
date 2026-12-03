@@ -273,20 +273,22 @@ $$
 
 则 $F_{n,b}$ 可表示为平方和。总有 $R\le(2L+1)/c$。若 $L\le b-1$ 且 $c\ge L+1$，还可用下式估计。
 
+**(1)**
+
 $$
 R\le \frac{L}{c+L}+\sum_{k=0}^{L}\frac{1}{c+L+k}
 \le \frac{L}{c+L}+\frac{L+1}{2}
 \left(\frac{1}{c+L}+\frac{1}{c+2L}\right).
-\tag{1}
 $$
 
 **证明。** 在偏移 $d$ 固定的块中，以 $u=\max(i,j)$ 标识 $W_{ij}$，以 $v=\max(p,q)$ 标识 $W_{pq}$。分母中的四个权重为 $w_u,w_u+|d|,w_v,w_v+|d|$，分子至多为 $\min(u,v,n-u,n-v)$。所以
+
+**(2)**
 
 ```math
 0\le (H_d)_{uv}\le
 \sqrt{\frac{w_u}{w_u+|d|}\frac{w_v}{w_v+|d|}}\,C_{uv}
 \le(1-|d|/n)C_{uv}.
-\tag{2}
 ```
 
 对向量各坐标取绝对值后比较 Rayleigh 商，得 $\lambda_{\max}(H_d)\le(1-|d|/n)\lambda_C$。又因为 $C_{uv}$ 的分子至多为 $n-\max(u,v)$，有 $C_{uv}\le 1/(n-\min(u,v))$。

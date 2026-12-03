@@ -12,9 +12,11 @@ As a consequence, take any tree whose path comparison holds at every positive pa
 
 Set $`A_{ij}=w_j\mathbf1_{i\ne j}`$, $`M_l=A^l\mathbf1`$, and $`b=d-a`$. The unnormalized endpoint and mark distributions are
 
+**(1)**
+
 ```math
  s_i=w_iM_d(i),\qquad t_i=w_i M_a(i)M_b(i),\qquad
- \sum_i s_i=\sum_i t_i=Z_{P_{d+1}}(w). \tag{1}
+ \sum_i s_i=\sum_i t_i=Z_{P_{d+1}}(w).
 ```
 
 We may take $`a,b\ge1`$, since the cases of an endpoint mark follow by reflection. For $`w_i=x\gt w_j=y`$, the simultaneous induction based on
@@ -32,9 +34,11 @@ shows that $`M_l`$ strictly decreases across unequal weights for $`l\ge1`$ and $
 
 Consequently
 
+**(2)**
+
 ```math
  M_l(j)-M_l(i)=(x-y)(A^l)_{ij}/y,\qquad
- s_i-s_j=(x-y)(A^{d+1})_{ij}/y. \tag{2}
+ s_i-s_j=(x-y)(A^{d+1})_{ij}/y.
 ```
 
 Furthermore, if a third color has weight at least $`x`$, then $`M_l(i)/M_l(j)\gt \sqrt{y/x}`$ for every $`l\ge1`$. Indeed put $`f=M_{l-1}`$ and $`C=\sum_{k\ne i,j}w_k f_k`$. Weighted monotonicity of $`f`$ gives $`C\ge x f_i`$, while $`f_j\ge f_i`$. Hence
@@ -48,13 +52,17 @@ Multiplying the bounds for $`l=a,b`$ shows that $`t_i\gt t_j`$ for every such pa
 
 For any set of color indices $`S`$ write $`t(S)=\sum_{i\in S}t_i`$, and similarly for $`s`$. Applying reversibility to (1) gives the exact flux through the cut of colors,
 
+**(3)**
+
 ```math
- t(S)-s(S)=\sum_{i\in S,\ j\notin S}w_i(A^a)_{ij}(M_b(i)-M_b(j)). \tag{3}
+ t(S)-s(S)=\sum_{i\in S,\ j\notin S}w_i(A^a)_{ij}(M_b(i)-M_b(j)).
 ```
 
 For a set of the $`k`$ largest original weights, every summand is nonpositive. If $`0\lt k\lt q`$ and the weights are unequal, at least one crossing pair has unequal weights, and its summand is strictly negative. Every off-diagonal entry of $`A^a`$ is positive for $`a\ge1`$, since $`q\ge3`$.
 
 Choose $`S`$ to consist of the $`k`$ largest mark masses $`t_i`$, breaking ties consistently with the original weights. When $`S`$ contains a largest original weight it may be chosen as the usual top-$`k`$ set, by the order above. This proves the required comparison in that case. Otherwise let $`*`$ be the unique largest original color, with weight $`X`$. The set $`S`$ comprises the $`k`$ largest of the other colors. Take $`y=w_h`$ smallest in $`S`$. In (3), only pairs whose outside color is $`*`$ can contribute positively. By (2), detailed balance and $`w_j\ge y`$ for $`j\in S`$,
+
+**(4)**
 
 ```math
 \begin{aligned}
@@ -63,7 +71,6 @@ Choose $`S`$ to consist of the $`k`$ largest mark masses $`t_i`$, breaking ties 
  &\le (X-y)(A^d)_{**}\\[0pt]
  &\lt (X-y)(A^{d+1})_{*h}/y=s_*-s_h .
 \end{aligned}
-\tag{4}
 ```
 
 Indeed $`(A^{d+1})_{*h}/y=\sum_{k\ne h}(A^d)_{*k}`$ includes the term $`k=*`$ and a positive term from a third color because $`d\ge2`$ and $`A^d`$ is positive. The set $`(S\setminus\{h\})\cup\{*\}`$ comprises $`k`$ largest endpoint masses. This finishes the proof of strict majorization. At equal weights all the distributions in (1) are uniform.
@@ -72,17 +79,21 @@ Indeed $`(A^{d+1})_{*h}/y=\sum_{k\ne h}(A^d)_{*k}`$ includes the term $`k=*`$ an
 
 For a tree $`H`$ of order $`m`$, replace its vertices by disjoint copies of this same marked path $`B`$, connecting their marks by the edges of $`H`$. This joins disjoint trees along the edges of a tree and gives $`m(d+1)`$ vertices. The resulting tree is denoted $`H[B]`$, and summing out block vertices gives $`Z_{H[B]}(w)=Z_H(t)`$. Let $`B_0`$ denote the same path marked at an endpoint. For every path backbone,
 
+**(5)**
+
 ```math
  Z_{P_m[B]}(w)= Z_{P_m}(t)\ge Z_{P_m}(s)=Z_{P_m[B_0]}(w)
- \ge Z_{P_{m(d+1)}}(w). \tag{5}
+ \ge Z_{P_{m(d+1)}}(w).
 ```
 
 For completeness, the path coloring polynomial is Schur-concave in its palette on every fixed-sum simplex. Let $`e_j`$ be the elementary symmetric polynomial of degree $`j`$ in $`z_1,\ldots,z_q`$, with $`e_0=1`$, and set $`Z_{P_0}=1`$. Counting words with no equal neighboring symbols by their first color gives the formal identity
 
+**(6)**
+
 ```math
  \sum_{m\ge0} Z_{P_m}(z)u^m
  =\frac1{1-\sum_i z_i u/(1+z_i u)}
- =\frac{\sum_{j=0}^q e_j u^j}{1-\sum_{j=2}^q(j-1)e_j u^j}. \tag{6}
+ =\frac{\sum_{j=0}^q e_j u^j}{1-\sum_{j=2}^q(j-1)e_j u^j}.
 ```
 
 In the first equality the series $`F_i`$ of nonempty words starting in color $`i`$ solves $`F_i=z_iu(F-F_i)`$, where $`F=1+\sum_iF_i`$. Every coefficient on the right is a polynomial in the $`e_j`$ with nonnegative coefficients. To verify Schur concavity of each $`e_j`$, hold all other coordinates and $`x+y`$ fixed. Its dependence on $`x,y`$ then has the form $`C_0+(x+y)C_1+xy C_2`$ with $`C_2\ge0`$. Averaging the two coordinates increases their product, and such averaging operations characterize majorization. Strict majorization gives $`e_2(t)\gt e_2(s)`$, by $`2e_2=(\sum z_i)^2-\sum z_i^2`$ and strict convexity of the square. For each $`m\ge2`$, (6) contains $`e_2^{\lfloor m/2\rfloor}`$, multiplied by $`e_1`$ for odd $`m`$, with positive coefficient. This proves the first inequality in (5), strictly for unequal weights and an interior mark when $`m\ge2`$. The last inequality is the already established endpoint-marked path-backbone comparison, strict for unequal weights when $`m\ge3`$ and $`d\ge1`$. [Path-backbone proof by moving one edge per block](weighted-tree-colorings-pendant-paths.md)
@@ -91,9 +102,10 @@ In the first equality the series $`F_i`$ of nonempty words starting in color $`i
 
 Suppose $`H`$ satisfies $`Z_H(t)\ge Z_{P_m}(t)`$ at the effective palette $`t`$ in (1). Summing out each block and applying (5) gives
 
+**(7)**
+
 ```math
  Z_{H[B]}(w)=Z_H(t)\ge Z_{P_m}(t)\ge Z_{P_{m(d+1)}}(w).
- \tag{7}
 ```
 
 At unequal original weights this is strict whenever $`H[B]`$ is a nonpath. For $`m\ge3`$, the last step in (5) is strict. For $`m=2`$ an interior mark gives strictness in the first step of (5), and an endpoint mark gives a path. For $`m=1`$ the tree is $`B`$. Equal original weights $`w_i=c`$ give $`q(q-1)^{n-1}c^n`$ for every tree on $`n`$ vertices.

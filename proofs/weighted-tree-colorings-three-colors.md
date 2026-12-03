@@ -47,6 +47,8 @@ $$
 
 An arm is a positive-length path from a branching vertex to a leaf with only degree-two interior vertices. Suppose two arms of lengths $a,b$ meet at a vertex, with remaining contribution $J(i)$ when the vertex has color $i$, excluding its own weight. Merging the two arms into a single $(a+b)$-edge arm preserves the number of vertices. It can be done by detaching the $b$-edge arm and attaching its first vertex to the leaf of the $a$-edge arm. Since $M_a=A^a\mathbf 1$ and $M_{a+b}=A^aM_b$, detailed balance gives
 
+**(1)**
+
 $$
 \begin{aligned}
 Z_{\mathrm{old}}-Z_{\mathrm{new}}
@@ -54,7 +56,6 @@ Z_{\mathrm{old}}-Z_{\mathrm{new}}
  &=\frac12\sum_{i,j} w_i(A^a)_{ij}
        \bigl(J(i)-J(j)\bigr)\bigl(M_b(i)-M_b(j)\bigr).
 \end{aligned}
-\tag{1}
 $$
 
 In fact, expanding the first line gives the sum with $J(i)(M_b(i)-M_b(j))$. Pairing the ordered color pairs yields the second line. If $J$ decreases in the weight order, the difference is nonnegative. If $J$ decreases strictly across unequal weights and the weights are unequal, the difference is positive. For any such color pair the two message differences are strict, and $(A^a)_{ij}>0$ for distinct $i,j$ and $a\ge1$. This positivity follows from the positive off-diagonal entries of $A$ and the entrywise positivity of $A^2$, which is preserved on multiplication by $A$.
@@ -69,16 +70,18 @@ It remains to prove strictness for unequal weights with an odd connector. Fix un
 
 Write $e_2=\sum_{i<j}w_iw_j$ and $e_3=w_1w_2w_3$. Expanding the determinant gives $\det(\lambda I-A)=\lambda^3-e_2\lambda-2e_3$. By Cayley–Hamilton,
 
+**(2)**
+
 $$
 A^\ell=e_2A^{\ell-2}+2e_3A^{\ell-3}\qquad(\ell\ge3).
-\tag{2}
 $$
 
 Fix one arm or the connector and vary only its length $\ell$, keeping all attachments fixed. Let $T_\ell$ denote the resulting tree on $n_\ell=n_0+\ell$ vertices. At length zero, an arm disappears into its center, or a connector is contracted to one branching vertex whose other incident edges are those of both centers. The transfer contribution for the varying segment is of the form $\langle X,A^\ell Y\rangle_w$, with fixed endpoint factors $X,Y$. At zero length the identity matrix forces a common color at the coinciding endpoints, and the inner product counts the resulting vertex weight once. In each case $n_0\ge1$. The comparison path contributes $\langle\mathbf 1,A^{n_0+\ell-1}\mathbf 1\rangle_w$, so the difference $\Delta_\ell=Z_{T_\ell}-Z_{P_{n_\ell}}$ obeys
 
+**(3)**
+
 $$
 \Delta_\ell=e_2\Delta_{\ell-2}+2e_3\Delta_{\ell-3}\qquad(\ell\ge3).
-\tag{3}
 $$
 
 If the chosen tree has a length $\ell\ge3$, the shortening to $\ell-2\ge1$ preserves the branch degrees and gives a smaller nonpath tree, so $\Delta_{\ell-2}>0$. The shortening to $\ell-3$ gives another smaller tree with at most two branching vertices, so $\Delta_{\ell-3}\ge0$, with zero allowed for a path. Both coefficients in (3) are positive. Thus every arm length and the connector length must be one or two in the chosen tree. The connector is odd, so the two branching vertices are adjacent.
@@ -89,30 +92,33 @@ Any of the next moves preserves the number of vertices, creates no new branching
 
 **A leaf is adjacent to a branching vertex.** Let $\xi$ be a leaf at $u$. Move an arm of length $b$ from the neighboring branching vertex $v$ to $\xi$ by reattaching its first edge. Now $\xi$ has degree two and $v$ loses one incident edge. Write $F(c)$ and $G(i)$ for the products of the remaining arm messages at $u$ and $v$. Given color $c$ at $u$, let $i,j\ne c$ be the colors of $v,\xi$. The moved arm contributes $M_b(i)$ before the move and $M_b(j)$ after it. Averaging over the two orders of $i,j$ gives
 
+**(4)**
+
 $$
 Z_{\mathrm{old}}-Z_{\mathrm{new}}
 =\frac12\sum_c w_c F(c)
   \sum_{i,j\ne c} w_iw_j\bigl(G(i)-G(j)\bigr)\bigl(M_b(i)-M_b(j)\bigr).
-\tag{4}
 $$
 
 At least one arm remains at $v$, so $G$ and $M_b$ both decrease strictly across unequal color weights. All summands are nonnegative. For a pair $i,j$ of unequal weights, any third color $c$ gives a positive term. This move works for every $q\ge3$.
 
 **All external arms have length two.** Let $u,v$ have $m,k$ external arms with $m\ge k\ge2$. Merge two arms at $u$. The remaining factor in (1) is $J=M_2^{m-2}A(M_2^k)$, where powers and products of vectors are taken entrywise. For $x=w_i>y=w_j$, let $h$ be the third color and $z=w_h$. The two-edge messages satisfy
 
+**(5)**
+
 $$
 M_2(i)=e_2+yz,\qquad M_2(j)=e_2+xz,\qquad
 r=\frac{M_2(i)}{M_2(j)}>\frac{1+y/x}{2}\ge\sqrt{y/x}.
-\tag{5}
 $$
 
 The first inequality follows from $e_2>xz$. Put $g=M_2^k$, so $g(i)=r^k g(j)$. By (5), $y<xr^2$, and $r^{k-2}\le1$ since $0<r<1$ and $k\ge2$. Comparing the two terms in $Ag$ gives
+
+**(6)**
 
 ```math
 r^{k-2}(Ag)(i)
 =r^{k-2}\bigl(y g(j)+z g(h)\bigr)
 \lt x g(i)+z g(h)=(Ag)(j).
-\tag{6}
 ```
 
 Multiplying by $r^{m-k}$ gives $J(i)/J(j)<r^{m-k}\le1$. The strict inequality in (6) also covers $m=k=2$. At tied weights the entries agree by color symmetry. The arm merge therefore strictly decreases the total weight by (1).

@@ -8,10 +8,11 @@ Newton and Brimkov asked whether the coefficients of $Z_T(x)$ are weakly unimoda
 
 **Theorem 1.** Let $G$ be a finite simple graph with $s\ge2$ vertices. Choose $d\ge1$ distinct edges and replace edge $e$ by a path with $q_e$ new internal vertices. The new vertices on different paths are distinct. Write $q=\sum_e q_e$ and $h=\min_e\lfloor q_e/2\rfloor$. If
 
+**(1)**
+
 $$
 q\ge100(s+2)^2,\qquad
 h\ge24\log_2(2q),
-\tag{1}
 $$
 
 then the sequence $(z_k)$ of the resulting graph is weakly unimodal. The graph $G$ need not be connected.
@@ -30,9 +31,10 @@ $$
 
 The set of all external vertices is eligible, so $a_s=1$. Zero forcing is monotone under adding initially blue vertices. Consequently, if an initial set forces the graph, its external part is eligible. If $Z(x)$ denotes the zero forcing polynomial, write
 
+**(2)**
+
 $$
 Z(x)=P(x)-E(x).
-\tag{2}
 $$
 
 Every coefficient of $E$ is nonnegative. If every internal path contains an adjacent pair of initially blue vertices, each pair forces along its own path until all internal vertices of that path are blue. All forcing vertices used here have degree two, and their previously reached neighbors are blue. Thus an eligible $S$ together with such an internal set always succeeds.
@@ -47,11 +49,12 @@ $$
 
 A union bound over the $d$ paths and the conditioning estimate show that the proportion of unsuccessful internal sets at level $t$ is at most
 
+**(3)**
+
 $$
 \varepsilon=d(q+1)(8/9)^h
 \le\frac{q+1}{16q^3}
 \le\frac1{8q^2}.
-\tag{3}
 $$
 
 Here $(8/9)^6<1/2$, condition (1) gives $(8/9)^h\le(2q)^{-4}$, and $d\le q$.
@@ -65,19 +68,21 @@ $$
 
 by (1). Summing the conditional estimate over eligible external sets gives the **relative** bound
 
+**(4)**
+
 $$
 0\le E_k\le\varepsilon P_k
 \qquad(k\ge\lfloor n/2\rfloor).
-\tag{4}
 $$
 
 ## 2. The two tails and the middle
 
 Write $c_k=[x^k]Z(x)$ and $K=s+\lceil q/2\rceil+1$. Successful initial sets form an upward-closed family. Counting incidences between successful $k$-sets and their $(k+1)$-element supersets gives
 
+**(5)**
+
 $$
 (n-k)c_k\le(k+1)c_{k+1}.
-\tag{5}
 $$
 
 In particular $c_k\le c_{k+1}$ whenever $k<n/2$.
@@ -91,11 +96,12 @@ $$
 
 and the same inequality is immediate when $t>q$. Hence $P_{k+1}\le(1-\frac1{q+1})P_k$. Equations (3) and (4) yield, for $K\le k<n$,
 
+**(6)**
+
 $$
 c_{k+1}-c_k
 \le P_{k+1}-P_k+E_k
 \le\left(-\frac1{q+1}+\varepsilon\right)P_k\le0.
-\tag{6}
 $$
 
 It remains to control the first differences between the tails. For a sequence $u_k$, put $\Delta^2u_k=u_{k-1}-2u_k+u_{k+1}$. For
@@ -107,11 +113,12 @@ $$
 
 we have $|t-q/2|\le s+2$, and (1) ensures $1\le t\le q-1$. Direct calculation gives
 
+**(7)**
+
 $$
 \frac{\Delta^2 b_t}{b_t}
 =\frac{(q-2t)^2-q-2}{(t+1)(q-t+1)}
 \le-\frac1{2q}.
-\tag{7}
 $$
 
 To obtain the inequality, use $(q-2t)^2\le4(s+2)^2\le q/25$ and $(t+1)(q-t+1)\le q^2$. Since $P_k=\sum_i a_i b_{k-i}$, equation (7) implies
@@ -122,11 +129,12 @@ $$
 
 In this range $P_k>0$, since $a_s=1$ and $0\le k-s\le q$. By (4),
 
+**(8)**
+
 $$
 \Delta^2c_k
 =\Delta^2P_k-E_{k-1}+2E_k-E_{k+1}
 \le\left(-\frac1{2q}+2\varepsilon\right)P_k<0.
-\tag{8}
 $$
 
 For the last inequality use $\varepsilon\le1/(8q^2)$ and $q>1$. Thus $c_{k+1}-c_k$ strictly decreases as $k$ passes through the range in (8).
@@ -139,9 +147,10 @@ These differences join the two tails without another change from negative to pos
 
 **Proof.** If $H$ has no edges, there are no subdivisions of unbounded order and the assertion is vacuous for large $n$. Otherwise let $v=|V(H)|$, $b=|E(H)|$, and consider a subdivision with $n$ vertices. First absorb every short subdivided edge, meaning one with $\lfloor q_e/2\rfloor<24\log_2(2n)$, into a new base graph $H'$. It remains a finite simple graph, and its number $s$ of vertices satisfies
 
+**(9)**
+
 $$
 s\le v+b\bigl(48\log_2(2n)+2\bigr).
-\tag{9}
 $$
 
 The remaining long paths have $q=n-s$ internal vertices in total. As $H$ is fixed, $s=O(\log n)$, so for all sufficiently large $n$ we have $q\ge100(s+2)^2$. In particular at least one long path remains. Each remaining path has

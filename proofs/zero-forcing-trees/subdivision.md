@@ -26,28 +26,31 @@ The set of all external vertices is eligible, so $A(1)>0$. Zero forcing is monot
 
 Write the zero forcing polynomial of the subdivided graph as
 
+**(1)**
+
 $$
 Z(x)=P(x)-E(x),\qquad P(x)=A(x)(1+x)^q.
-\tag{1}
 $$
 
 Every successful initial set has an eligible external part, so $E(x)$ has nonnegative integer coefficients. If the internal initial set contains two adjacent vertices, those two can propagate outward along the internal path until all its vertices are blue. At a propagation step the forcing internal vertex has degree two and its previously colored path neighbor is blue. The process stops at the first and last internal vertices, without needing either external endpoint to be blue. It follows that an eligible $S$ together with any internal set containing two adjacent vertices is successful.
 
 Consequently $E$ is supported only on internal sets with no adjacent vertices. Partitioning the internal path into adjacent pairs and at most one leftover vertex gives at most $2\cdot3^{q/2}$ such sets. Each has at most $\lceil q/2\rceil$ vertices. Writing $E_k=[x^k]E(x)$,
 
+**(2)**
+
 $$
 E(1)\le2A(1)3^{q/2},\qquad
 E_k=0\quad\text{for }k>s+\lceil q/2\rceil.
-\tag{2}
 $$
 
 ## 2. The two tails
 
 Set $n=s+q$, $c_k=[x^k]Z(x)$, and $P_k=[x^k]P(x)$. The successful initial sets form an upward-closed family. Counting inclusions between successful $k$- and $(k+1)$-sets gives
 
+**(3)**
+
 $$
 (n-k)c_k\le(k+1)c_{k+1}.
-\tag{3}
 $$
 
 Hence $c_k\le c_{k+1}$ when $k<n/2$.
@@ -76,30 +79,33 @@ $$
 
 we have $|t-q/2|\le s+2$. The bound on $q$ ensures $1\le t\le q-1$, and direct calculation yields
 
+**(4)**
+
 $$
 \frac{\Delta^2b_t}{b_t}
 =\frac{(q-2t)^2-q-2}{(t+1)(q-t+1)}
 \le-\frac{1}{2q}.
-\tag{4}
 $$
 
 Here $(q-2t)^2\le4(s+2)^2\le q/25$, while the denominator is at most $q^2$.
 
 The largest binomial coefficient is at least $2^q/(q+1)$. Every $t$ in the range above is at distance at most $s+3$ from a central index. Along that segment the outward ratio of adjacent binomial coefficients is at least $1/2$. This follows from the imposed bound on $q$, which places all those indices between $(q+1)/3$ and $(2q-1)/3$. Thus (4) gives
 
+**(5)**
+
 $$
 -\Delta^2P_k
 \ge \frac{A(1)2^q}{2^{s+4}q(q+1)}.
-\tag{5}
 $$
 
 On the other hand, nonnegativity of $E$ and (2) give
+
+**(6)**
 
 $$
 \Delta^2c_k
 =\Delta^2P_k-E_{k-1}+2E_k-E_{k+1}
 \le\Delta^2P_k+4A(1)3^{q/2}.
-\tag{6}
 $$
 
 The negative term in (5) dominates the error term in (6). In fact,

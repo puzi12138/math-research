@@ -17,18 +17,20 @@
 
 **定理。** 设 $`S=2K`$ 为偶数。定义
 
+**(1)**
+
 ```math
 P_T(z)=\sum_{j\ge0}m_jz^j-2\sum_{j=0}^{K-1}z^j .
-\tag{1}
 ```
 
 若 $`P_T(z)\ge0`$ 对所有 $`0\le z\le1`$ 成立，则 $`Z_T\ge Z_{P_n}`$。当 $`T`$ 非路径且颜色权重不全相等时，严格有 $`Z_T\gt Z_{P_n}`$。全等权 $`w_i=c`$ 时两者均为 $`q(q-1)^{n-1}c^n`$。$`S=0`$ 时树本身就是路径。
 
 一个只涉及整数计数的充分条件是，对每个整数 $`r\ge1`$ 都有
 
+**(2)**
+
 ```math
 \sum_{0\le j\lt r}m_j\ge 2\min(r,K).
-\tag{2}
 ```
 
 事实上，记两边之差为 $`H_r`$，则 $`H_r`$ 最终为零，且
@@ -50,36 +52,40 @@ b_t(F)=\frac{\langle F,Q^tF\rangle_w}{N_t}.
 
 令 $`F,G`$ 为裸段两端的外向乘积。矩阵 $`Q`$ 的对称形式为 $`(vv^{\mathsf T}-W)/\lambda`$，其中 $`W=\mathrm{diag}(w)`$、$`v_i=\sqrt{w_i}`$。它恰有一个正特征值，在 $`v^\perp`$ 上负定。奇次幂仍只有一个正方向。双线性型 $`B_t(f,g)=\langle f,Q^t g\rangle_w`$ 对两个逐项正的向量取正值，且在 $`F`$ 的 $`B_t`$-正交补上为负半定。将该性质用于 $`G-B_t(F,G)F/B_t(F,F)`$，得到
 
+**(3)**
+
 ```math
 \frac{Z_T}{\lambda^{d+S}N_d}
 =\frac{B_d(F,G)}{N_d}
 \ge\sqrt{b_d(F)b_d(G)} .
-\tag{3}
 ```
 
 对同一顶点的正消息 $`X_1,\ldots,X_h`$，记
 $`Y_i=X_i(I)X_i(J)`$，其中 $`(I,J)`$ 服从 $`\pi_t`$。于是 $`b_t(\prod_iX_i)=\mathbb E\prod_i Y_i`$。各 $`X_i`$ 均随色权非增时，$`Y_i`$ 及其乘积在排序端点上逐坐标非增，可依次用正关联。若孩子枝彼此同构，则各 $`X_i`$ 相同，Jensen 不等式直接给 $`\mathbb E Y_1^h\ge(\mathbb E Y_1)^h`$。两种情形均得到
 
+**(4)**
+
 ```math
 b_t\!\left(\prod_i X_i\right)\ge\prod_i b_t(X_i).
-\tag{4}
 ```
 
 自伴性沿每条外边给出一个等式，
 
+**(5)**
+
 ```math
 b_t(QF_v)=\frac{N_{t+2}}{N_t}\,b_{t+2}(F_v).
-\tag{5}
 ```
 
 由式 (3) 分开两侧，逐顶点用式 (4) 分开孩子，逐边用式 (5) 加入相应因子。深度 $`j`$ 的外边使用 $`t=d+2j`$，叶上 $`b_t({\bf1})=1`$。因此有显式下界
+
+**(6)**
 
 ```math
 \log\frac{Z_T}{Z_{P_n}}
 \ge \frac12\sum_{j\ge0}
        \bigl(m_j-2{\bf1}_{j\lt K}\bigr)
        \log\frac{N_{d+2j+2}}{N_{d+2j}}.
-\tag{6}
 ```
 
 ## 严格性与多项式的符号
@@ -105,12 +111,13 @@ x(AH)_i-y(AH)_j=(x-y)\sum_{\ell\ne i,j}w_\ell H_\ell
 
 展开 $`-\log(1-x)=\sum_{\ell\ge1}x^\ell/\ell`$。对每个有序指标串 $`\boldsymbol\nu=(\nu_1,\ldots,\nu_\ell)`$，置 $`z_{\boldsymbol\nu}=\prod_{a=1}^\ell u_{\nu_a}^2`$。式 (6) 的右边恰为
 
+**(7)**
+
 ```math
 \frac12\sum_{\ell\ge1}\frac1\ell
 \sum_{\nu_1,\ldots,\nu_\ell}
 \left(\prod_{a=1}^{\ell}\rho_{\nu_a}\right)
 (1-z_{\boldsymbol\nu})P_T(z_{\boldsymbol\nu}).
-\tag{7}
 ```
 
 这是绝对收敛的级数。每个深度增量 $`\log(N_{d+2j+2}/N_{d+2j})`$ 对应的项为 $`(1-z_{\boldsymbol\nu})z_{\boldsymbol\nu}^j`$ 乘同一非负系数。式 (1) 在 $`[0,1]`$ 非负即使式 (7) 非负。结合式 (6) 及其严格性，定理得证。对给定色盘，式 (6) 本身也可使用，无需对整个区间检验多项式。
@@ -119,9 +126,10 @@ x(AH)_i-y(AH)_j=(x-y)\sum_{\ell\ne i,j}w_\ell H_\ell
 
 取一条含 $`s\ge1`$ 个顶点的外支，其父点深度设为零，记它提供的消息为 $`X`$。在支内按到父点的距离排序，第 $`i`$ 个顶点的深度至多 $`i`$，因为通向它的路径已经包含每个较浅深度的一个顶点。式 (5) 和各分叉处的式 (4) 适用于任意初始奇数 $`t`$。上节的正项展开说明 $`\log(N_{t+2j+2}/N_{t+2j})`$ 随 $`j`$ 非增。与具有相同 $`s`$ 的一条路径逐边比较并望远镜相消，得到
 
+**(8)**
+
 ```math
 b_t(X)\ge\frac{N_{t+2s}}{N_t}.
-\tag{8}
 ```
 
 对未经归一化的消息 $`X_{\rm raw}=\lambda^sX`$，式 (8) 即为 $`\langle X_{\rm raw},A^tX_{\rm raw}\rangle_w\ge L_{t+2s}`$。对一条路径枝这是等式。若该枝内部有分叉且色权不全等，则由其最深多子点的严格性可得严格不等式。若从父点首先走 $`h`$ 边到达子分叉，记其孩子消息乘积为 $`D`$，则 $`X=Q^hD`$，有
@@ -130,9 +138,10 @@ $`\langle X,Q^tX\rangle_w=\langle D,Q^{t+2h}D\rangle_w`$。这解释了为何反
 设裸段两端紧邻的全部外支大小为 $`s_1,\ldots,s_b`$。在每一支按前述深度排序，对 $`0\lt z\lt 1`$ 有
 $`\sum_jm_j z^j\ge\sum_i(1-z^{s_i})/(1-z)`$。因而以下条件足以推出深度判据，
 
+**(9)**
+
 ```math
 2\sum_i s_i^2\le S^2,\qquad S=\sum_i s_i=2K\gt 0 .
-\tag{9}
 ```
 
 事实上，置 $`x_i=2s_i/S`$，则 $`\sum_i x_i=2`$ 且 $`\sum_i x_i^2\le2`$。对概率 $`x_i/2`$ 使用 Jensen 不等式，得到 $`\sum_i x_i e^{-t x_i}\ge2e^{-t\sum_i x_i^2/2}\ge2e^{-t}`$。将 $`t`$ 从零积分到 $`-K\log z`$，有 $`\sum_i(1-z^{s_i})\ge2(1-z^K)`$。这给出 $`P_T(z)\ge0`$，两个端点由连续性得到。

@@ -273,20 +273,22 @@ $$
 
 then $F_{n,b}$ is a sum of squares. One always has $R\le(2L+1)/c$. When $L\le b-1$ and $c\ge L+1$, one also has the bound
 
+**(1)**
+
 $$
 R\le \frac{L}{c+L}+\sum_{k=0}^{L}\frac{1}{c+L+k}
 \le \frac{L}{c+L}+\frac{L+1}{2}
 \left(\frac{1}{c+L}+\frac{1}{c+2L}\right).
-\tag{1}
 $$
 
 **Proof.** For each $d$, index $W_{ij}$ by $u=\max(i,j)$ and $W_{pq}$ by $v=\max(p,q)$. Their four weights are $w_u,w_u+|d|,w_v,w_v+|d|$, and the numerator of the entry of $H_d$ is bounded above by $\min(u,v,n-u,n-v)$. Consequently,
+
+**(2)**
 
 ```math
 0\le (H_d)_{uv}\le
 \sqrt{\frac{w_u}{w_u+|d|}\frac{w_v}{w_v+|d|}}\,C_{uv}
 \le(1-|d|/n)C_{uv}.
-\tag{2}
 ```
 
 Comparison of Rayleigh quotients using absolute values of the vector coordinates gives $\lambda_{\max}(H_d)\le(1-|d|/n)\lambda_C$. Also $C_{uv}\le 1/(n-\min(u,v))$, since the numerator is bounded by $n-\max(u,v)$.

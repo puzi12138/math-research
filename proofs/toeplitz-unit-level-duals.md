@@ -373,11 +373,12 @@ The same quantities on the negative pure wedges equal $S_n,P_n,L_n$ by reflectio
 
 Every subsequence admits a further subsequence along which the scalar quantities and $\mu_n$ converge, the latter weakly. Denote the limits by $T_m,T_p,T,P,L$ and $\mu$, with $T=T_m+T_p$. Then $\mu$ is supported on $[-a,a]$, is even, and satisfies $0\le d\mu/dd\le T$ almost everywhere. Every such limit satisfies
 
+**(1)**
+
 ```math
 \liminf_{h\downarrow0}\frac{1}{2h^2}
 \int_{\mathbb R}(2h-|d|)_+\,d\mu(d)
 \ \ge\ T_m-T_p+\frac{L^2}{P}.
-\tag{1}
 ```
 
 The quotient is defined to be zero when $P=0$. In particular $L^2/P\le T_m+3T_p$. Omitting the sign rescaling in the proof gives (1) with just $T_m-T_p$ on the right.

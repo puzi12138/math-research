@@ -22,19 +22,23 @@
 
 对 $0\le k\le q+2$，定义 $`E_k=[x^k](a+x)(b+x)(1+x)^q`$，并定义
 
+**(1)**
+
 $$
 \begin{aligned}
 E_k&=ab\binom qk+(a+b)\binom q{k-1}+\binom q{k-2},\\
 f_k&=\frac{ab\binom{q-k-1}{k}}{E_k},\qquad
 G_k=E_k(1-f_k).
-\end{aligned} \tag{1}
+\end{aligned}
 $$
 
 在所列范围内 $E_k>0$。分子中的二项式在选择不可能时取零。于是 $G_k$ 是压缩模型的成功系数，且
 
+**(2)**
+
 $$
 Z_T(x)=\sum_{k=0}^{n}z_kx^k
-=x^{a+b-2}(1+x)^2\sum_{k=0}^{q+2}G_kx^k. \tag{2}
+=x^{a+b-2}(1+x)^2\sum_{k=0}^{q+2}G_kx^k.
 $$
 
 当 $q=0$ 时，每端至多有一片白叶的配置均成功，故 $Z_T=x^{a+b-2}(1+x)^2(a+x)(b+x)$，由 Newton 不等式可得超对数凹。以下设 $q\ge1$。
@@ -53,34 +57,42 @@ $$
 
 我们要在 $1\le k<h$ 验证 $g_k^2\ge g_{k-1}g_{k+1}$。$`k=h`$ 时右侧为零。若 $h<2$，不存在需要验证的内部三项。其余情形对 $j=k-1,k,k+1$ 写 $s_j=f_{j+1}/f_j$，其中 $s_h=0$。所需不等式等价于
 
+**(3)**
+
 $$
-s_{k-1}(1-s_k)^2-(1-s_{k-1})s_k(1-s_{k+1})\ge0. \tag{3}
+s_{k-1}(1-s_k)^2-(1-s_{k-1})s_k(1-s_{k+1})\ge0.
 $$
 
 定义
+
+**(4)**
 
 $$
 \begin{aligned}
 W_j&=ab(q-j+2)(q-j+1)+(a+b)j(q-j+2)+j(j-1),\\
 N_j&=(q-2j-1)(q-2j-2)W_j,\\
 D_j&=(q-j-1)(q-j+2)W_{j+1}.
-\end{aligned} \tag{4}
+\end{aligned}
 $$
 
 对式 (1) 作阶乘约分得 $s_j=N_j/D_j$。当 $j=h$ 时该式仍成立，此时 $N_h=0$。下式需要的每个 $D_j$ 都为正。把式 (3) 乘以正数 $D_{k-1}D_k^2D_{k+1}$，得到
+
+**(5)**
 
 $$
 \begin{aligned}
 \mathcal C={}&N_{k-1}(D_k-N_k)^2D_{k+1}\\
 &-(D_{k-1}-N_{k-1})N_k(D_{k+1}-N_{k+1})D_k\ge0.
-\end{aligned} \tag{5}
+\end{aligned}
 $$
 
 内部指标范围恰为 $k\ge1$、$`q\ge2k+3`$。代入
 
+**(6)**
+
 $$
 k=K+1,\qquad q=2k+3+t,\qquad a=A+2,\qquad b=B+2,
-\qquad K,t,A,B\in\mathbb Z_{\ge0}. \tag{6}
+\qquad K,t,A,B\in\mathbb Z_{\ge0}.
 $$
 
 精确证书在 $\mathbb Z[K,t,A,B]$ 中展开 $\mathcal C$，得到 3,325 个非零系数，全部为正，最小值为 4。因此式 (5) 对所需的全部参数成立，$`g`$ 对数凹。

@@ -326,9 +326,10 @@ where $d_+=\max(d,0)$ and $d_-=\max(-d,0)$. The factor $1/2$ in the first line c
 
 For $t\ge0$ let $x_t^\sigma(p)=x^\sigma(p+t)$ and $y_t^\sigma(p)=y^\sigma(p+t)$ for $p>0$. The following exact identity holds coefficient by coefficient in the fixed variables.
 
+**(D1)**
+
 ```math
 \Phi(x,y)=\int_0^\infty \mathcal D(x_t,y_t)\,dt .
-\tag{D1}
 ```
 
 To verify the first term, the Hilbert–Schmidt inner product of Hankel operators is $`\langle H_f,H_g\rangle_{\rm HS}=\int_0^\infty p f(p)g(p)\,dp`$. The weighted exterior-product identity therefore gives
@@ -368,18 +369,20 @@ All the quartics here vanish for $x=0$, $y=0$ and $x=y$. In their fixed finite v
 
 For integer depths $1,\ldots,M$ on each side, define the discrete derivative by
 
+**(D2)**
+
 ```math
 D_M=\sum_{\{(\sigma,p),(\tau,q)\}}(p+q-1)z_{\sigma p,\tau q}^{\,2}
 -\sum_{d\in\mathbb Z}
 \left(\sum_{u\ge1} W_{u+d_+,u+d_-}\right)^2 ,
-\tag{D2}
 ```
 
 where the first sum runs over unordered distinct signed labels, out-of-range coefficients are zero and $W_{pq}=z_{+p,-q}$. The corner form $\Phi_M=F_M/2$ has the exact discrete decomposition
 
+**(D3)**
+
 $$
 \Phi_M(x,y)=\sum_{t=0}^{M-1}D_{M-t}(x_{>t},y_{>t}).
-\tag{D3}
 $$
 
 The notation $x_{>t}$ means deleting all depths at most $t$ and relabelling $p$ by $p-t$ on both sides. Indeed, the Hankel corner commutator has diagonal-pair kernel $\min(p,q,p',q')$. This equals the number of integer thresholds $t\ge0$ below all four depths. The weighted wedge coefficient $pq$ equals $\sum_{t=0}^{\min(p,q)-1}(p+q-2t-1)$.

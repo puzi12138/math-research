@@ -28,9 +28,11 @@ For unequal weights, $`A\mathbf1`$ is nonconstant, so at least one $`c_\theta>0`
 
 We prove, at unequal weights,
 
+**(1)**
+
 ```math
 \min\left\{\sum_i P_i\,\frac{U_i}{W_i},
-             \sum_i P_i\,\frac{W_i}{U_i}\right\}\lt C. \tag{1}
+             \sum_i P_i\,\frac{W_i}{U_i}\right\}\lt C.
 ```
 
 Let $`e=\sum_{i\lt j}w_iw_j`$. Since $`\mathrm{tr}A=0`$, the absolute values of the negative eigenvalues counted with multiplicity sum to one. Hence $`2e=\mathrm{tr}(A^2)=1+\sum_{\theta\lt 0}\theta^2`$, where the sum counts multiplicities, and $`1/2\lt e\lt 1`$. Moreover,
@@ -41,9 +43,11 @@ U_i=2e-w_iM_1(i)\in[e,2e],\qquad \frac{W_i}{U_i}\in[e,2e].
 
 The first interval uses $`w_iM_1(i)\le e`$. The second follows because $`W_i=(A^2U)_i`$, so $`W_i/U_i`$ is an average of the coordinates of $`U`$. In particular $`W_i\ge e^2`$. The arithmetic mean of the two expressions in (1) is
 
+**(2)**
+
 ```math
 N_1+\frac12\sum_i w_i M_1(i)\frac{(U_i-W_i)^2}{U_iW_i}
- \lt \frac54 N_1, \tag{2}
+ \lt \frac54 N_1,
 ```
 
 where $`N_1=2e`$ and $`W_i/U_i\in(1/2,2)`$ give the strict inequality. This proves (1) if $`C\ge5N_1/4`$.
@@ -76,10 +80,12 @@ It agrees with the partition function on integer arm counts under the chosen nor
 
 If $`k=1`$, the tree is a spider or a path. For $`k\ge2`$ we choose nonnegative integer counts $`h_2,h_4`$ so that
 
+**(3)**
+
 ```math
 (h_2,h_4,1)=\left(1-\frac1k\right)(s_2,s_4,0)+\frac1k(m,p,k),
  \qquad
- (s_2,s_4)=\frac{(kh_2-m,kh_4-p)}{k-1}, \tag{3}
+ (s_2,s_4)=\frac{(kh_2-m,kh_4-p)}{k-1},
 ```
 
 with $`\Phi(s_2,s_4,0)\lt C`$ at unequal weights. First round both $`m/k,p/k`$ up. If the two nonnegative rounding deficits $`kh_2-m,kh_4-p`$ have sum at most $`k-1`$, the virtual point in (3) lies in the convex hull of the three odd-path points above. Otherwise the two remainders $`a=m\bmod k`$, $`d=p\bmod k`$ are positive and $`a+d\le k`$. Rounding $`m/k`$ down and $`p/k`$ up gives

@@ -28,9 +28,11 @@
 展开平方即得
 
 
+**(1)**
+
 ```math
 |E-D|-|E+D|
-   =\sum_{n\in \mathop{\mathrm{supp}}\nolimits Q}(q_n-1)^2.                \tag{1}
+   =\sum_{n\in \mathop{\mathrm{supp}}\nolimits Q}(q_n-1)^2.
 ```
 
 
@@ -51,9 +53,11 @@ b_{e_0}+\sum_{0\lt i\lt e_0}p_i b_{e_0-i}=1-p_{e_0}\in(0,1).
 反射还给出一个关于缺项的恒等式
 
 
+**(2)**
+
 ```math
 \sum_{n\notin E+D}q_n
-   =\frac12\sum_n(q_n-c_n)^2.                               \tag{2}
+   =\frac12\sum_n(q_n-c_n)^2.
 ```
 
 

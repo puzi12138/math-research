@@ -47,8 +47,10 @@ by Cayley–Hamilton. Every shorter difference is nonnegative by minimality, inc
 
 The identity $`\sum_v(\deg v-2)_+=L-2`$, with $`x_+=\max(x,0)`$, bounds the number of branching vertices by $`L-2`$. Suppressing vertices of degree two leaves at most $`2L-3`$ edges. Thus, with $`D=2s`$,
 
+**(1)**
+
 ```math
-n\le 1+(s-1)(2L-3)\le DL. \tag{1}
+n\le 1+(s-1)(2L-3)\le DL.
 ```
 
 ## 2. Leaves, the path transfer, and bipartition sizes
@@ -73,8 +75,10 @@ Starting with $`B_0`$ gives $`Z_T\ge t^{2|B_0|}Q_B`$ with the analogous product,
 
 The last inequality uses $`(1+x)^k-1\le(2^k-1)x\le3^{k-1}x`$ for $`0\le x\le1`$. Taking logarithms and using $`\log(1+x)\ge x/2`$ on this interval gives
 
+**(2)**
+
 ```math
-Z_T/t^n\ge \exp(\alpha L\rho). \tag{2}
+Z_T/t^n\ge \exp(\alpha L\rho).
 ```
 
 For the path use the symmetric transfer matrix $`H`$ with entries $`\sqrt{w_iw_j}`$ for $`i\ne j`$ and zeros on the diagonal, using the normalized weights. With $`v_i=\sqrt{p_i}`$ and $`K=vv^{\mathsf T}-\mathrm{diag}(p_i)`$ it has the form
@@ -92,15 +96,19 @@ Here $`\|v\|=1`$ and $`\|K\|\le1`$, since $`K`$ is symmetric and similar to a no
 
 Indeed, $`|v^{\mathsf T}K^jv|\le\|Kv\|^2\|K\|^{j-2}\le\rho`$ for $`j\ge2`$. Dividing by $`\lambda+t`$ after subtracting $`t^2`$ gives $`0\le\lambda-t\le t\rho/[2(t-1)]\le\rho`$. The vector $`y=(t,v)`$ satisfies $`Z_{P_n}=y^{\mathsf T}H^{n-1}y`$ and $`\|H\|=\lambda`$, so
 
+**(3)**
+
 ```math
-Z_{P_n}/t^n\le(t+t^{-1})\exp(n\rho/t). \tag{3}
+Z_{P_n}/t^n\le(t+t^{-1})\exp(n\rho/t).
 ```
 
 Apply (1)–(3) to the supposed failure. If $`t\ge2D/\alpha`$, then
 
+**(4)**
+
 ```math
 (\alpha-D/t)L\rho\le\log(t+t^{-1})\le2\log t,
-\qquad z\le J\log t,\qquad J=4D/\alpha. \tag{4}
+\qquad z\le J\log t,\qquad J=4D/\alpha.
 ```
 
 Assume also $`t\ge\max\{4,16J^2\}`$. Since $`\log t\le\sqrt t`$, we have $`z/t\le1/4`$ and $`e^{2z/t}<2`$. Bound (3) gives $`Z_{P_n}/t^n<2t`$. Putting the distinguished color on the entire larger bipartition class gives $`Z_T/t^n\ge t^{\,\lvert |A_0|-|B_0|\rvert}`$. Consequently the two class sizes are equal at even order and differ by one at odd order.
@@ -111,8 +119,10 @@ The vertices of the distinguished color form an independent set $`I`$. Call an e
 
 Let $`f_j=\sum_i p_i(1-p_i)^j`$, the probability that all edges of a $`j`$-edge star are proper. We use
 
+**(5)**
+
 ```math
-f_1=\rho,\qquad \rho^2\le f_2\le\rho,\qquad f_2\ge\rho/2,\qquad f_3\ge\rho/4. \tag{5}
+f_1=\rho,\qquad \rho^2\le f_2\le\rho,\qquad f_2\ge\rho/2,\qquad f_3\ge\rho/4.
 ```
 
 Jensen's inequality with probabilities $`p_i`$ gives $`f_2\ge\rho^2`$. For every integer $`j\ge2`$,
@@ -126,16 +136,20 @@ Indeed the two bases sum to at least one, and convexity bounds the sum of their 
 
 On $`P_n`$ let $`d`$ be the defect count and $`e`$ the number of endpoints in $`I`$. Counting incidences of the $`n-1-d`$ other edges with $`I`$ gives
 
+**(6)**
+
 ```math
-2|I|-n=e-1-d. \tag{6}
+2|I|-n=e-1-d.
 ```
 
 Write a nonempty defect set as $`j`$ maximal runs of consecutive edges. For fixed ordered positive run lengths, there are at most $`\binom nj`$ placements, by recording their ordered starting positions. The runs have disjoint vertex sets, so their probabilities multiply. Each run has probability at most $`\rho`$, and one with at least three edges has probability at most $`\rho^2`$ by its two disjoint end edges.
 
 **Even order.** If $`n=2m`$, the normalized contribution from all path configurations with at least two defects is at most
 
+**(7)**
+
 ```math
-E_{\rm e}=\frac{z+z^2+6z^2(1+z)e^{2z/t}}{t^2}. \tag{7}
+E_{\rm e}=\frac{z+z^2+6z^2(1+z)e^{2z/t}}{t^2}.
 ```
 
 For two defects (6) forces $`e=1`$ and the factor is $`t^{-2}`$. There are at most $`n`$ touching pairs and $`n^2`$ disjoint pairs, with probabilities $`f_2\le\rho`$ and $`\rho^2`$. For $`d\ge3`$ the factor is at most $`t^{1-d}`$. One run contributes at most $`tn\rho^2\sum_{d\ge3}t^{-d}\le2n\rho^2/t^2`$. For two runs at least one has length at least two. The length factors sum to at most $`2/[t(t-1)^2]\le8/t^3`$, giving a total of at most $`4z^2/t^2`$ after multiplying by $`t\binom n2\rho^2`$. Three or more runs contribute at most
@@ -149,8 +163,10 @@ These estimates imply (7).
 
 **Odd order.** If $`n=2m+1`$, the normalized path contribution from at least three defects is at most
 
+**(8)**
+
 ```math
-E_{\rm o}=\frac{12z^2(1+z)^2 e^{2z/t}}{t^3}. \tag{8}
+E_{\rm o}=\frac{12z^2(1+z)^2 e^{2z/t}}{t^3}.
 ```
 
 When $`d=3`$, equation (6) forces $`e=1`$ and the factor is $`t^{-3}`$. For $`d\ge4`$ use $`t^{1-d}`$. For $`j=1,2,3`$, the sum over lengths after factoring out $`t^{-3}`$ is at most
@@ -188,8 +204,10 @@ At a vertex $`v`$ let $`k_v`$ count incident edges with $`h_e=0`$, and let $`W_v
 
 Each pair counted at $`v`$ gives an additional configuration with exactly those two defects. In the component of $`v`$ take $`I`$ to be the class opposite $`v`$. Reverse that assignment on the two outer components. Each outer component has imbalance zero, hence $`|I|=m`$. The defects meet at $`v`$ and contribute $`f_2`$. Distinct pairs give distinct defect sets. By (5) their sum is at least $`(\rho/2)(L-2-4W)_+`$. Since $`t^2+t^{-2}-2\ge2`$ for $`t\ge2`$, this gain together with the single-defect surplus is at least $`\rho(L-2)/2`$. After accounting for the entire path by (7),
 
+**(9)**
+
 ```math
-\frac{Z_T-Z_{P_n}}{t^n}\ge \frac{(L-2)\rho}{2}-E_{\rm e}. \tag{9}
+\frac{Z_T-Z_{P_n}}{t^n}\ge \frac{(L-2)\rho}{2}-E_{\rm e}.
 ```
 
 ## 5. Odd order and three-edge stars
@@ -203,8 +221,10 @@ W=\sum_e(1-h_e)_+=\sum_e(h_e-1)_+.
 
 The zero-defect contribution is $`t+t^{-1}`$ for both trees. One defect $`e`$ gives normalized weight $`\rho t^{1-2h_e}`$ by reversing the assignment on its $`A`$-end component. On the odd path both leaves belong to $`A`$, so each such component is an alternating interval with its two ends in $`A`$ and $`h_e=1`$. Applying $`t^{2j}-1\ge j(t^2-1)`$ and $`t^{-2j}-1\ge j(t^{-2}-1)`$ for integers $`j\ge1`$ to the two signs of $`h_e-1`$ gives a tree surplus at one defect of at least
 
+**(10)**
+
 ```math
-\frac{\rho}{t}W(t^2+t^{-2}-2). \tag{10}
+\frac{\rho}{t}W(t^2+t^{-2}-2).
 ```
 
 Call $`b\in B`$ regular if it has degree two and both incident $`h_e`$ are one. Write $`u`$ for the number of other vertices in $`B`$ and $`Q=m-u`$. Every irregular vertex is incident to an edge with $`h_e\ne1`$, and each such edge meets just one vertex of $`B`$. Integrality gives $`u\le2W`$. The degree sum in $`B`$ equals $`2m`$, so the irregular vertices have total degree $`2u`$.
@@ -230,9 +250,11 @@ P_2={}&t^{-1}\left[\binom m2\rho^2+(m-1)(f_2-\rho^2)\right]
 
 Since $`\binom m2-\binom Q2\le um`$ and $`0\le f_2-\rho^2\le\rho`$,
 
+**(11)**
+
 ```math
 P_2-T_2\le \frac{\rho}{t}u(2+m\rho)
-                 +\frac{\rho}{t^3}u(1+m\rho). \tag{11}
+                 +\frac{\rho}{t^3}u(1+m\rho).
 ```
 
 Now choose three edges at one $`a\in A`$ with regular $`B`$ endpoints. Delete them, select $`B`$ in the component of $`a`$, and select $`A`$ in the three outer components. The three imbalance-zero outer components keep $`|I|=m`$. Each choice gives its own three-defect set with normalized contribution $`f_3/t`$. For $`b\in B`$ the identity $`\deg b-2=\sum_{e\ni b}(1-h_e)`$ yields $`\sum_{b\in B}(\deg b-2)_+\le W`$. The total number of incidences removed from the $`A`$ degrees when they are replaced by $`d'_a`$ equals $`2u`$. Hence
@@ -253,8 +275,10 @@ K_0=t^2+t^{-2}-2-2(2+m\rho)-2t^{-2}(1+m\rho)-5/4 .
 
 Under the assumptions of (4) and $`z/t\le1/4`$, we have $`m\rho\le t/4`$. At $`t\ge4`$ this makes $`K_0>0`$, for instance by the lower bound $`t^2-6-5/4-t/2-(1+t/2)/t^2`$. Accounting for the remaining path terms by (8) gives
 
+**(12)**
+
 ```math
-\frac{Z_T-Z_{P_n}}{t^n}\ge \frac{(L-2)\rho}{4t}-E_{\rm o}. \tag{12}
+\frac{Z_T-Z_{P_n}}{t^n}\ge \frac{(L-2)\rho}{4t}-E_{\rm o}.
 ```
 
 ## 6. An effective threshold independent of the remaining weights

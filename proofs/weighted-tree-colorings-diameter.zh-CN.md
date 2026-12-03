@@ -14,9 +14,11 @@
 
 将所有色权同除以 $`A_{ij}=w_j{\bf1}_{i\ne j}`$ 的 Perron 根，仍以 $`w_i,A`$ 表示缩放后的量。设原 Perron 根为 $`\lambda`$，则每棵 $`n`$ 点树的配分函数都乘以 $`\lambda^{-n}`$，第一至三节使用的矩阵的 Perron 根为一。记 $`\int f=\sum_iw_if_i`$、$`W=\int1`$、$`M_j=A^j{\bf1}`$、$`N_j=\int M_j=Z_{P_{j+1}}`$，尤其 $`N_0=W`$。矩阵 $`A`$ 关于内积 $`\langle f,h\rangle=\int fh`$ 自伴，其对称相似矩阵与 $`{\bf1}{\bf1}^{\mathsf T}-I`$ 合同，且 $`A^2`$ 逐项正。因此其余特征值均为 $`-t`$，其中 $`0\lt t\lt 1`$。Perron 向量 $`p_i=1/(1+w_i)`$ 满足特征方程 $`\int p=1`$。谱分解给出
 
+**(1)**
+
 ```math
  N_j=C+(-1)^j B_j,\qquad B_j=\sum_t c_t t^j,\qquad
- C=\frac{(\int p)^2}{\int p^2}\gt 1.                                           \tag{1}
+ C=\frac{(\int p)^2}{\int p^2}\gt 1.
 ```
 
 这里 $`c_t\ge0`$ 是常向量在相应负特征空间上的投影范数平方。由 $`0\lt p_i\lt 1`$ 得 $`C\gt 1`$。当各色不全等权时，$`A`$ 的行和不全相等，因而至少一个 $`c_t\gt 0`$。特别地，$`N_1\lt C`$，所有 $`N_j\le W`$，且 $`j\ge2`$ 时 $`N_j\le N_2`$。

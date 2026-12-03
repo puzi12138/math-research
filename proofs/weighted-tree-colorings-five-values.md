@@ -16,8 +16,10 @@ Set $`A_{ij}=w_j\mathbf1_{\{i\ne j\}}`$, $`M_j=A^j\mathbf1`$, and $`\langle f,g\
 
 The proof reduces the theorem to the estimate
 
+**(1)**
+
 ```math
-\langle M_4^2,A(M_2 M_3)\rangle_w\ge N_4. \tag{1}
+\langle M_4^2,A(M_2 M_3)\rangle_w\ge N_4.
 ```
 
 The left side is the partition function of the tree with two adjacent branching vertices, arms of lengths $`4,4`$ at one end and $`2,3`$ at the other. The right side is the normalized four-edge path moment.
@@ -91,9 +93,11 @@ Multiplying numerator and denominator by $`\prod_h(1+zw_h)`$ gives
 
 Read the coefficients of the first four positive powers, with $`K_0=1`$, to get
 
+**(2)**
+
 ```math
 K_1=R,\quad K_2=e_2+E,\quad K_3=Re_2+2e_3+F,\quad
- K_4=e_2K_2+2Re_3+3e_4+G. \tag{2}
+ K_4=e_2K_2+2Re_3+3e_4+G.
 ```
 
 Since $`e_3=VR+UE+F`$, $`2E\le R^2`$, and $`3F\le RE`$, we have $`2e_3+F\le 2Re_2`$. Thus $`K_3\le3Re_2`$ and $`K_4\ge e_2K_2`$. For the other direction, use $`e_2=V+UR+E`$ and $`e_4=VE+UF+G`$ to expand
@@ -116,8 +120,10 @@ The polynomial $`E^2-FR-2G`$ has nonnegative coefficients in the outside weights
 
 For $`\ell_l=\log(M_l(j)/M_l(i))`$, the bounds on $`K_3/K_4`$ relative to $`K_1/K_2`$ give
 
+**(3)**
+
 ```math
-\tfrac12\,\ell_2\ \le\ \ell_4\ \le\ 3\,\ell_2. \tag{3}
+\tfrac12\,\ell_2\ \le\ \ell_4\ \le\ 3\,\ell_2.
 ```
 
 Indeed $`\ell_l=\int_y^x K_{l-1}/(K_l+tK_{l-1})\,dt`$, and for $`t\ge0`$ the map $`s\mapsto s/(1+ts)`$ preserves multiplicative bounds by constants at least one. The log differences $`\ell_l`$ are positive across unequal weights by the message order.
@@ -208,17 +214,21 @@ M_2M_3=N_1 M_3+N_0M_4+M_5-N_3M_1-N_4\mathbf1 .
 
 By self-adjointness the spider value $`\langle M_2M_3,M_9\rangle_w`$ is $`N_1N_{12}+N_0N_{13}+N_{14}-N_3N_{10}-N_4N_9`$. For each distinct absolute negative eigenvalue $`t`$, denote the projection weight by $`c_t`$. Substitution of the spectral expansion gives the following exact difference from $`N_4`$:
 
+**(4)**
+
 ```math
 \sum_t c_t\left[C(1-t)(1+t^3)(1+t^9)-t^4(1-t^{10})\right]
- -\sum_{u\lt t}c_uc_t(t^9-u^9)(t+u)(t^3-u^3). \tag{4}
+ -\sum_{u\lt t}c_uc_t(t^9-u^9)(t+u)(t^3-u^3).
 ```
 
 Indeed the Perron quadratic terms cancel. The terms linear in the $`c_t`$ factor as displayed, and the quadratic term at $`t=u`$ cancels since all four products of $`B_j`$ have the same sum of indices. Across two distinct spectral values the quadratic terms group by the displayed factorization.
 
 The trace identity $`\mathrm{tr}A=0`$ says that the absolute negative eigenvalues, counted with multiplicity, sum to one. Hence for distinct $`u\lt t`$ one has $`u+t\le1`$. The factor multiplying $`c_uc_t`$ in the second sum of (4) is nonnegative and at most $`t^{12}\le t\le1-u`$. Assign it to the smaller $`u`$. For every $`u\le1/2`$, the coefficient of $`c_u`$ that remains is at least
 
+**(5)**
+
 ```math
-(C-B_0)(1-u)-u^4. \tag{5}
+(C-B_0)(1-u)-u^4.
 ```
 
 To see that $`C-B_0\ge1/2`$, put $`p_i=w_i/(1+w_i)`$, $`\alpha=\max_i p_i`$. The Perron equation gives $`\sum_i p_i=1`$, and the projection formula gives $`C^{-1}=\sum_i w_i/(1+w_i)^2=1-\sum_i p_i^2`$. Thus $`N_0/C\le(1-\alpha^2)/(1-\alpha)=1+\alpha`$, and $`C-B_0=2C-N_0\ge C(1-\alpha)\ge1/(1+\alpha)>1/2`$. In particular (5) is positive.

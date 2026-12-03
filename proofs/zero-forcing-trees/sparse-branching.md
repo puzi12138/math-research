@@ -15,9 +15,10 @@ then $(z_k(T_m))_k$ is weakly unimodal for all sufficiently large $m$. The numbe
 
 In fact, the explicit condition
 
+**(7)**
+
 $$
 M\ge 2^{30}(b+1)^2\bigl[\log_2(2b+2)\bigr]^2
-\tag{7}
 $$
 
 suffices for any individual caterpillar. In particular, for each fixed $b_0$ the right-hand side at $b=b_0$ is a uniform threshold for all caterpillars with $b\le b_0$. The threshold does not depend on the sizes of the leaf clusters.
@@ -40,9 +41,10 @@ r=\min\{|S|:S\text{ is eligible}\},\qquad w=s-r.
 
 **Lemma.** If
 
+**(1)**
+
 $$
 N\ge100(w+2)^2,\qquad h\ge24\log_2(2N),
-\tag{1}
 $$
 
 then $(z_k(G))_k$ is weakly unimodal.
@@ -62,20 +64,22 @@ If each new path contains two adjacent initially blue internal vertices, those v
 
 Fix an internal cardinality $t\ge N/3$ and select each new vertex independently with probability $p=t/N$. Conditional on choosing exactly $t$ vertices, the choice is uniform. Since $t$ is a mode of $`\mathop{\mathrm{Bin}}\nolimits(N,t/N)`$, the conditioning event has probability at least $1/(N+1)$. On each path, the probability that none of its $h$ disjoint adjacent pairs is entirely blue is at most $(8/9)^h$. The union bound and conditioning therefore give a failure proportion at most
 
+**(2)**
+
 $$
 \varepsilon=d(N+1)(8/9)^h
 \le\frac1{8N^2}.
-\tag{2}
 $$
 
 Here $d\le N$, $(8/9)^6<1/2$, and (1) gives $(8/9)^h\le(2N)^{-4}$.
 
 Write $Z_k=[x^k]Z$, and similarly for $P_k,E_k$. Since every eligible exterior size is $r+i$ for some $0\le i\le w$, condition (1) ensures that every nonzero summand of $P_k$ has $t=k-i\ge N/3$ when $k\ge\lfloor N/2\rfloor$. Consequently
 
+**(3)**
+
 $$
 0\le E_k\le\varepsilon P_k
 \qquad(k\ge\lfloor N/2\rfloor).
-\tag{3}
 $$
 
 For the left side, fix $S$ and let $f_j=[x^j]F_S$. Its successful internal sets form an upward-closed family. Counting containments between adjacent levels gives $(N-j)f_j\le(j+1)f_{j+1}$. Thus $f_j\le f_{j+1}$ for $j< N/2$, with negative-index coefficients interpreted as zero. Since each term in $Z$ shifts $F_S$ right by $|S|-r\ge0$, the coefficients $Z_k$ are nondecreasing for $k<\lfloor N/2\rfloor$.
@@ -89,20 +93,22 @@ $$
 
 For $L\le k\le K$ and $0\le i\le w$, set $t=k-i$ and $B_t=\binom Nt$. Condition (1) gives $1\le t\le N-1$ and $|t-N/2|\le w+2$. Direct calculation yields
 
+**(4)**
+
 $$
 \frac{B_{t-1}-2B_t+B_{t+1}}{B_t}
 =\frac{(N-2t)^2-N-2}{(t+1)(N-t+1)}
 \le-\frac1{2N}.
-\tag{4}
 $$
 
 Applying (4) to the nonnegative summands of $P$ gives $\Delta^2P_k\le-P_k/(2N)$, where $\Delta^2P_k=P_{k-1}-2P_k+P_{k+1}$. Here $P_k>0$. Using (3),
+
+**(5)**
 
 $$
 \Delta^2Z_k
 =\Delta^2P_k-E_{k-1}+2E_k-E_{k+1}
 \le\left(-\frac1{2N}+2\varepsilon\right)P_k<0.
-\tag{5}
 $$
 
 For $K\le k<N+w$, every nonzero term has $t=k-i\ge\lceil N/2\rceil+1$. The adjacent binomial ratio satisfies
@@ -136,9 +142,10 @@ Leave the remaining intervals as the subdivided edges. Their number $N$ of inter
 
 To bound $w$ in the lemma, consider any eligible exterior set. At each branching vertex at most one off-path leaf can be initially white. Indeed, two white leaves adjacent to the same vertex can never both be forced. Among the marked vertices there are at most $b+2$ additional white vertices. The absorbed intervals contribute at most $B_M$ more. Therefore every eligible exterior set omits at most $2b+2+B_M$ exterior vertices, and
 
+**(6)**
+
 $$
 w\le 2b+2+B_M.
-\tag{6}
 $$
 
 For the sequence in the theorem, the assumption on $b$ gives $B_M=o(\sqrt M)$ and hence $w=o(\sqrt M)$. Also $N\ge M-B_M\sim M$. Thus, for all sufficiently large indices, at least one long interval remains and both conditions in (1) hold. The lemma proves the theorem. For a fixed bound $b\le b_0$, the same estimates are uniform in $b$ and do not use the number of off-path leaves, yielding the stated threshold $M_0(b_0)$. $\square$
@@ -154,9 +161,10 @@ $$
 
 If
 
+**(8)**
+
 $$
 M-B\ge100D^2,
-\tag{8}
 $$
 
 then $N\ge M-B>0$, $w+2\le D$, and each remaining interval satisfies the logarithmic length condition in (1). The lemma therefore applies.

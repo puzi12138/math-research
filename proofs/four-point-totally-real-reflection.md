@@ -27,8 +27,10 @@ Q(x)Q(1/x)=C(x)C(1/x).
 The constant coefficients give $`\sum_nq_n^2=\sum_n c_n^2=M`$, whence
 
 
+**(1)**
+
 ```math
-\sum_n q_n(q_n-1)=0. \tag{1}
+\sum_n q_n(q_n-1)=0.
 ```
 
 
@@ -66,9 +68,11 @@ The field $`L`$ can be recovered from $`P`$ alone. Reduce $`P^*/P=N/H`$ to relat
 In an unfair factorization the index set $`J=\{n:q_n\notin\{0,1\}\}`$ is nonempty. Let $`r_2`$ be the number of complex-conjugate pairs of embeddings of $`L`$. The sum in the following strict inequality runs over all $`d`$ embeddings, including both members of every pair:
 
 
+**(2)**
+
 ```math
 \sum_{n\in J}\sum_\sigma (\mathrm{Im}\,\sigma(q_n))^2
- >\frac{d|J|}{4}. \tag{2}
+ >\frac{d|J|}{4}.
 ```
 
 

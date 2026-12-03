@@ -28,6 +28,9 @@ u=Y/\mu-1,\qquad v=Pu,\qquad
 h(z)=z-\log(1+z),\qquad H(z)=\mathbb E h(z).
 ```
 Both $`u,v`$ have mean zero. Write $`\langle f,g\rangle_\pi=\sum_i\pi_i f_i g_i`$ and $`\|f\|_\pi^2=\langle f,f\rangle_\pi`$. Their values and differences satisfy
+
+**(1)**
+
 ```math
 \begin{aligned}
 1+u_i&=D(1+t_i),\\[1pt]
@@ -36,7 +39,6 @@ Both $`u,v`$ have mean zero. Write $`\langle f,g\rangle_\pi=\sum_i\pi_i f_i g_i`
 v_i-v_j&=(\beta-t_i-t_j)(u_i-u_j),\\[1pt]
 DS&=1+\mathbb E u^2.
 \end{aligned}
-\tag{1}
 ```
 The last line follows from $`\mathbb E Y^2=S/D`$.
 
@@ -62,10 +64,12 @@ The operator $`P`$ is similar to $`A/\lambda`$, whose symmetric representation i
 D_6=2H(u)+\log(1+\|P^3u\|_\pi^2).
 ```
 We have
+
+**(2)**
+
 ```math
 D_6-5c
 \le -3H(u)+5H(v)+\eta^4\mathrm{Var}(v).
-\tag{2}
 ```
 Every tree with at least five leaves has $`r\ge5`$, so either $`r`$ is odd or $`r\ge6`$. Proving (2) strictly negative therefore proves the theorem for trees with at least five leaves. The nonpaths with at most four leaves have one branching vertex or two trivalent branching vertices, by $`L=2+\sum_{\deg(v)\ge3}(\deg(v)-2)`$. These cases are treated below. [Small leaf counts](#small-leaf-counts)
 
@@ -80,9 +84,11 @@ This is the secular equation of the symmetric rank-one update. It increases stri
 F(r)\ \ge\ \frac{x}{x-r}-\frac{1+y}{(1+x)(r-y)}.
 ```
 Indeed $`t_i/(r-t_i)=a_i(1+t_i)/(r-t_i)\le a_i(1+y)/(r-y)`$ for $`i\gt 1`$, and $`\sum_{i\gt 1}a_i=1/(1+x)`$. The right side equals one at $`r=x(1+y)/(1+x)`$, so the increasing function $`F`$ has its root at or below that value. If the maximum is repeated, the lower spectral bound $`-xI`$ suffices for the same conclusion. Hence
+
+**(3)**
+
 ```math
 \eta\le\frac{x(1+y)}{1+x}=p(1+y)\le x.
-\tag{3}
 ```
 
 For $`z\gt -1`$,
@@ -90,33 +96,41 @@ For $`z\gt -1`$,
 h(z)=z^2\int_0^1\frac{s}{1+sz}\,ds.
 ```
 If $`z\le M`$ with $`M\ge0`$, Jensen using density $`2s`$ gives $`h(z)\ge z^2/[2(1+2M/3)]`$. If $`z\ge-\gamma`$ with $`0\le\gamma\lt 1`$, the secant bound $`1/(1-s\gamma)\le1+s\gamma/(1-\gamma)`$ gives
+
+**(4)**
+
 ```math
 h(z)\le z^2\left(\frac12+\frac{\gamma}{3(1-\gamma)}\right).
-\tag{4}
 ```
 In particular, let $`L_u,U_v`$ be these quadratic lower and upper coefficients for $`u,v`$. With $`\alpha=\mathrm{Var}(v)/\mathrm{Var}(u)`$, the right side of (2), divided by $`\mathrm{Var}(u)`$, is bounded by
+
+**(5)**
+
 ```math
 -3L_u+(5U_v+\eta^4)\alpha .
-\tag{5}
 ```
 At unequal weights $`\mathrm{Var}(u)\gt 0`$.
 
 The variance of $`u`$ can be decomposed into a sum over unordered color pairs using $`\mathrm{Var}(u)=\sum_{i\lt j}\pi_i\pi_j(u_i-u_j)^2`$. By (1), the variance of $`v`$ uses the same terms multiplied by $`(\beta-t_i-t_j)^2`$. A useful bound for a pair of colors $`i,j`$ is $`t_i+t_j-\beta\le a_i+a_j`$, since $`t_k-a_k t_k=a_k`$. When $`i`$ is one of the first two colors and $`j\gt 2`$, the absolute slope is at most $`1-y`$. For the slope with negative sign, for example,
+
+**(6)**
+
 ```math
 x+t_j-\beta
 \le p-by+a_j
 \le p-by+1-p-b=1-y.
-\tag{6}
 ```
 At the second color the analogous bound is $`1-x`$. For the positive sign, $`\beta-t_i-t_j\le x-y\le1-y`$.
 
 Let $`\mathcal D=\{3,\ldots,q\}`$ and $`R=1-p-b`$. We use $`V_A,V_C,V_B`$ for the pair variance contributions of the first two colors together, pairs crossing from those colors to $`\mathcal D`$, and pairs within $`\mathcal D`$, respectively. All ratios computed with $`u`$ agree with those computed with $`t`$. Let $`\Pi_{\mathcal D}=\sum_{i\in\mathcal D}\pi_i`$. The unnormalized $`\mathcal D`$ mass $`\sum_{\mathcal D}a_i(1-a_i)`$ is between $`R(1-R)`$ and $`R`$. Also, comparing differences in $`\mathcal D`$ to their deviations from $`y`$ gives
+
+**(7)**
+
 ```math
 \begin{aligned}
 V_B &\le \Pi_{\mathcal D}\sum_{\mathcal D}\pi_i(t_i-y)^2,\\[1pt]
 V_C &\ge (1-\Pi_{\mathcal D})\sum_{\mathcal D}\pi_i(t_i-y)^2,
 \end{aligned}
-\tag{7}
 ```
 when the pair contributions are computed with $`t`$. The first inequality is a variance identity with a nonnegative mean square discarded. The second uses $`x\ge y\ge t_i`$.
 
@@ -146,13 +160,15 @@ Suppose $`y\ge2/3`$, still with $`x\le1`$. Then $`p,b\ge2/5,\ R\le1/5,\ t_j\le1/
 \le\frac{5}{12}\cdot\frac{(1/4)^2}{4(5/12)^2}=\frac3{80}.
 ```
 Here $`\Pi_{\mathcal D}/(1-\Pi_{\mathcal D})\le (1/5)/(12/25)=5/12`$. To bound $`V_A/V_C`$, take $`\delta=x-y`$, $`d_x=x-R/(1-R)`$, and $`d_y=y-R/(1-R)`$. For $`\delta=0`$, $`V_A=0`$. Otherwise
+
+**(8)**
+
 ```math
 \frac{V_A}{V_C}
 \le\left[
 R(1-R)\left(\frac{(d_x/\delta)^2}{b(1-b)}
          +\frac{(d_y/\delta)^2}{p(1-p)}\right)
 \right]^{-1}.
-\tag{8}
 ```
 This bound uses the lower unnormalized stationary mass $`R(1-R)`$ on $`\mathcal D`$, and $`x-t_j\ge d_x,\ y-t_j\ge d_y`$ there. At fixed $`b`$, the right side increases with $`p\le1/2`$. To see this, $`R(1-R)`$ decreases and $`p(1-p)`$ increases. Moreover
 ```math
@@ -179,15 +195,19 @@ The function $`p-b^2/(1-p)`$ increases with $`p\le1/2`$ for fixed $`b\le p`$. Th
 Fix one color of weight $`x\le1`$, and let $`\mathcal B=\{2,\ldots,q\}`$. The conditional means of $`u`$ on the two parts are $`U,-rU`$ and of $`v`$ are $`-V,rV`$, where $`r=\pi_1/(1-\pi_1)`$. At unequal weights $`U\gt 0`$ and $`V\gt 0`$. The first follows from the maximum value of $`u`$ at color 1. The second follows from $`v_j-v_1=(x+t_j-\beta)(u_1-u_j)\ge0`$, strictly for some $`j`$.
 
 Set $`B=1-p,\ s_i=a_i/B`$ for $`i\in\mathcal B`$, and $`Q=\sum_{\mathcal B}s_i^2`$. Then
+
+**(9)**
+
 ```math
 U=p-BQ,\qquad r=\frac{p}{1-BQ},\qquad
 \frac{V}{U}=\frac{p-\mathrm{Var}(u)/U}{B}.
-\tag{9}
 ```
 For the last equality, $`v_i=(1+t_i)\sum_j a_j u_j-t_i u_i`$ and $`\sum_j a_j u_j=\mathbb E[(1+u)u]=\mathrm{Var}(u)`$. We show
+
+**(10)**
+
 ```math
 \kappa=\frac{V}{U}\le \min\left(\frac{2p}{1+p},r\right).
-\tag{10}
 ```
 Put $`T=\sum_{\mathcal B}s_i/(1-Bs_i)`$. Then $`S=p/B+BT,\ D=B(1+p-BQ)`$, giving $`\mathrm{Var}(u)=(1+p-BQ)(p+B^2T)-1`$. Define
 ```math
@@ -201,9 +221,11 @@ G(T_J)=\frac{p(1-2Q)B^2U}{(1+p)(1-BQ)}.
 The corresponding bound for $`\kappa`$ simplifies to $`r`$. It also proves $`G(T)\ge0`$ for $`Q\le1/2`$.
 
 For $`Q\ge1/2`$ a second lower bound is
+
+**(11)**
+
 ```math
 T\ge T_E=\frac{1-B(1-Q)}{p+B^2(1-Q)/2}.
-\tag{11}
 ```
 To prove it, let $`F(z)=\prod_{\mathcal B}(1-s_i z)`$ and $`F_2(z)=1-z+(1-Q)z^2/2`$. The desired inequality is $`-F'(B)/F(B)\ge -F_2'(B)/F_2(B)`$. At $`z=B\lt 1`$ both denominators are positive and $`F_2'(B)\lt 0`$. The cross product satisfies
 ```math
@@ -256,9 +278,11 @@ H(u)-H_u^G\ge\frac{V_u^B}{2K^2},
 H(v)-H_v^G\le\frac{V_v^B}{2M^2}.
 ```
 There is no remainder from the group consisting of color 1. Thus if $`V_v^B\le A V_u^B`$, the conditional contribution to the right side of (2) is at most
+
+**(12)**
+
 ```math
 \left[-\frac{3}{2K^2}+\left(\frac5{2M^2}+\eta^4\right)A\right]V_u^B .
-\tag{12}
 ```
 
 For $`x\ge4/5,\ y\le1/3`$, $`\beta\ge px\gt 1/3`$, so $`v_i\ge0`$ on $`\mathcal B`$ by (1). Also $`K=260/243`$ works since $`1+u_i\le(4/3)(1-(4/9)^2)`$ on $`\mathcal B`$. The absolute pair slopes within $`\mathcal B`$ are at most $`\beta\le2/3`$, because $`t_i,t_j\le1/3\le\beta`$ and $`\beta\le px+(1-p)y\le2/3`$. Set $`A=4/9,\ M=1,\ \eta\le2/3`$. The coefficient in (12) is at most $`-10975363/98560800\lt 0`$.

@@ -17,9 +17,10 @@ Reflect both variables if needed, then translate both minima to zero. These oper
 
 For a support $`\{0,u,v,w\}`$ we can thus write $A=1+sx^u+tx^v+x^w$ with $0<s,t\le1$. Write $b_n=[x^n]B$ and $c_n=[x^n]C$, taking coefficients outside the supports to be zero. The unit contribution at degree $w$ from $x^w B(0)$ forces
 
+**(1)**
+
 $$
 b_w=b_{w-u}=b_{w-v}=0.
-\tag{1}
 $$
 
 Once $s=t=1$, coefficient comparison in ascending degree makes every coefficient of the original $B$ an integer. Its coefficients lie in $[0,1]$, so the original normalized factors both have coefficients in $`\{0,1\}`$. Thus each probability is constant on its respective support.
@@ -34,9 +35,10 @@ $$
 
 For this calculation, use $b_n,c_n$ for the restricted coefficients. At degree $k$, the rescaled leading term $x^k$ contributes $1\cdot b_0=1$ and fills the product coefficient, so
 
+**(2)**
+
 $$
 b_k=b_{k-1}=b_{k-2}=0.
-\tag{2}
 $$
 
 Suppose $t<1$. Whenever $2\le n<k$ and $b_n=b_{n-1}=0$, the coefficient equation reduces to $c_n=t b_{n-2}$. Since $0\le t b_{n-2}<1$ and $`c_n\in\{0,1\}`$, this forces $b_{n-2}=0$. Start with the consecutive zeros $b_{k-1}=b_{k-2}=0$ from (2) and apply the implication down to $n=2$. It gives $b_0=0$, contradicting $b_0=1$. Thus $t=1$.

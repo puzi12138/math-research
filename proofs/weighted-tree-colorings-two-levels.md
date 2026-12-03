@@ -47,11 +47,12 @@ t=\frac ba .
 
 Here $`\mathbf 1=(1,1)^{\mathsf T}`$, so $`H`$ is the contribution of a leaf. The ratio map is strictly decreasing because $`\det C=-(q-1)ab\lt 0`$. With $`S=m_1a+m_2b`$, we have $`h=(S-a)/(S-b)`$ and $`S\gt a+b`$. Thus $`h\lt 1`$ and $`a(S-a)-b(S-b)=(a-b)(S-a-b)\gt 0`$ gives $`h\gt t`$. Substitution gives $`\phi(t)=1`$. In summary,
 
+**(1)**
+
 ```math
 0\lt t\lt h\lt 1,
 \qquad
 \phi(t)=1.
-\tag{1}
 ```
 
 ## 2. Effect of moving a branch
@@ -60,10 +61,11 @@ Consider endpoints $`p,s`$ of a path of one or two edges. Let $`X,Y`$ be their f
 
 The original weight sum is $`\sum_{i,j}\mu_iL_{ij}X_iF_iY_j`$. After reattachment the sum is $`\sum_{i,j}\mu_iL_{ij}X_iY_jF_j`$. The diagonal terms cancel, leaving
 
+**(2)**
+
 ```math
 Z_{\rm old}-Z_{\rm new}
 =\mu_1L_{12}(F_1-F_2)(X_1Y_2-X_2Y_1).
-\tag{2}
 ```
 
 The sign is the sign of $`(\rho(F)-1)(\rho(X)-\rho(Y))`$. This formula also applies to several branches moved together by taking $`F`$ to be the product of their contributions.
@@ -82,9 +84,10 @@ C^2=(\mathrm{tr}C)C+(q-1)ab\,I.
 
 Set $`\Delta_\ell=Z_{T_\ell}(w)-Z_{P_{n-2+\ell}}(w)`$. Both terms obey the matrix recurrence, so
 
+**(3)**
+
 ```math
 \Delta_2=(\mathrm{tr}C)\Delta_1+(q-1)ab\,\Delta_0.
-\tag{3}
 ```
 
 Minimal order gives $`\Delta_0\ge0`$. Suppressing one degree-two vertex to form $`T_1`$ preserves all other vertex degrees, including a degree of at least three, so $`T_1`$ is a nonpath of smaller order and $`\Delta_1\gt 0`$. Equation (3) contradicts $`\Delta_2\le0`$.
@@ -107,25 +110,28 @@ Thus the branch through $`v`$ contributes a factor of ratio $`\phi(r_v)`$ at $`u
 
 **Move one leaf to another leaf.** If $`r_v\gt t`$, delete $`ux_2`$ and add $`x_1x_2`$. Apply (2) at $`u,x_1`$ with moved factor $`H`$ and fixed factors of ratios $`h^{k-2}\phi(r_v)`$ and $`1`$. By (1) and strict decrease of $`\phi`$, $`\phi(r_v)\lt 1`$. The old weight sum exceeds the new one because
 
+**(4)**
+
 ```math
 (h-1)\bigl(h^{k-2}\phi(r_v)-1\bigr)\gt 0.
-\tag{4}
 ```
 
 It remains to consider $`r_v\le t`$. Since $`t\lt 1`$, some $`r_i\lt 1`$. For this index put $`W=\prod_{\ell\ne i}r_\ell`$.
 
 **Move a whole branch when $`W\lt 1`$.** Delete $`vz_i`$ and add $`x_1z_i`$. In (2) the path is $`v,u,x_1`$. The intervening factor is $`H^{k-1}`$ from the other leaves at $`u`$. The moved factor is $`CU_i`$, and the fixed factors at the endpoints have ratios $`W`$ and $`1`$. The old weight sum exceeds the new one because
 
+**(5)**
+
 ```math
 (r_i-1)(W-1)\gt 0.
-\tag{5}
 ```
 
 **Move the other leaves of $`u`$ when $`W\ge1`$.** Keep $`x_1`$ at $`u`$. For $`\ell=2,\ldots,k`$, delete $`ux_\ell`$ and add $`z_ix_\ell`$. Use the path $`u,v,z_i`$ in (2). The intervening factor comes from the branches at $`v`$ other than those through $`u`$ and $`z_i`$. The moved factor is $`H^{k-1}`$, the fixed factor at $`u`$ is $`H`$, and the fixed factor at $`z_i`$ is $`U_i`$. Since $`r_iW=r_v\le t\lt h=\phi(1)`$ and $`W\ge1`$, we have $`\phi(R_i)=r_i\lt h`$. Strict decrease of $`\phi`$ gives $`R_i\gt 1`$. The old weight sum exceeds the new one because
 
+**(6)**
+
 ```math
 (h^{k-1}-1)(h-R_i)\gt 0.
-\tag{6}
 ```
 
 One of these moves always produces a tree of the same order with strictly smaller weight sum, contradicting the choice of $`T`$. This proves the strict inequality for every nonpath when both weight values occur.

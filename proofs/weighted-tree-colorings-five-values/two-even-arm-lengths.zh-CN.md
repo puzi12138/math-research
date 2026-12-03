@@ -19,8 +19,10 @@ $`M_j(i)`$ 是固定起点颜色为 $`i`$ 时的 $`j`$ 边路径贡献，省略�
 
 设 $`C`$ 为 $`\mathbf1`$ 在 Perron 特征空间上正交投影的加权平方范数，$`c_\theta`$ 为其在负特征值 $`\theta`$ 的特征空间上的相应平方范数。则
 
+**(1)**
+
 ```math
-N_j=C+(-1)^jB_j,\qquad B_j=\sum_{\theta\lt 0}c_\theta|\theta|^j. \tag{1}
+N_j=C+(-1)^jB_j,\qquad B_j=\sum_{\theta\lt 0}c_\theta|\theta|^j.
 ```
 
 若权重不全相等，$`A\mathbf1`$ 的坐标亦不全相等，故 $`\mathbf1`$ 具有非零负谱投影。此时 $`B_j>0`$ 且严格递减。
@@ -29,9 +31,11 @@ N_j=C+(-1)^jB_j,\qquad B_j=\sum_{\theta\lt 0}c_\theta|\theta|^j. \tag{1}
 
 以下证明，权重不全相等时有
 
+**(2)**
+
 ```math
 \min\left\{\sum_i P_i\frac{U_i}{W_i},
-           \sum_i P_i\frac{W_i}{U_i}\right\}\lt C. \tag{2}
+           \sum_i P_i\frac{W_i}{U_i}\right\}\lt C.
 ```
 
 写 $`e=\sum_{i\lt j}w_iw_j`$。由 $`\mathrm{tr} A=0`$，所有负特征值的绝对值按重数相加为 $`1`$。计算 $`\mathrm{tr}(A^2)=2e`$，得
@@ -49,9 +53,11 @@ U_i=2e-w_iM_1(i)\in[e,2e],\qquad
 
 第一个区间使用 $`w_iM_1(i)=\sum_{j\ne i}w_iw_j\le e`$。第二个区间来自 $`W=A^2U`$ 与 $`U=A^2\mathbf1`$，因此 $`W_i/U_i`$ 是 $`U`$ 各坐标的加权平均。式 (2) 中两和的算术平均记为 $`D`$。由 $`W_i/U_i\in(1/2,2)`$，有
 
+**(3)**
+
 ```math
 D=N_1+\frac12\sum_i w_i M_1(i)\frac{(U_i-W_i)^2}{U_iW_i}
-  \lt \frac54N_1,\qquad N_1=2e. \tag{3}
+  \lt \frac54N_1,\qquad N_1=2e.
 ```
 
 若 $`C\ge 5N_1/4`$，即得 (2)。否则令 $`a_i=w_i/(1+w_i)`$、$`\alpha=\max_i a_i`$。对 Perron 向量 $`f`$，方程 $`Af=f`$ 给出 $`(1+w_i)f_i=\sum_jw_j f_j`$，由此可取 $`f_i=(1+w_i)^{-1}`$，且 $`\sum_i a_i=1`$。因此
@@ -92,9 +98,11 @@ $`(3/7)^{3/2}(4/7)^2\lt 1/10`$，在 $`t^2=3/7`$ 处取到。故 (3) 中的增�
 
 若 $`k=1`$，第二个中心为二度点，所得即蜘蛛树或路径，结论由单分叉树的并臂比较给出。设 $`k\ge2`$。寻找整数 $`0\le h_2\le m`$、$`0\le h_4\le p`$，使
 
+**(4)**
+
 ```math
 (h_2,h_4,1)=\left(1-\frac1k\right)(s_2,s_4,0)+\frac1k(m,p,k),\qquad
-(s_2,s_4)=\left(\frac{kh_2-m}{k-1},\frac{kh_4-p}{k-1}\right), \tag{4}
+(s_2,s_4)=\left(\frac{kh_2-m}{k-1},\frac{kh_4-p}{k-1}\right),
 ```
 
 且 $`\Phi(s_2,s_4,0)\lt C`$。先令 $`h_2=\lceil m/k\rceil`$、$`h_4=\lceil p/k\rceil`$。若 $`kh_2-m+kh_4-p\le k-1`$，则 $`s_2,s_4\ge0`$ 且 $`s_2+s_4\le1`$。点 $`(s_2,s_4,0)`$ 属于上述三个奇边数路径点的凸包。

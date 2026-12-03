@@ -28,9 +28,11 @@ Write $`Q=P^*B`$, $`m=C(1)`$, and $`q_n=[x^n]Q`$. Nonnegativity gives $`\mathop{
 It follows that
 
 
+**(1)**
+
 ```math
 |E-D|-|E+D|
-   =\sum_{n\in \mathop{\mathrm{supp}}\nolimits Q}(q_n-1)^2.                 \tag{1}
+   =\sum_{n\in \mathop{\mathrm{supp}}\nolimits Q}(q_n-1)^2.
 ```
 
 
@@ -51,9 +53,11 @@ Theorem 1 includes symmetric factor supports. If $`E=w-E`$ or $`D=(\deg B)-D`$, 
 A second form of the reflection identity is
 
 
+**(2)**
+
 ```math
 \sum_{n\notin E+D}q_n
-   =\frac12\sum_n(q_n-c_n)^2.                                \tag{2}
+   =\frac12\sum_n(q_n-c_n)^2.
 ```
 
 

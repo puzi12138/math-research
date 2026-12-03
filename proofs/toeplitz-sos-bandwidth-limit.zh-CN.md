@@ -326,9 +326,10 @@ A_x=\begin{pmatrix}0&H_{x^-}\\H_{x^+}&0\end{pmatrix},
 
 对 $t\ge0$，定义 $x_t^\sigma(p)=x^\sigma(p+t)$、$`y_t^\sigma(p)=y^\sigma(p+t)`$（$`p>0`$）。在固定变量的四次多项式意义下，以下恒等式逐系数成立。
 
+**(D1)**
+
 ```math
 \Phi(x,y)=\int_0^\infty \mathcal D(x_t,y_t)\,dt .
-\tag{D1}
 ```
 
 先看带权楔积项。Hankel 算子的 Hilbert–Schmidt 内积为 $`\langle H_f,H_g\rangle_{\rm HS}=\int_0^\infty p f(p)g(p)\,dp`$，故
@@ -368,18 +369,20 @@ A_x=\begin{pmatrix}0&H_{x^-}\\H_{x^+}&0\end{pmatrix},
 
 对每侧整数深度 $1,\ldots,M$，定义离散深度增量
 
+**(D2)**
+
 ```math
 D_M=\sum_{\{(\sigma,p),(\tau,q)\}}(p+q-1)z_{\sigma p,\tau q}^{\,2}
 -\sum_{d\in\mathbb Z}
 \left(\sum_{u\ge1} W_{u+d_+,u+d_-}\right)^2 ,
-\tag{D2}
 ```
 
 第一项对所有互异的带符号标签的无序对求和，范围外的系数置为零，且 $W_{pq}=z_{+p,-q}$。角部型 $\Phi_M=F_M/2$ 有如下精确分解。
 
+**(D3)**
+
 $$
 \Phi_M(x,y)=\sum_{t=0}^{M-1}D_{M-t}(x_{>t},y_{>t}).
-\tag{D3}
 $$
 
 其中 $x_{>t}$ 表示在两侧删去不超过 $t$ 的深度变量，并将 $p$ 改记为 $p-t$。证明只需观察，Hankel 角块的交换子核为 $\min(p,q,p',q')$，等于四个深度都超过阈值 $t$ 的整数阈值个数。而带权楔积项的系数 $pq$ 等于 $\sum_{t=0}^{\min(p,q)-1}(p+q-2t-1)$。

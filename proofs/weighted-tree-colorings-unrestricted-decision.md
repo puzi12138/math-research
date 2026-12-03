@@ -26,9 +26,11 @@ This definition uses only the sizes of the components left after deletion. Let $
 
 **Deletion lemma.** For a spider with three arms of lengths $`a,b,c\ge1`$ and $`n=1+a+b+c`$,
 
+**(1)**
+
 ```math
  D(\mathrm{Sp}_{a,b,c})-D(P_n)
-   =\sum_i w_i^3 M_{a-1}(i)M_{b-1}(i)M_{c-1}(i)\gt 0 .                    \tag{1}
+   =\sum_i w_i^3 M_{a-1}(i)M_{b-1}(i)M_{c-1}(i)\gt 0 .
 ```
 
 Every nonpath $`T`$ has $`D(T)\gt D(P_n)`$. If the largest weight $`M`$ is at least one and the other weights sum to one, then $`D(T)-D(P_n)\ge1`$.
@@ -43,8 +45,10 @@ To prove (1), put $`m=a+b+c`$ and $`S_h=\sum_{j=0}^{h-1}z_j z_{m-j}`$, with $`S_
 
 For example the $`S_a`$ contribution is $`uZ(u)[u,v,w]f`$, by writing $`a=j+1+a'`$ when summing the terms with $`j\lt a`$. The expression simplifies to
 
+**(2)**
+
 ```math
-       uvw Z(u)Z(v)Z(w)\,[u,v,w]\!\left(\frac{1-1/Z(t)}t\right).          \tag{2}
+       uvw Z(u)Z(v)Z(w)\,[u,v,w]\!\left(\frac{1-1/Z(t)}t\right).
 ```
 
 Indeed, in the barycentric formula $`[u,v,w]f=\sum_i c_i f(i)`$ over the three arguments, $`\sum_i c_i=0`$. The coefficient of $`f(i)f(j)`$ for $`i\ne j`$ in the last two terms of the preceding display is $`c_i+c_j=-c_k`$ for the third argument $`k`$. Use also $`[u,v,w](1/t)=1/(uvw)`$. The identities are rational identities for distinct arguments, and their combined formal power series gives the desired coefficients.
@@ -60,10 +64,12 @@ The second divided difference of $`w_i/(1+w_i t)`$ is $`w_i^3/\prod_{s\in\{u,v,w
 
 In any nonpath choose a branching vertex with two pendant arms, of lengths $`a,b`$. Such a vertex exists at an end of the tree formed by the branching vertices and their connecting paths; a single branching vertex also suffices. Let the sizes of its other branches be $`r_i`$ with sum $`c\ge1`$. Detach the first edge of the $`b`$-arm from the center and attach that arm to the tip of the $`a`$-arm. The resulting tree $`T'`$ has one fewer leaf. Every deletion outside the two arms and their center gives exactly the same list of component sizes before and after this operation. At the center, the change is $`(\prod_i z_{r_i})(z_a z_b-z_{a+b})`$. The change along the two arms is $`S_a+S_b-S_{a+b}`$. Hence
 
+**(3)**
+
 ```math
  D(T)-D(T')
  =D(\mathrm{Sp}_{a,b,c})-D(P_n)
-   +\left(\prod_i z_{r_i}-z_c\right)(z_a z_b-z_{a+b}).                 \tag{3}
+   +\left(\prod_i z_{r_i}-z_c\right)(z_a z_b-z_{a+b}).
 ```
 
 Both factors in the last product are nonnegative since joining disjoint paths by new edges only removes colorings. Repetition ends in $`P_n`$. In the stated normalization, $`M_j(*)\ge1`$ for the largest color $`*`$: color alternate vertices of the continuation with the largest color and allow the entire residual palette on the others. Thus the largest-color summand in the first application of (1) is at least one. This proves all claims of the lemma.
@@ -89,18 +95,22 @@ For each component $`C`$ of $`T-v`$, let $`r_C(i)`$ be the probability that its 
 
 where the product runs over components; the path has the same formula. Summing these equal derivatives for tree and path over all $`q'`$ colors gives
 
+**(4)**
+
 ```math
  q' G\le\sum_v A_v\sum_i\!\left[1-\prod_{C\subset T-v}(1-r_C(i))\right]
-        \le\sum_v\deg_T(v)A_v\le\Delta(T)\sum_v A_v .                    \tag{4}
+        \le\sum_v\deg_T(v)A_v\le\Delta(T)\sum_v A_v .
 ```
 
 The first bound drops the path's nonnegative correction; the second uses the union bound and $`\sum_i r_C(i)=1`$. Each label contributes one term even when several labels have a common weight.
 
 Minimality of $`n`$ gives $`Z_C\ge z_{|C|}`$ for each component after deleting any vertex of $`T`$; both path components are already paths. Using $`Z_T\le z_n`$ and §1 gives
 
+**(5)**
+
 ```math
  G\ge\frac{D(T)-D(P_n)}{z_n}\gt 0,\qquad
- q'\le\Delta(T)\left(1+\frac{\sum_u Z_{P_n-u}}{D(T)-D(P_n)}\right).      \tag{5}
+ q'\le\Delta(T)\left(1+\frac{\sum_u Z_{P_n-u}}{D(T)-D(P_n)}\right).
 ```
 
 To compare the two terms uniformly in the tree order, let $`p_i=(\lambda+w_i)^{-1}`$ for the transfer $`A_{ij}=w_j{\bf1}_{i\ne j}`$. From $`Ap=\lambda p`$, $`\sum_iw_i p_i=1`$, and $`\lambda p\le{\bf1}\le(\lambda+M)p`$, we have
@@ -113,9 +123,11 @@ To compare the two terms uniformly in the tree order, let $`p_i=(\lambda+w_i)^{-
 For $`j\ge1`$ the second inequality follows by applying $`A^{j-1}`$ to the upper bound on $`{\bf1}`$ and summing with $`w_i`$; it holds also at $`j=0`$. At every arm merge in (3), the dominant-color term of (1) is therefore at least
 $`\lambda^{n-1}(M/(\lambda+M))^3`$, since the three message lengths add to $`n-4`$. Each merge removes exactly one leaf. If $`T`$ has $`L`$ leaves, there are $`L-2`$ merges. The two path components after deleting a vertex have total order $`n-1`$, counting an empty path at an endpoint. Thus (5) gives the more precise, palette-dependent bound
 
+**(6)**
+
 ```math
  q'\le\Delta(T)+\frac{\Delta(T)}{L-2}\,n
-                   (1+\lambda/M)^3(1+M/\lambda)^2 .                      \tag{6}
+                   (1+\lambda/M)^3(1+M/\lambda)^2 .
 ```
 
 Since $`\Delta(T)\le L`$, $`L\ge3`$, $`\sqrt M\le\lambda\lt M`$, and $`M\lt 10^{20}`$, this yields

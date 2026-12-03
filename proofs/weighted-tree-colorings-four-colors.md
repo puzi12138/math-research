@@ -39,11 +39,12 @@ $$
 
 If two arms of lengths $a,b$ meet at a vertex and $J$ is the contribution of the rest of the tree at that vertex, detaching the first edge of the $b$-arm and attaching it to the leaf of the $a$-arm gives an arm of length $a+b$. The number of vertices is preserved, and
 
+**(1)**
+
 $$
 Z_{\rm old}-Z_{\rm new}
 =\frac12\sum_{i,j}w_i(A^a)_{ij}
   (J_i-J_j)(M_b(i)-M_b(j)).
-\tag{1}
 $$
 
 Every positive path message $M_b$ decreases as the color weight increases. The same holds for a product of arm messages. Consequently, (1) is nonnegative whenever $J$ has the same order. This is the standard arm-merging identity used in the [three-color proof](weighted-tree-colorings-three-colors.md#1-path-messages-and-merging-arms).
@@ -58,17 +59,19 @@ $$
 
 where $e_r$ is the $r$-th elementary symmetric polynomial in the four weights. Cayley–Hamilton gives
 
+**(2)**
+
 $$
 A^4=e_2A^2+2e_3A+3e_4I.
-\tag{2}
 $$
 
 Fix all segments except one and let $\Delta_\ell$ be the difference between the decorated tree and the path after that segment has length $\ell$. Both partition functions are linear forms in $A^\ell$, with the path having the same total number of vertices. Hence (2) gives
 
+**(3)**
+
 $$
 \Delta_\ell=e_2\Delta_{\ell-2}+2e_3\Delta_{\ell-3}+3e_4\Delta_{\ell-4}
 \qquad(\ell\ge4).
-\tag{3}
 $$
 
 All coefficients are positive. It is therefore enough to check segment lengths $0,1,2,3$. A zero arm or zero connector reduces to a path, a spider, or a double-spider with two trivalent centers, covered by the preceding arm and [odd-connector lemmas](weighted-tree-colorings-odd-bridge.md). For a nonpath, the $\Delta_{\ell-2}$ term keeps the segment positive and the branching pattern, so strictness propagates through (3) when the weights are unequal.

@@ -29,9 +29,11 @@ C=P_a B,\qquad P_a(x)=1+ax^d+x^M+x^{2M},\qquad
 
 <a name="eq-grid"></a>
 
+**(1)**
+
 ```math
 c_{i,j}=b_{i,j}+b_{i-1,j}+b_{i-2,j}+a b_{i,j-1},\qquad
-b_{i,j+M}=b_{i+d,j}.\tag{1}
+b_{i,j+M}=b_{i+d,j}.
 ```
 
 每列若有正的因子系数，则在右邻列同一行给出严格介于零与一之间的贡献，须由该列同一行或更低的正因子系数补足为一。由原点出发及周期关系可知所有列都有最低正项行号 $s(j)$，且 $s(j)\le s(j-1),\ s(j+M)=s(j)-d$。若下降深度 $D=s(j-1)-s(j)>0$，新底项只能等于 1。若 $D=1,2$，它会与来自旧底项的正贡献在同一位置相加超过 1，故 $D\ge3$。
@@ -249,20 +251,26 @@ g_{-j-1}(b)=\frac{(b^2-x)^2(-b)^j}{R^{j+1}}\quad (|b|\lt R)
 
 <a name="eq-firstmoment"></a>
 
+**(2)**
+
 ```math
-\sum_s\ell_s g_s(b)^2 =M(h),\tag{2}
+\sum_s\ell_s g_s(b)^2 =M(h),
 ```
 
 <a name="eq-secondmoment"></a>
 
+**(3)**
+
 ```math
-\sum_s\ell_s^3 g_s(b)^2=\tfrac14 M(h)+3hx(h+x),\tag{3}
+\sum_s\ell_s^3 g_s(b)^2=\tfrac14 M(h)+3hx(h+x),
 ```
 
 <a name="eq-thirdmoment"></a>
 
+**(4)**
+
 ```math
-\sum_s\ell_s |\partial_b g_s(b)|^2=\tfrac32(3h^2+x^2).\tag{4}
+\sum_s\ell_s |\partial_b g_s(b)|^2=\tfrac32(3h^2+x^2).
 ```
 
 为验证三式，取实数 $v$ 在 $b$ 附近且同一分支，令 $u=bv$。由 $\sum_{j\ge0}(j+1/2)q^j=(1+q)/(2(1-q)^2)$，得

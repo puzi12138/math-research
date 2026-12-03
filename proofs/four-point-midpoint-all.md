@@ -33,9 +33,11 @@ For integer rows $i$ and columns $j$, set $b_{i,j}=[x^{iM+jd}]B$ and $c_{i,j}=[x
 
 <a name="eq-grid"></a>
 
+**(1)**
+
 ```math
 c_{i,j}=b_{i,j}+b_{i-1,j}+b_{i-2,j}+a b_{i,j-1},
-\qquad b_{i,j+M}=b_{i+d,j}.\tag{1}
+\qquad b_{i,j+M}=b_{i+d,j}.
 ```
 
 A positive $b_{i,j}$ makes $c_{i,j+1}=1$, and its contribution there is strictly between zero and one. Some coefficient of $B$ in column $j+1$ at row $i,i-1$, or $i-2$ must therefore be positive. Starting at $b_{0,0}=1$ and using the period relation, we conclude that every column has a lowest positive row $s(j)$, that $s(j+1)\le s(j)$, and that $s(j+M)=s(j)-d$. When the lowest row drops by $D>0$, the new bottom coefficient has no other contribution at its product position, so it equals one. If $D$ were one or two, this coefficient would add to the positive horizontal contribution at the old bottom row, exceeding one. Thus $D\ge3$.
@@ -107,9 +109,11 @@ Thus
 
 <a name="eq-filter"></a>
 
+**(2)**
+
 ```math
 \bigl|[y^i]UF_j\bigr|<38R^3
-\qquad\text{for every row and column}.\tag{2}
+\qquad\text{for every row and column}.
 ```
 
 ### Transfer between strips
@@ -124,17 +128,21 @@ The nonnegative part of $C_1-C_0$ is $K_D$ modulo $y^9$. For $2\le j\le w$, the 
 
 <a name="eq-transfer"></a>
 
+**(3)**
+
 ```math
 F_0=W-p^{-1}K_D,\qquad (F_j)_{\ge0}=T^jW \quad (1\le j\le w)
-\qquad \pmod{y^9}.\tag{3}
+\qquad \pmod{y^9}.
 ```
 
 At $j=w$, the coefficients of $y^{-1},y^{-2}$ in $F_w$ vanish. Since $H$ has degree two, deleting all negative powers of $F_w$ does not change the nonnegative coefficients of $HF_w$. For the higher-degree multiplier $U$, a correction is needed at this last step. If $D_+,E_+$ are the depth and exposed word of the next strip, the negative part of $F_w$ is $y^{-D_+}E_+$. Its coefficients are zero or one and lie in rows at most $-3$. In row $i$, the correction in replacing $UF_w$ by $UT^wW$ thus has modulus at most
 
 <a name="eq-terminal"></a>
 
+**(4)**
+
 ```math
-\epsilon_i(R)=\sum_{h\ge3}\bigl|[y^{i+h}]U\bigr|.\tag{4}
+\epsilon_i(R)=\sum_{h\ge3}\bigl|[y^{i+h}]U\bigr|.
 ```
 
 Let $v$ be the width of the preceding strip and $W_-$ its counterpart of $W$. Its final difference, in the new coordinates, consists of the exposed word and the shift of the old nonnegative difference by $D$ rows. Therefore
@@ -147,9 +155,11 @@ Write $D_-,E_-$ for the preceding depth and exposed word, and $u$ for the width 
 
 <a name="eq-history"></a>
 
+**(5)**
+
 ```math
 W=E+p^{-1}K_D+y^D T^v(E_-+p^{-1}K_{D_-})
-      +y^{D+D_-}T^{v+u}\pmod{y^9}.\tag{5}
+      +y^{D+D_-}T^{v+u}\pmod{y^9}.
 ```
 
 For computation in these nine rows, record the depth as $\widehat D=\min(D,9)$. If $3\le\widehat D<9$, record all binary words $E$ with constant coefficient one, degree at most $\widehat D-3$, and unit indices separated by at least three. If $\widehat D=9$, record every such separated word of length nine with constant coefficient one, permitting units in the last two positions. This includes the first nine coefficients from every actual depth $D\ge9$. In this case $[D]\bmod y^9=[9]$ and every term shifted by $D$ vanishes modulo $y^9$. The same statements apply to $D_-$. Consequently the recorded data suffice to evaluate [(3)](#eq-transfer)–[(5)](#eq-history) even when the actual depths are unbounded.
@@ -200,8 +210,10 @@ Let $\ell_n,u_n$ be lower and upper bounds on $R^n|Q_n(R^2)|$ over $I$. When $j=
 
 <a name="eq-exclude"></a>
 
+**(6)**
+
 ```math
-\max_n(\ell_n+u_n)-\sum_nu_n-\bar\epsilon_i>38h^3\tag{6}
+\max_n(\ell_n+u_n)-\sum_nu_n-\bar\epsilon_i>38h^3
 ```
 
 excludes this edge for all $R\in I$ by [(2)](#eq-filter). This uses only moduli and holds for every phase of $\lambda$.
@@ -310,20 +322,26 @@ Put $\ell_s=|s+1/2|$, $h=b^2$, and $\mathcal M(h)=(h+X_0)(h-X_0)^2/2$. For $h\ne
 
 <a name="eq-fourier-first-moment"></a>
 
+**(7)**
+
 ```math
-\sum_s\ell_s g_s(b)^2 =\mathcal M(h),\tag{7}
+\sum_s\ell_s g_s(b)^2 =\mathcal M(h),
 ```
 
 <a name="eq-fourier-third-moment"></a>
 
+**(8)**
+
 ```math
-\sum_s\ell_s^3 g_s(b)^2 =\tfrac14\mathcal M(h)+3hX_0(h+X_0),\tag{8}
+\sum_s\ell_s^3 g_s(b)^2 =\tfrac14\mathcal M(h)+3hX_0(h+X_0),
 ```
 
 <a name="eq-fourier-derivative-moment"></a>
 
+**(9)**
+
 ```math
-\sum_s\ell_s \bigl|g_s'(b)\bigr|^2=\tfrac32(3h^2+X_0^2).\tag{9}
+\sum_s\ell_s \bigl|g_s'(b)\bigr|^2=\tfrac32(3h^2+X_0^2).
 ```
 
 For real $v$ sufficiently close to $b$ within the same range, put $u=bv$. The identity $\sum_{j\ge0}(j+1/2)t^j=(1+t)/(2(1-t)^2)$ gives

@@ -24,8 +24,10 @@ F=\sum_{j\lt L} f_j x^j+\frac{x^L}{1-x},\qquad V=(1-x)F,\qquad G_n(S,T)=[x^n]F/P
 
 Here $`G_n`$ is an integral polynomial, set to zero at negative indices. Match the prefix to an actual $`C`$ and let $`N\ge L`$ be the first index with $`c_N=0`$. Such an index exists since $`C`$ is finite. Up to degree $`N-1`$ the coefficients of $`F/P_{s,t}`$ are those of $`B`$. At degree $`N`$ all four nonnegative contributions to $`c_N`$ vanish, so
 
+**(1)**
+
 ```math
-G_{N-u}(s,t)=G_{N-v}(s,t)=G_{N-w}(s,t)=0. \tag{1}
+G_{N-u}(s,t)=G_{N-v}(s,t)=G_{N-w}(s,t)=0.
 ```
 
 ## A finite union of curves

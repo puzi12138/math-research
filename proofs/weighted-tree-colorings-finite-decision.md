@@ -25,9 +25,10 @@ The all-tree theorem for a dominant color gives $`M<10^{20}`$ for a witness. [Th
 
 With $`\delta=10^{-67}`$, the two-color boundary theorem gives strict path minimality whenever $`\sum_{i\ge3}w_i\le\delta w_2`$, uniformly over the number of colors, the ratio of the first two weights, and tree order. Therefore a witness has $`1-p_2>\delta p_2`$. Since $`\sum_{i\ge2}p_i^2\le p_2`$, it follows that
 
+**(1)**
+
 ```math
 \rho\ge1-p_2>\frac{\delta}{1+\delta}.
-\tag{1}
 ```
 
 The boundary theorem counts tentative assignments of the two largest colors at isolated vertices carrying another color, then compares long path segments with convex combinations of segments of lengths seven and eight. Its absolute constant also uses the dominant-color theorem. [The uniform boundary estimate](weighted-tree-colorings-two-color-boundary.md)
@@ -56,9 +57,10 @@ The Perron equation gives $`\sum_i a_i=1`$. The transition matrix $`P`$ is rever
 
 For a tree with $`L`$ leaves, conditioning on its nonleaf colors yields
 
+**(2)**
+
 ```math
  \log(Z_T/Z_{P_n})\ge Lc-2\log(1+t).
- \tag{2}
 ```
 
 Indeed, choose a positive Perron vector $`u_i\propto1/Y_i`$ and put $`g_i=\log u_i-\mathbb E_\pi\log u`$. Sample a root color from $`\pi`$ and sample child colors from the rows of $`P`$, independently given their parent colors. Multiplying the transition probabilities shows that, at fixed order, $`Z_T`$ is a common positive factor times
@@ -71,9 +73,10 @@ Condition on the nonleaf colors and integrate the leaves independently. Each non
 
 We claim that throughout the remaining weight region,
 
+**(3)**
+
 ```math
  c\ge\frac{\rho}{1152\sqrt M}.
- \tag{3}
 ```
 
 On the range of $`Y`$, the second derivative of $`-\log y`$ is at least $`1/Y_1^2`$. The Jensen gap in each row is therefore at least the row variance of $`Y`$ divided by $`2Y_1^2`$. In row $`i\ge2`$, keep only the terms of the variance pairing the first color with another color $`j\ge2`$, $`j\ne i`$. Substituting $`\pi_iP_{i1}P_{ij}`$ and using $`(1-a_i)^{-1}\ge1`$ gives

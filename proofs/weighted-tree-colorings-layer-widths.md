@@ -23,23 +23,25 @@ B_t(f,g)=\langle f,Q^t g\rangle_w,\qquad b_t(f)=B_t(f,f)/N_t .
 
 Orient the exterior edges away from the chosen path. Let $`H_v`$ be the conditional contribution below $`v`$, excluding its own color weight and divided by $`\lambda`$ for each edge below it. The recursion is $`H_v=\prod_{u\text{ child of }v} QH_u`$, with leaf value $`{\bf1}`$. All products, powers and inequalities between vectors are coordinatewise. Let $`g_j`$ be the geometric mean of the $`H_v`$ over layer $`j`$. Each next-layer vertex has exactly one parent, so
 
+**(1)**
+
 ```math
 g_j=
 \left(\prod_{u\text{ in layer }j+1}(QH_u)^{1/c_{j+1}}\right)^{c_{j+1}/c_j}
 \ge (Qg_{j+1})^{c_{j+1}/c_j}.
-\tag{1}
 ```
 
 For each row of $`Q`$, generalized Hölder gives $`Q(\prod H_u^{1/m})\le\prod(QH_u)^{1/m}`$, with $`m=c_{j+1}`$. Leaves in layer $`j`$ contribute empty products. Define $`f_h={\bf1}`$ and $`f_j=(Qf_{j+1})^{c_{j+1}/c_j}`$ for $`1\le j\lt h`$. Thus $`g_j\ge f_j`$ for any positive layer sizes.
 
 Let $`d`$ be the length of the chosen path, $`S=\sum_jc_j`$, and let $`F,G`$ be its two endpoint products. Under the symmetric law $`\pi_t(i,j)=w_i(Q^t)_{ij}/N_t`$, the arithmetic–geometric mean inequality on the two orientations gives
 
+**(2)**
+
 ```math
 \frac{Z_T}{\lambda^{d+S}N_d}
 =\mathbb E_{\pi_d}[F(I)G(J)]
 \ge b_d(\sqrt{FG})
 \ge b_d\!\left((Qf_1)^{c_1/2}\right).
-\tag{2}
 ```
 
 Indeed $`FG=\prod_{u\text{ in layer }1}QH_u`$, so the last step is Hölder again. The one-dimensional recursion and (2) apply to arbitrary positive layer sizes, including decreasing ones.
@@ -48,21 +50,23 @@ Indeed $`FG=\prod_{u\text{ in layer }1}QH_u`$, so the last step is Hölder again
 
 Under $`\pi_t`$, $`b_t(Y)=\mathbb E[Y(I)Y(J)]`$. For a real exponent $`a\ge1`$, Jensen gives $`b_t(Y^a)\ge b_t(Y)^a`$. Self-adjointness gives $`b_t(QY)=(N_{t+2}/N_t)b_{t+2}(Y)`$. Under the first condition of the theorem, all exponents in (2) and in the recursion for $`f_j`$ are at least one. Applying the two formulas down the layers yields
 
+**(3)**
+
 ```math
 \log\frac{Z_T}{\lambda^{d+S}N_d}
 \ge \frac12\sum_{j=0}^{h-1} c_{j+1}\,\Delta_j,\qquad
 \Delta_j=\log\frac{N_{d+2j+2}}{N_{d+2j}} .
-\tag{3}
 ```
 
 For odd $`d`$, the $`\Delta_j`$ are nonnegative and nonincreasing. Indeed $`Q`$ is similar to $`(vv^{\mathsf T}-\mathrm{diag}(w))/\lambda`$, $`v_i=\sqrt{w_i}`$, with one positive eigenvalue $`1`$. Positivity of $`Q^2`$ puts the other eigenvalues in $`(-1,0)`$. Hence $`N_{d+2x}=C-\sum_\nu a_\nu u_\nu^{2x}`$ at integer $`x\ge0`$, with $`C\gt 0,\ a_\nu\ge0,\ 0\lt u_\nu\lt 1`$. This positive, nondecreasing, concave continuation has concave logarithm, giving the claim. For real $`m_j\ge0`$ with total $`S=2K`$, partial summation now gives
+
+**(4)**
 
 ```math
 \sum_{j\lt r}m_j\ge\min(2r,S)\quad(r\ge1)
 \quad\Longrightarrow\quad
 \tfrac12\sum_jm_j\Delta_j\ge\sum_{j\lt K}\Delta_j
 =\log(N_{d+S}/N_d).
-\tag{4}
 ```
 
 Here and below depth indices begin at zero and $`r`$ in (4) is an integer. Since $`n=d+S+1`$ is even, $`S`$ is even. Every nonempty layer has width at least two, so (4) applies to the coefficients in (3).

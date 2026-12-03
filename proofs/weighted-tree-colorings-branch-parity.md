@@ -28,19 +28,21 @@ M_a=A^a\mathbf 1,\qquad
 
 Here $`M_a(i)`$ is the contribution conditional on the path starting in color $`i`$, with the starting vertex's weight excluded. Products of vectors are entrywise. The identity $`w_i A_{ij}=w_j A_{ji}`$ makes $`A`$ self-adjoint in this inner product and gives $`w_i(A^a)_{ij}=w_j(A^a)_{ji}`$ for every power. Comparing the $`(i,j)`$ entry of $`A^aA=AA^a`$ using this symmetry yields
 
+**(1)**
+
 ```math
 M_a(i)-M_a(j)=(w_j-w_i)\frac{(A^a)_{ij}}{w_j}\qquad (a\ge1).
-\tag{1}
 ```
 
 The off-diagonal entries of $`A`$ are positive, and all entries of $`A^2`$ are positive because $`q\ge3`$. Every higher power is positive, since each column of $`A`$ contains a positive entry. Thus $`M_a`$ is nonincreasing in the color weight, with a strict decrease across unequal weights. It has equal entries at equal weights.
 
 For any vector $`h`$, two steps give
 
+**(2)**
+
 ```math
 (A^2 h)_i-(A^2 h)_j
 =(w_j-w_i)\sum_{k\ne i,j} w_k h_k+w_iw_j(h_i-h_j).
-\tag{2}
 ```
 
 In fact $`(Ah)_i=\sum_k w_kh_k-w_i h_i`$, and subtracting the two entries after one more step gives (2). If $`h`$ is positive and nonincreasing in the color weight, with equal entries at equal weights, then $`A^2 h`$ has these properties and strictly decreases across unequal weights. The sum over $`k\ne i,j`$ makes the inequality strict. Every positive even power of $`A`$ has the same property.
@@ -61,10 +63,11 @@ Z_T(w)-Z_{T'}(w)=\langle F,M_a M_b-M_{a+b}\rangle_w.
 
 Expand the inner product using $`M_a(i)=\sum_j(A^a)_{ij}`$ and $`M_{a+b}=A^a M_b`$. The identity for $`w_i(A^a)_{ij}`$ pairs the terms indexed by $`(i,j)`$ and $`(j,i)`$ to give
 
+**(3)**
+
 ```math
 Z_T(w)-Z_{T'}(w)
 =\sum_{i\lt j}w_i(A^a)_{ij}(F_i-F_j)\bigl(M_b(i)-M_b(j)\bigr).
-\tag{3}
 ```
 
 Each summand is nonnegative because the two differences have the same sign or vanish. For unequal weights, a pair with distinct weights gives a positive summand. The move creates no branching vertex. If $`v`$ ceases to be a branching vertex, it was a leaf of the tree of branching vertices, so no connector between surviving branching vertices changes length. The move can therefore be repeated under the theorem's hypothesis, and the decreasing leaf count ensures it ends in $`P_n`$. This proves the inequalities and the strictness assertion.

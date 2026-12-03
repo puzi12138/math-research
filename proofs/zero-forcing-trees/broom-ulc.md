@@ -22,19 +22,23 @@ For $q\ge1$, a configuration with at most one white leaf at each endpoint fails 
 
 Define $`E_k=[x^k](a+x)(b+x)(1+x)^q`$ for $0\le k\le q+2$, and define $f_k$ and $G_k$ by
 
+**(1)**
+
 $$
 \begin{aligned}
 E_k&=ab\binom qk+(a+b)\binom q{k-1}+\binom q{k-2},\\
 f_k&=\frac{ab\binom{q-k-1}{k}}{E_k},\qquad
 G_k=E_k(1-f_k).
-\end{aligned} \tag{1}
+\end{aligned}
 $$
 
 Here $E_k>0$ throughout its stated range. The binomial in the numerator is zero for impossible selections. Thus $G_k$ is the successful coefficient of the compressed model, and
 
+**(2)**
+
 $$
 Z_T(x)=\sum_{k=0}^{n}z_kx^k
-=x^{a+b-2}(1+x)^2\sum_{k=0}^{q+2}G_kx^k. \tag{2}
+=x^{a+b-2}(1+x)^2\sum_{k=0}^{q+2}G_kx^k.
 $$
 
 When $q=0$, all choices with at most one white leaf at either endpoint succeed, and $Z_T=x^{a+b-2}(1+x)^2(a+x)(b+x)$. Its coefficient sequence is ultra log-concave by Newton's inequalities. Assume $q\ge1$ below.
@@ -53,34 +57,42 @@ strictly increases on the positive support of $f$. Set $f_{h+1}=0$ and $g_j=f_j-
 
 We establish $g_k^2\ge g_{k-1}g_{k+1}$ for $1\le k<h$. The boundary $k=h$ is automatic because $g_{h+1}=0$. If $h<2$, there are no interior triples to check. For the remaining indices write $s_j=f_{j+1}/f_j$ for $j=k-1,k,k+1$, with $s_h=0$. The desired inequality is equivalent to
 
+**(3)**
+
 $$
-s_{k-1}(1-s_k)^2-(1-s_{k-1})s_k(1-s_{k+1})\ge0. \tag{3}
+s_{k-1}(1-s_k)^2-(1-s_{k-1})s_k(1-s_{k+1})\ge0.
 $$
 
 Define
+
+**(4)**
 
 $$
 \begin{aligned}
 W_j&=ab(q-j+2)(q-j+1)+(a+b)j(q-j+2)+j(j-1),\\
 N_j&=(q-2j-1)(q-2j-2)W_j,\\
 D_j&=(q-j-1)(q-j+2)W_{j+1}.
-\end{aligned} \tag{4}
+\end{aligned}
 $$
 
 Factorial cancellation in (1) gives $s_j=N_j/D_j$. This also applies at $j=h$, where $N_h=0$, and every $D_j$ needed below is positive. Multiplying (3) by the positive quantity $D_{k-1}D_k^2D_{k+1}$ gives
+
+**(5)**
 
 $$
 \begin{aligned}
 \mathcal C={}&N_{k-1}(D_k-N_k)^2D_{k+1}\\
 &-(D_{k-1}-N_{k-1})N_k(D_{k+1}-N_{k+1})D_k\ge0.
-\end{aligned} \tag{5}
+\end{aligned}
 $$
 
 The interior range is exactly $k\ge1$ and $q\ge2k+3$. Substitute
 
+**(6)**
+
 $$
 k=K+1,\qquad q=2k+3+t,\qquad a=A+2,\qquad b=B+2,
-\qquad K,t,A,B\in\mathbb Z_{\ge0}. \tag{6}
+\qquad K,t,A,B\in\mathbb Z_{\ge0}.
 $$
 
 The exact certificate expands $\mathcal C$ as a polynomial in $K,t,A,B$ over $\mathbb Z$. All its 3,325 nonzero coefficients are positive, with minimum 4. Consequently (5), and hence the log-concavity of $g$, holds for the entire parameter range.

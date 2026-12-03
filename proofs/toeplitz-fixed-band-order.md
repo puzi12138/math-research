@@ -13,11 +13,12 @@ Let $b_{\rm SOS}(n)$ be the largest half-bandwidth for which $\Phi_{n,b}$ is a s
 
 **Theorem.** Put $A_0=124/125$, $A_1=99201/100000$, $N_0=500000$ and $\kappa=3/2000$. For every $n\ge N_0$ and $b/n\le A_1$, comparison in the same raw coefficients gives
 
+**(1)**
+
 ```math
 \Phi_{n,b}-\Phi_{n-1,b}
 \succeq_{\rm SOS}\kappa\sum_{-b\le i\lt j\le b}(2n-|i|-|j|)\,z_{ij}^{\,2},
 \qquad z_{ij}=x_i y_j-x_jy_i .
-\tag{1}
 ```
 
 In particular, SOS at order $n-1$ implies SOS at order $n$ at the same bandwidth throughout this range. If the bandwidth ratio $b_{\rm SOS}(n)/n$ fails to converge, its lower limit is at least $A_1>0.992$. Thus a lower limit at most $124/125$ guarantees convergence. These constants bound the region in which nonconvergence is possible. The value of the limiting bandwidth, and unconditional convergence at the original coefficient, remain open.
@@ -30,6 +31,8 @@ Use the same raw Toeplitz coefficients at orders $n$ and $n-1$. Assume $0\le b\l
 
 For two opposite shifts, their commutator is supported on the two ends of one output diagonal, with opposite signs. The end intervals have common length equal to the minimum of the two magnitudes and their two depths. On a fixed output diagonal the intervals at either end are nested, so half the Frobenius pairing is the smaller of the two lengths. Same-sign shifts commute. The raw commutator Gram has entries only between mixed pairs with $s-r=S-R$. On such a class, the entry at $(r,s),(R,S)$ is the minimum of the four depths and the four magnitudes. When the order decreases to $n-1$, the depths decrease by one and the magnitudes stay fixed. For $r\le R$ we also have $s\le S$, so the entry is $\min(\min(r,s), n-\max(R,S))$ at order $n$. It decreases by one exactly when $\min(r,s)+\max(R,S)\le n$. This sum is $r+S=R+s$, regardless of which sign has the smaller depths. The same criterion holds with the two pairs reversed. The diagonal wedge metric changes by $w_iw_j-(w_i-1)(w_j-1)=w_i+w_j-1$. Thus the exact polynomial identity is
 
+**(F1)**
+
 ```math
 \begin{aligned}
 \Phi_{n,b}-\Phi_{n-1,b}
@@ -37,21 +40,23 @@ For two opposite shifts, their commutator is supported on the two ends of one ou
 \\ Q&=\sum_{\substack{r,s,R,S\in I\\s-r=S-R}}
 \mathbf 1_{\{r+S\le n\}}W_{rs}W_{RS}.
 \end{aligned}
-\tag{F1}
 ```
 
 The signed labels in the first sum include zero. Its commutator entries vanish at both orders.
 
 Choose $\theta_\ell\in[0,1]$ for each integer $\ell\ge0$. For $\ell>0$, transfer the fraction $\theta_\ell$ of each off-diagonal product in $Q$ using
 
+**(F2)**
+
 $$
 W_{rs}W_{r+\ell,s+\ell}
 =W_{r,s+\ell}W_{r+\ell,s}
 +U_{r,r+\ell}V_{s,s+\ell}.
-\tag{F2}
 $$
 
 Split the diagonal terms between the first two sums below with fractions $1-\theta_0$ and $\theta_0$. The mixed products created by the transfer have fixed depth sum $\sigma=r+s+\ell\le n$, and each off-diagonal pair of that sum occurs once before accounting for the two orders of its factors. As a polynomial in the Toeplitz coefficients, $Q=Q_{\rm diff}+Q_{\rm sum}+Q_{\rm same}$, where
+
+**(F3)**
 
 ```math
 \begin{aligned}
@@ -66,7 +71,6 @@ Q_{\rm diff}
 \sum_{\substack{r,r+\ell,s,s+\ell\in I\\r+s+\ell\le n}}
 U_{r,r+\ell}V_{s,s+\ell}.
 \end{aligned}
-\tag{F3}
 ```
 
 In (F3) divide each mixed matrix entry by $\sqrt{(r+s)(R+S)}$. Divide the entry joining the two same-sign wedges of gap $\ell$ by $\sqrt{(2r+\ell)(2s+\ell)}$. Dropping the indicators and extending the depths to every integer from $\lceil n/125\rceil$ to $n-1$ gives entrywise nonnegative comparison matrices for $b/n\le A_0$. A symmetric matrix dominated entrywise in absolute value by a nonnegative symmetric matrix has at most its operator norm, by applying the quadratic form to the absolute values of the coordinates. The fixed-gap rectangular block for the two sign families has norm at most $\theta_\ell L_\ell$ with $`L_\ell=\sum_{r:\,r,r+\ell\ {\rm retained}}(2r+\ell)^{-1}`$, by weighted Cauchy–Schwarz. It remains to control these coefficients and the sum of the two mixed matrices. All subsequent finite calculations concern these larger matrices.
@@ -172,11 +176,12 @@ The central label has only its diagonal metric term. Subtracting the right side 
 
 For fixed $b$, abbreviate $\Phi_{j,b}$ and $D_{j,b}$ by $\Phi_j,D_j$. Orthogonality of the raw Toeplitz shifts gives $D_j=\sum_{i<l}(j-|i|)(j-|l|)z_{il}^2$. Let $n>m\ge N_0$ and $b/m\le A_1$. At order $j$, the coefficient in the sum on the right of (1) exceeds the coefficient of $D_j-D_{j-1}$ by one. Summing (1) thus gives
 
+**(2)**
+
 $$
 \Phi_n-\Phi_m\succeq_{\rm SOS}\kappa(D_n-D_m)
 \succeq_{\rm SOS}\delta D_n,\qquad
 \delta=\kappa[1-(m/n)^2].
-\tag{2}
 $$
 
 Indeed $(m-|i|)/(n-|i|)\le m/n$ for every retained offset. Put $`t=\max\{1,\gamma_{m,b}\}`$. The identity
@@ -193,9 +198,10 @@ expresses the left side as a sum of three SOS polynomials. Hence $`\gamma_{n,b}\
 
 Take $0<a<s\le A_1$, $b=\lfloor an\rfloor$ and $m=\lceil an/s\rceil$, so $b/m\le s$. Passing to the multiplier limits at both sequences of orders gives, whenever $\gamma(a)\ge1$,
 
+**(3)**
+
 $$
 \gamma(s)\ge\gamma(a)+\kappa[1-(a/s)^2].
-\tag{3}
 $$
 
 The right side exceeds one, which forces the maximum at the smaller order in the limiting inequality to be $\gamma(s)$. If $\gamma(a)=1$ at any $a<A_1$, (3) and monotonicity give $\gamma(s)>1$ for every $a<s<1$. In particular a positive-length unit level interval must have $a_-\ge A_1$. Since $a_-\le\liminf_n b_{\rm SOS}(n)/n$, a lower limit strictly below $A_1$, including equality to $124/125$, forces $a_-=a_+$ and convergence.

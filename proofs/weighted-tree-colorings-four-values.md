@@ -35,20 +35,22 @@ The sum in the second line is positive since $`q\ge3`$. Colors of equal weight h
 
 Joining arms of lengths $`a,b`$ consists of deleting the edge from their center to the first vertex of the $`b`$-arm and connecting that vertex to the tip of the $`a`$-arm. The detached component is reconnected by one edge, giving a tree on the same vertices with one arm of length $`a+b`$ in place of the two. If $`J`$ is the remaining factor at the center, detailed balance gives
 
+**(1)**
+
 ```math
 \langle M_a M_b-M_{a+b},J\rangle_w
 =\frac12\sum_{i,j}w_i(A^a)_{ij}(J_i-J_j)(M_b(i)-M_b(j)).
-\tag{1}
 ```
 
 Indeed, $`M_a`$ gives the row sums of $`A^a`$ and $`M_{a+b}=A^aM_b`$. Expand the left side, interchange the two colors and average. If $`J`$ is nonincreasing in the color weight, joining the arms weakly decreases $`Z`$. It strictly decreases $`Z`$ at unequal weights when $`J`$ is strictly decreasing across unequal weights. For a tree with a single branching vertex, at least one other arm remains when a pair is joined. Its message gives the strict order in (1), and successive joins give the path.
 
 For $`x=w_i>y=w_j`$ and any positive vector $`J`$, set $`S=\sum_{h\ne i,j}w_hJ_h`$. Two steps give
 
+**(2)**
+
 ```math
 (A^2J)_i-(A^2J)_j=xy(J_i-J_j)-(x-y)S,\qquad
 (A^2J)_j\ge xyJ_j .
-\tag{2}
 ```
 
 The first formula follows by applying $`A`$ twice, and the second keeps the walk $`j,i,j`$. Therefore $`A^2`$ preserves the nonincreasing order in the weights and gives strict inequality across unequal weights. If the connector length is even, the other end contributes $`A^dG`$ with $`G`$ the product of its arm messages. This makes the test factor in (1) strictly decreasing across unequal weights. Successive joins at one end reduce the tree to one branching vertex.
@@ -57,25 +59,28 @@ The first formula follows by applying $`A`$ twice, and the second keeps the walk
 
 For a positive vector $`H`$, write $`r_H=H_i/H_j`$ at a fixed pair $`x=w_i>y=w_j`$. For odd $`d\ge1`$,
 
+**(3)**
+
 ```math
 r_{A^dH}\le\max\left(1,\frac{y}{x r_H}\right).
-\tag{3}
 ```
 
 At $`d=1`$ the ratio is $`(S+yH_j)/(S+xH_i)`$, where $`S=\sum_{h\ne i,j}w_hH_h`$. For any $`b\ge1`$, if $`J_i/J_j\le b`$, then (2) gives $`(A^2J)_i-(A^2J)_j\le(b-1)xyJ_j\le(b-1)(A^2J)_j`$. This propagates the bound in (3) from $`d`$ to $`d+2`$. In particular, for any positive $`L`$,
 
+**(4)**
+
 ```math
 r_{L A^d(LH)}\le\max\left(r_L,\frac{y}{x r_H}\right).
-\tag{4}
 ```
 
 ### Two unmatched arms at each of two equal-count centers
 
 We first record an inequality for a pair of arms. For $`U=M_a M_b`$ and $`P=M_{a+b}`$,
 
+**(5)**
+
 ```math
 x(U_i+P_i)>y(U_j+P_j).
-\tag{5}
 ```
 
 For $`\ell\ge0`$ put $`K_\ell=(A^{\ell+1})_{ij}/y`$. The two products $`A^\ell A=AA^\ell`$ and detailed balance give $`K_\ell=M_\ell(i)-(A^\ell)_{ij}=M_\ell(j)-(A^\ell)_{ji}`$. Thus $`xM_\ell(i)-yM_\ell(j)=(x-y)K_\ell`$. For $`\ell\ge1`$ we also have $`M_\ell(i)=K_\ell+yK_{\ell-1}`$ and $`M_\ell(j)=K_\ell+xK_{\ell-1}`$. Substituting gives
@@ -89,11 +94,12 @@ Keeping the two intermediate colors $`j,i`$ in the matrix product $`A^aAA^b`$ gi
 
 Suppose each center has $`k\ge2`$ arms and at least $`k-2`$ arm lengths match, counted with multiplicity. Retain $`k-2`$ pairs of matching arms. Write $`L`$ for the product of the retained messages at either end, with $`L=\mathbf 1`$ when $`k=2`$. Write $`U=M_aM_b`$, $`P=M_{a+b}`$ at one end for the remaining pair and its join, and write $`V=M_cM_e`$, $`Q=M_{c+e}`$ at the other. Join both pairs, using the same operation independently at both ends. The old value is $`\langle LU,A^d(LV)\rangle_w`$, and the new value uses $`P,Q`$ instead of $`U,V`$. By self-adjointness their difference is
 
+**(6)**
+
 ```math
 \frac12\bigl(
 \langle U-P,L A^d(L(V+Q))\rangle_w+
 \langle V-Q,L A^d(L(U+P))\rangle_w\bigr).
-\tag{6}
 ```
 
 By (5), both $`H=U+P`$ and $`H=V+Q`$ satisfy $`r_H>y/x`$. If $`k>2`$, $`r_L<1`$ and (4) makes both test vectors strictly decreasing across unequal weights. If $`k=2`$, the test vector is $`A^dH`$. In that case $`(AH)_i-(AH)_j=yH_j-xH_i<0`$, and (2) preserves strictness for an odd connector. Hence each term of (6) is a positive joining difference at unequal weights by (1).
@@ -145,6 +151,8 @@ The group multiplicities count all colors in the receiving group, and a fixed st
 
 Writing $`B=\mathbf 1v^{\mathsf T}-\mathrm{diag}(a_r)`$ with $`v_r=m_ra_r`$, the determinant formula for a rank-one update gives
 
+**(7)**
+
 ```math
 \begin{aligned}
 \det(zI-B)
@@ -154,14 +162,14 @@ Writing $`B=\mathbf 1v^{\mathsf T}-\mathrm{diag}(a_r)`$ with $`v_r=m_ra_r`$, the
 c_j=\sum_{\substack{J\subseteq\{1,\ldots,s\}\\ |J|=j}}
 \left(\sum_{r\in J}m_r-1\right)\prod_{r\in J}a_r .
 \end{aligned}
-\tag{7}
 ```
 
 All $`c_j`$ are nonnegative and $`c_2>0`$ when $`s\ge2`$. Vary the length $`\ell`$ of one arm or the connector, holding the other lengths fixed. The difference $`\Delta_\ell`$ compares the resulting tree to the path of the same order. Both values are linear forms in $`B^\ell`$, since the order is $`n_0+\ell`$ for a fixed $`n_0`$, and the path transfer is $`B^{n_0-1}B^\ell`$. A segment of length zero identifies its endpoints. The identity matrix combines the two exterior factors at the resulting common color and counts the weight there once. Cayley–Hamilton therefore gives
 
+**(8)**
+
 ```math
 \Delta_\ell=\sum_{j=1}^s c_j\Delta_{\ell-j}\qquad(\ell\ge s).
-\tag{8}
 ```
 
 If the connector has length $`d`$ and an arm at center $`v`$ also has length $`d`$, let $`z`$ be its tip. Detach an arm from the opposite center $`u`$ and attach its first vertex to $`z`$. The tree stays connected and acyclic on the same vertices. The tip $`z`$ becomes degree two, and $`u`$ loses one incident edge and still has degree at least two. The number of leaves decreases by one.

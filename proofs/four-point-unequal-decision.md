@@ -27,9 +27,10 @@ Nonnegativity and the constant term give $`b_n\in[0,1]`$.
 The recurrence gives $`b_n\in\mathbb{Z}[s,t]`$. Put $`E=\{0,u,v,w\}`$.
 At each gap we have
 
+**(1)**
+
 ```math
 c_n=0\ \Longrightarrow\ b_{n-e}=0\quad(e\in E).
-\tag{1}
 ```
 
 Set $`K=\mathbb{Q}(s,t)`$ and $`P_\sigma=\sigma(P)`$ for each embedding $`\sigma`$.
@@ -280,9 +281,10 @@ For a fixed infinite-order algebraic number $`\beta`$ with $`|\beta|=1`$,
 there are an effective $`c>0`$ and a positive integer $`A_0`$ such that
 for all integers $`q\ge1`$,
 
+**(2)**
+
 ```math
 |\beta^q-1|\ge c q^{-A_0}.
-\tag{2}
 ```
 
 Use Matveev's bound for complex logarithms from Corollary 2.3.

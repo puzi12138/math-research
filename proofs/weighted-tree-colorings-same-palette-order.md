@@ -18,8 +18,10 @@ If either kind of failure exists, choose one of minimum order at its original pa
 
 A segment is a maximal path whose internal vertices have degree two and whose endpoints have other degrees. If one segment has length $`d`$ and all the other edges number $`e`$, then
 
+**(1)**
+
 ```math
- d\le e+1.                                                     \tag{1}
+ d\le e+1.
 ```
 
 This assertion holds at any positive unequal palette for a minimum witness, independently of the boundary estimates. To prove it, divide the weights by the Perron eigenvalue of $`A_{ij}=w_j\mathbf1_{i\ne j}`$, so the transfer has Perron eigenvalue one. Denote the resulting weights by $`v_i`$, and put $`\mu=\sum_i v_i\delta_{v_i}`$. A function of the color weight transforms by
@@ -60,8 +62,10 @@ Scan the grouped magnitudes $`h`$ in decreasing order and omit zeros of $`b_0`$.
 
 Write $`E_j`$ for the elementary symmetric functions of the selected magnitudes, with $`E_0=1,E_{k+1}=0`$. Then $`c_j=E_{j-1}-E_j\ge0`$, since $`\sum t_i\le1`$ gives $`jE_j\le E_{j-1}\sum t_i`$. In particular $`c_r=E_k\gt 0`$, also for $`k=0`$. At an unselected $`h`$ with $`j`$ selected magnitudes above it, the sign of $`(-h)^{d-r}p(-h)`$ is $`(-1)^{d+j}`$. At selected modes and at the Perron eigenvalue the polynomial vanishes. By construction, for $`d\ge r`$, summing the spectral contributions gives the exact inequality
 
+**(2)**
+
 ```math
- \Delta_d\ \ge\ \sum_{j=1}^{r}c_j\Delta_{d-j}.               \tag{2}
+ \Delta_d\ \ge\ \sum_{j=1}^{r}c_j\Delta_{d-j}.
 ```
 
 If $`d\ge e+2`$, every shorter segment on the right has positive length, so its tree is a smaller nonpath with the same suppressed shape. All the gaps are nonnegative in the strict reverse test. In the nonpositive test all are strictly positive, and $`c_r\gt 0`$. Both contradict minimality, proving (1).
@@ -79,8 +83,10 @@ The Perron equation gives $`\sum_i a_i=1`$, $`p_i=1-a_i`$ and $`0\lt J\le1`$. Th
 
 For every $`d\ge D`$ we shall use the entrywise estimate
 
+**(3)**
+
 ```math
- (1-\xi)\,p_i v_j p_j/J\ \le\ (A^d)_{ij}\ \le\  (1+\xi)\,p_i v_j p_j/J,\qquad \xi=10^{-166L}.               \tag{3}
+ (1-\xi)\,p_i v_j p_j/J\ \le\ (A^d)_{ij}\ \le\  (1+\xi)\,p_i v_j p_j/J,\qquad \xi=10^{-166L}.
 ```
 
 Here are the constants. Put $`\rho=1-\sum_{j\ge2}s_j^2\gt \varepsilon _0/2`$ and $`u_i=\sqrt{w_i}/[(\lambda+w_i)\sqrt{J_0}]`$, where $`J_0=\sum_iw_i/(\lambda+w_i)^2`$. The expression for a three-edge transfer gives $`(H^3)_{ij}\ge(\rho/2)\sqrt{w_iw_j}`$. For two dominant endpoints use an ordered pair of distinct residual colors in the interior. For one dominant endpoint put the dominant color at the other allowed interior site, giving $`M`$. For two residual endpoints use an interior dominant color followed by a residual color different from the final color $`j`$, giving $`M(1-s_j)\ge\rho/2`$. Since $`J_0\lambda^2\ge1/4`$ from the residual weights, $`(H/\lambda)^3\ge\kappa uu^{\mathsf T}`$ entrywise, where $`\kappa=\varepsilon_0/(16K^3)\gt 10^{-100}`$. Equivalently $`P^3_{ij}\ge\kappa\pi_j`$. Removing this stationary part and dividing by $`1-\kappa`$ leaves a stochastic operator. All non-Perron normalized eigenvalues have modulus at most $`\eta=(1-\kappa)^{1/3}`$.
@@ -98,9 +104,11 @@ Cut a collection of segments of $`T`$ by removing their edges and internal verti
 
 For every component with $`k\ge2`$,
 
+**(4)**
+
 ```math
  \frac{B(H')}{J^{k-1}}\ge1+\delta,\qquad
- \delta=\tfrac12 h_0^2 A_0^{L+3} W^{-(4L+3)}\gt 10^{-165L},    \tag{4}
+ \delta=\tfrac12 h_0^2 A_0^{L+3} W^{-(4L+3)}\gt 10^{-165L},
 ```
 
 where
@@ -137,8 +145,10 @@ Suppose there are at least two segments of length at least $`D`$. Cut all such s
 
 For a component $`H'`$ with just one mark, append a fresh path of $`D`$ edges at that mark. The resulting tree is smaller than $`T`$ because at least $`2D`$ edges of $`T`$ are outside $`H'`$. Hence its partition function is at least that of its path of the same order. By (3) its normalized value is at most $`(1+\xi)B(H')/J`$. The path value is at least $`(1-\xi)/J`$ since its length is at least $`D`$ and $`\sum_i v_i p_i=1`$. We have proved
 
+**(5)**
+
 ```math
- B(H')\ge\frac{1-\xi}{1+\xi}\qquad(k=1).                      \tag{5}
+ B(H')\ge\frac{1-\xi}{1+\xi}\qquad(k=1).
 ```
 
 Orient the cut segments from the component nearer any chosen root component toward its child components. Substituting the Perron kernel $`p_i v_j p_j/J`$ for a long transfer counts the child endpoint weight $`v_j`$ and leaves a factor $`p`$ at each marked endpoint. With the original weights in every component counted once, the resulting total is $`J^{-m}\prod_{H'} B(H')`$. All factors are positive. Thus (3) bounds the original normalized partition function below by $`(1-\xi)^m J^{-m}\prod B(H')`$. The normalized comparator of the same total order is at most $`(1+\xi)/J`$. Since $`\sum_{H'}(k(H')-1)=m-1`$, equations (4) and (5) give

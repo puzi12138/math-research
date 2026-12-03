@@ -47,21 +47,28 @@ D_6=2H(u)+\log(1+\|P^3 u\|_\pi^2).
 每棵至少有五片叶子的树都有 $`r\ge5`$，因此证明 $`D_6\lt 5c`$ 即可。至多四片叶子的非路径树，由叶数公式 $`L=2+\sum_{\deg(v_0)\ge3}(\deg(v_0)-2)`$，只有一个分叉点或恰有两个度数为三的分叉点。文末证明这些情形也严格成立。[少叶情形](#少叶情形)
 
 由谱界 $`\|P^3u\|_\pi^2\le\eta^4\|v\|_\pi^2`$ 和 $`\log(1+s)\le s`$，以下只需对所设权域证明右侧严格为负。
+
+**(1)**
+
 ```math
 D_6-5c\ \le\ \mathcal E
 :=-3H(u)+5H(v)+\eta^4\mathrm{Var}_\pi(v)\lt 0 .
-\tag{1}
 ```
 若 $`u\le M`$、$`v\ge-\gamma`$，其中 $`M\ge0`$、$`0\le\gamma\lt 1`$，标量积分 $`h(s)=s^2\int_0^1 z/(1+zs)\,dz`$ 给出
+
+**(2)**
+
 ```math
 \frac{\mathcal E}{\mathrm{Var}_\pi(u)}
 \le -\frac3{2(1+2M/3)}
 +\left[5\left(\frac12+\frac{\gamma}{3(1-\gamma)}\right)+\eta^4\right]\alpha,
 \qquad
 \alpha=\frac{\mathrm{Var}_\pi(v)}{\mathrm{Var}_\pi(u)} .
-\tag{2}
 ```
 另有以下恒等式，最后一条来自 $`\mathbb E_\pi Y^2=S/D`$。
+
+**(3)**
+
 ```math
 \begin{aligned}
 1+u_i&=D(1+t_i),\\[1pt]
@@ -69,7 +76,6 @@ D_6-5c\ \le\ \mathcal E
 v_i-v_j&=(\beta-t_i-t_j)(u_i-u_j),\\[1pt]
 DS&=1+\mathrm{Var}_\pi(u).
 \end{aligned}
-\tag{3}
 ```
 
 按色权非增排序，写 $`x=t_1`$、$`y=t_2`$、$`p=a_1`$、$`b=a_2`$，次大值按颜色重数计。假设给出 $`y\le x\le1`$，所以 $`p\le1/2`$。谱界为 $`\eta\le x(1+y)/(1+x)=p(1+y)\le x`$。若最大色权唯一，对称矩阵的最负特征值的模长是区间 $`(y,x)`$ 内的唯一解
@@ -79,18 +85,22 @@ DS&=1+\mathrm{Var}_\pi(u).
 该方程来自对角矩阵的秩一修正。左边严格递增，从负无穷趋向正无穷。对称矩阵下界为 $`-xI`$，且取到 $`-x`$ 的向量必须同时支撑在最大色权处并正交于 $`(\sqrt{t_i})_i`$，故这一根对应最负特征值。由 $`\sum_{i\gt 1}a_i=1/(1+x)`$，当 $`y\lt r\lt x`$ 时，左边至少为 $`x/(x-r)-(1+y)/[(1+x)(r-y)]`$。这一下界在 $`r=x(1+y)/(1+x)`$ 时等于一，因此原方程的根不超过该值。若最大色权重复，直接用对称矩阵的下界 $`-xI`$ 即可。
 
 此外，由 (3)、$`\beta\ge px+by`$ 和凹二次函数 $`t(\beta-t)`$ 在 $`[0,x]`$ 上的下界，有
+
+**(4)**
+
 ```math
 \max_i u_i\le p-\frac{b^2}{1-p},
 \qquad
 \min_i v_i\ge-Dx(x-\beta)\ge-x(p-by).
-\tag{4}
 ```
 
 利用 $`\mathrm{Var}_\pi(u)=\sum_{i\lt j}\pi_i\pi_j(u_i-u_j)^2`$，可把 $`\alpha`$ 写成各颜色对的斜率平方 $`(\beta-t_i-t_j)^2`$ 的加权平均。取 $`\mathcal D=\{3,\ldots,q\}`$、$`R=1-p-b`$，记 $`V_A,V_C,V_B`$ 分别为头两色之间、头两色与 $`\mathcal D`$ 之间、$`\mathcal D`$ 内部的方差贡献。计算这些贡献及其比例时可统一用 $`t`$，因为 $`u_i-u_j=D(t_i-t_j)`$。令 $`\Pi_{\mathcal D}=\sum_{i\in\mathcal D}\pi_i`$。$`\mathcal D`$ 的未归一质量介于 $`R(1-R)`$ 和 $`R`$ 之间。把 $`\mathcal D`$ 中各 $`t_i`$ 与 $`y`$ 比较，有
+
+**(5)**
+
 ```math
 V_B\le\Pi_{\mathcal D}\sum_{i\in\mathcal D}\pi_i(t_i-y)^2,\qquad
 V_C\ge(1-\Pi_{\mathcal D})\sum_{i\in\mathcal D}\pi_i(t_i-y)^2 .
-\tag{5}
 ```
 第一式是方差恒等式去掉一个非负均值平方，第二式用 $`x\ge y\ge t_i`$。
 
@@ -116,6 +126,9 @@ V_C\ge(1-\Pi_{\mathcal D})\sum_{i\in\mathcal D}\pi_i(t_i-y)^2 .
 ```
 
 为估计 $`V_A/V_C`$，令 $`\delta=x-y`$、$`d_x=x-R/(1-R)`$、$`d_y=y-R/(1-R)`$。当 $`\delta=0`$ 时 $`V_A=0`$。当 $`\delta\gt 0`$ 时，$`\mathcal D`$ 的未归一质量至少为 $`R(1-R)`$，故
+
+**(6)**
+
 ```math
 \frac{V_A}{V_C}
 \le
@@ -123,7 +136,6 @@ V_C\ge(1-\Pi_{\mathcal D})\sum_{i\in\mathcal D}\pi_i(t_i-y)^2 .
  R(1-R)\left(\frac{(d_x/\delta)^2}{b(1-b)}
  +\frac{(d_y/\delta)^2}{p(1-p)}\right)
 \right]^{-1}.
-\tag{6}
 ```
 固定 $`b`$，上界随 $`p`$ 增至 $`1/2`$ 而非减。确实，$`R(1-R)`$ 递减、$`p(1-p)`$ 递增，且
 ```math
@@ -151,9 +163,11 @@ V_C\ge(1-\Pi_{\mathcal D})\sum_{i\in\mathcal D}\pi_i(t_i-y)^2 .
 U=p-BQ,\qquad r=\frac p{1-BQ},\qquad D=1-p^2-B^2Q,\qquad V=1-DT .
 ```
 下面证明 $`\kappa=V/U\le\min(2p/(1+p),r)`$。用权重 $`s_i`$ 对 $`T`$ 应用 Jensen 不等式，得 $`T\ge1/(1-BQ)`$，所以 $`V\le1-D/(1-BQ)=rU`$。若 $`Q\le1/2`$，此时 $`r\le2p/(1+p)`$。若 $`Q\ge1/2`$，还可用
+
+**(7)**
+
 ```math
 T\ge \frac{1-B(1-Q)}{p+B^2(1-Q)/2}.
-\tag{7}
 ```
 为证 (7)，令 $`F(z)=\prod_{\mathcal B}(1-s_i z)`$、$`F_2(z)=1-z+(1-Q)z^2/2`$，则 $`T=-F'(B)/F(B)`$。在 $`z=B\lt 1`$ 处两个多项式的值都为正，且 $`F'_2(B)\lt 0`$。令 $`e_k(s)`$ 为第 $`k`$ 个基本对称多项式，有
 ```math
@@ -214,10 +228,12 @@ H(u)-H_u^G\ge \frac{V_u^B}{2K^2},\qquad
 H(v)-H_v^G\le \frac{V_v^B}{2M_0^2}.
 ```
 第一色自成一组，无组内方差。若 $`V_v^B\le A_0 V_u^B`$，则 $`\mathcal E`$ 中的组内部分至多为
+
+**(8)**
+
 ```math
 \left[-\frac3{2K^2}
 +\left(\frac5{2M_0^2}+\eta^4\right) A_0\right]V_u^B.
-\tag{8}
 ```
 
 若 $`x\ge4/5,\ y\le1/3`$，有 $`\beta\ge px\gt 1/3`$，故由 (3) 得 $`\mathcal B`$ 内 $`v_i\ge0`$。可取 $`K=(4/3)(1-(4/9)^2)=260/243`$、$`M_0=1`$。组内各对的绝对斜率至多为 $`\beta\le px+(1-p)y\le2/3`$，因为 $`t_i+t_j\le2/3\le2\beta`$。取 $`A_0=4/9,\ \eta\le2/3`$，(8) 中的系数至多为 $`-10975363/98560800\lt 0`$。

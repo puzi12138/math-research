@@ -35,10 +35,11 @@ $$
 
 It follows that $xM_\ell(i)-yM_\ell(j)=(x-y)K_\ell$ and, for $\ell\ge1$,
 
+**(1)**
+
 $$
 M_\ell(i)=K_\ell+yK_{\ell-1},\qquad
 M_\ell(j)=K_\ell+xK_{\ell-1}.
-\tag{1}
 $$
 
 In particular $M_\ell(i)<M_\ell(j)$ for every $\ell\ge1$ when $w_i>w_j$. If $w_i=w_j$, exchanging those colors gives equal path sums.
@@ -47,10 +48,11 @@ In particular $M_\ell(i)<M_\ell(j)$ for every $\ell\ge1$ when $w_i>w_j$. If $w_i
 
 For positive arm lengths $a,b$, write $F=M_a M_b$ for the two-arm contribution at a vertex, using entrywise multiplication, and $P=M_{a+b}$ for the contribution when the two arms are merged. Applying (1) to $F$ and the weighted difference formula to $P$ gives
 
+**(2)**
+
 $$
 \frac{x(F+P)(i)-y(F+P)(j)}{x-y}
 =K_aK_b-xyK_{a-1}K_{b-1}+K_{a+b}.
-\tag{2}
 $$
 
 In the matrix product $A^a A A^b$, retain the term with intermediate colors $j,i$. It counts the concatenation of an $a$-step walk from $i$ to $j$, one step from $j$ to $i$, and a $b$-step walk from $i$ to $j$. All terms have nonnegative weight, so
@@ -73,11 +75,12 @@ $$
 
 which is strictly negative whenever $w_i>w_j$. For any positive vector $f$ with $f(i)\le f(j)$ whenever $w_i\ge w_j$, the identity
 
+**(3)**
+
 $$
 (A^2 f)(i)-(A^2 f)(j)
 =-(w_i-w_j)\sum_{k\ne i,j}w_k f(k)
   +w_iw_j\bigl(f(i)-f(j)\bigr)
-\tag{3}
 $$
 
 shows that $A^2f$ has the same order, with strict inequality for unequal weights. The sum over $k\ne i,j$ is positive because $q\ge3$. Since $Ah$ is positive, applying $A^2$ another $(d-1)/2$ times shows that $A^d h$ decreases strictly across unequal weights for every positive odd $d$. For $d=1$ this follows directly from the formula for $Ah$.
@@ -93,16 +96,19 @@ $$
 
 Self-adjointness of $A^d$ gives
 
+**(4)**
+
 $$
 Z_T(w)-Z_{P_n}(w)
 =\frac12\left(
 \langle F-P,A^d(G+Q)\rangle_w
 +\langle G-Q,A^d(F+P)\rangle_w
 \right).
-\tag{4}
 $$
 
 For any vector $J$, use $M_a=A^a\mathbf 1$ and $M_{a+b}=A^aM_b$ to expand the difference between the two arm configurations. Interchanging $i,j$ and averaging by detailed balance gives the Dirichlet identity
+
+**(5)**
 
 ```math
 \begin{aligned}
@@ -111,7 +117,6 @@ For any vector $J$, use $M_a=A^a\mathbf 1$ and $M_{a+b}=A^aM_b$ to expand the di
 \\ &=\frac12\sum_{i,j}w_i(A^a)_{ij}
       \bigl(J(i)-J(j)\bigr)\bigl(M_b(i)-M_b(j)\bigr).
 \end{aligned}
-\tag{5}
 ```
 
 Take $J=A^d(G+Q)$ and apply the same identity at the other end with $J=A^d(F+P)$ and arm lengths $c,e$. By (1)–(3), both differences in each summand of (5) have the same sign. For any pair with unequal weights, both differences are nonzero and the off-diagonal matrix entry is positive. Thus (4) is nonnegative and is strictly positive whenever the weights are unequal. If all weights equal $s$, every tree on $n$ vertices has $q(q-1)^{n-1}$ proper colorings, each of weight $s^n$, giving equality.

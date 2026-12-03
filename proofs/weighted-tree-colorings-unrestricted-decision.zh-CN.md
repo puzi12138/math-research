@@ -24,9 +24,11 @@
 
 若三臂蜘蛛的臂长为 $`a,b,c\ge1`$，则
 
+**(1)**
+
 ```math
  D(\mathrm{Sp}_{a,b,c})-D(P_{1+a+b+c})
- =\sum_i w_i^3M_{a-1}(i)M_{b-1}(i)M_{c-1}(i)\gt 0. \tag{1}
+ =\sum_i w_i^3M_{a-1}(i)M_{b-1}(i)M_{c-1}(i)\gt 0.
 ```
 
 其中 $`M_j(i)`$ 是固定起点颜色 $`i`$ 后的 $`j`$ 条边路径贡献，不计起点权。对任意非路径树都有 $`D(T)\gt D(P_{|T|})`$。当最大权归一为 $`M\ge1`$、其余权之和为 $`1`$ 时，更有 $`D(T)-D(P_{|T|})\ge1`$。
@@ -81,15 +83,19 @@
 路径有同样的公式。由驻点条件，树与路径在每个颜色坐标上的对数偏导相等。对全部颜色求和，舍去路径一侧的非负修正，再用
 $`\sum_i[1-\prod_C(1-r_C(i))]\le\sum_C\sum_i r_C(i)=\deg_T(v)`$，得到
 
+**(3)**
+
 ```math
- q'G\le\sum_v\deg_T(v)A_v\le\Delta(T)\sum_v A_v .                 \tag{3}
+ q'G\le\sum_v\deg_T(v)A_v\le\Delta(T)\sum_v A_v .
 ```
 
 即使若干颜色权重相等，每种颜色也各贡献一项。由 $`n`$ 最小，每个删点分量的配分函数都至少为同阶路径值，又 $`Z_T\le z_n`$，所以
 
+**(4)**
+
 ```math
  G\ge\frac{D(T)-D(P_n)}{z_n}\gt 0,\qquad
- q'\le\Delta(T)\left(1+\frac{\sum_u Z_{P_n-u}}{D(T)-D(P_n)}\right). \tag{4}
+ q'\le\Delta(T)\left(1+\frac{\sum_u Z_{P_n-u}}{D(T)-D(P_n)}\right).
 ```
 
 令 $`p_i=1/(\lambda+w_i)`$，传递矩阵为 $`A_{ij}=w_j{\bf1}_{i\ne j}`$。由 $`Ap=\lambda p`$、$`\sum_iw_ip_i=1`$ 以及 $`\lambda p\le{\bf1}\le(\lambda+M)p`$，有
@@ -101,9 +107,11 @@ $`\sum_i[1-\prod_C(1-r_C(i))]\le\sum_C\sum_i r_C(i)=\deg_T(v)`$，得到
 
 后式在 $`j\ge1`$ 时由 $`z_j=\sum_iw_i(A^{j-1}{\bf1})_i`$ 得出，$`j=0`$ 时直接成立。每次末端并臂，(1) 中单取主色项，就得到至少 $`\lambda^{n-1}(M/(\lambda+M))^3`$ 的删点量增益，因为三个分支消息的下标之和为 $`n-4`$。有 $`L`$ 片叶的树恰经历 $`L-2`$ 次并臂。删去路径的一点后，两部分的阶数之和为 $`n-1`$，端点情形允许空路径。代入 (4) 得
 
+**(5)**
+
 ```math
  q'\le\Delta(T)+\frac{\Delta(T)}{L-2}\,n(1+\lambda/M)^3(1+M/\lambda)^2
- \le n[1+24(1+10^{10})^2].                                      \tag{5}
+ \le n[1+24(1+10^{10})^2].
 ```
 
 这里 $`\Delta(T)\le L`$、$`L\ge3`$。结合 $`n\le10^{270}`$ 得 $`q'\lt 10^{292}`$。线性界约束的是最小失败阶上的极小色权。
