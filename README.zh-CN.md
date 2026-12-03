@@ -6,12 +6,14 @@
 
 [部分已证明与待解问题](#部分已证明与待解问题) · [已有定理与反例](#已有定理与反例) · [特定情形与构造](#特定情形与构造)
 
-展开课题可查看结论和证明入口。
+展开课题可查看题意或已有成果。每题以 M 加三位数字编号，中英文与同题后续成果沿用同一编号。
 
 ### 部分已证明与待解问题
 
+<a name="m002"></a>
+
 <details>
-<summary><strong>Toeplitz 带宽与平方和</strong> · 收敛已证明 · Proved (convergence) · 精确阈值待解 · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M002 Toeplitz 带宽与平方和</strong> · 收敛已证明 · Proved (convergence) · 精确阈值待解 · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 对实 Toeplitz 矩阵，使 Böttcher–Wenzel 型可表为平方和的最大半带宽除以矩阵阶数后无条件收敛。极限等于连续乘子首次达到 1 的带宽比例。 已证极限严格大于 0.960096，且小于 1。 已有数学证明保证有理数搜索会返回宽度小于 0.00799 的区间，包含乘子等于 1 的所有比例。具体的有理夹逼端点仍待求出。
 
@@ -19,8 +21,10 @@
 
 </details>
 
+<a name="m003"></a>
+
 <details>
-<summary><strong>四点均匀卷积</strong> · 部分已证明 · Partially proved</summary>
+<summary><strong>M003 四点均匀卷积</strong> · 部分已证明 · Partially proved</summary>
 
 两个独立的有限支撑整数随机变量之和在其支撑上均匀，且其中一个变量恰取四个值，两者是否都必须在各自的支撑上均匀？四点支撑决定一个可计算的长度，只要和的支撑含有这样长的一段连续整数，两变量就都均匀。若和的整个支撑由同一块等距重复得到，间距大于块的跨度且每块至多四个点，则两变量的支撑大小任意也都均匀。
 
@@ -32,8 +36,10 @@
 
 </details>
 
+<a name="m005"></a>
+
 <details>
-<summary><strong>加权树染色</strong> · 部分已证明 · Partially proved</summary>
+<summary><strong>M005 加权树染色</strong> · 部分已证明 · Partially proved</summary>
 
 对每个固定颜色数，路径是否在所有正实色权和所有树阶上使合法染色总权重最小，可以作有限判定。任何反例都少于 $`10^{82}`$ 片叶，有限枚举尚未执行。前两大色权以外的总权重足够小时，路径在每个树阶都是唯一极小树。
 
@@ -41,8 +47,10 @@
 
 </details>
 
+<a name="m019"></a>
+
 <details>
-<summary><strong>树的零强制集单峰性</strong> · 部分已证明 · Partially proved</summary>
+<summary><strong>M019 树的零强制集单峰性</strong> · 部分已证明 · Partially proved</summary>
 
 对至少两点的树，若顶点数 $`n`$ 与叶数 $`L`$ 满足 $`n\ge4L^2-6L-1`$，普通计数弱单峰。所有三臂树及脊点数充分大的毛虫树也弱单峰。一般树的问题仍待解决。
 
@@ -50,8 +58,10 @@
 
 </details>
 
+<a name="m020-lattice-caps"></a>
+
 <details>
-<summary><strong>四维整数格盒中的帽集</strong> · 极限公式和下界已证明 · Proved · 最佳增长阶待定</summary>
+<summary><strong>M020 四维整数格盒中的帽集</strong> · 极限公式和下界已证明 · Proved · 最佳增长阶待定</summary>
 
 八个对角方向给出的下界系数为 $`15\cdot2^{5/3}/16`$。帽容量除以 $`L^{8/3}`$ 的极限等于所有有限盒比值的上确界。
 
@@ -59,8 +69,10 @@
 
 </details>
 
+<a name="m021"></a>
+
 <details>
-<summary><strong>凸六边形的外接四边形面积</strong> · 部分已证明 · Partially proved</summary>
+<summary><strong>M021 凸六边形的外接四边形面积</strong> · 部分已证明 · Partially proved</summary>
 
 最小外接弦四边形面积与六边形面积之比在仿射正六边形处取得严格局部极大值 $`4/3`$。有两对平行边时也有这一锐上界。一般猜想仍开放。若有反例，则在有限个至多四维的代数集合上可找到达到全局最大比的反例。
 
@@ -68,8 +80,10 @@
 
 </details>
 
+<a name="m024"></a>
+
 <details>
-<summary><strong>可逆随机游走的首次命中时间</strong> · 待解 · Open</summary>
+<summary><strong>M024 可逆随机游走的首次命中时间</strong> · 待解 · Open</summary>
 
 在有限连通简单图上，连续时间随机游走从顶点 $`u`$ 跳到邻点 $`v`$ 的速率为 $`q_{uv}=c_{uv}/m_u`$，其中 $`c_{uv}=c_{vu}>0`$ 是边电导，$`m_u>0`$ 是顶点质量。在哪些图上，任取这些权重和有序顶点对 $`(x,y)`$（$`x\ne y`$），从 $`x`$ 出发首次命中 $`y`$ 的时间分布都无限可分？
 
@@ -77,10 +91,21 @@
 
 </details>
 
-### 已有定理与反例
+<a name="m026"></a>
 
 <details>
-<summary><strong>多标签分配的贪心紧界</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M026 单环图上的目标移石</strong> · 在研 · In progress</summary>
+
+在恰有一个环的有限连通简单图上，每步从一个顶点取走两颗石子，向一个邻点放回一颗。给定各顶点的非负整数需求，怎样利用环和挂在环上的树，算出保证每一种初始摆法都能同时满足全部需求的最小石子总数？若有无法满足需求的摆法，其中哪些摆法的石子总数最多？
+
+</details>
+
+### 已有定理与反例
+
+<a name="m001"></a>
+
+<details>
+<summary><strong>M001 多标签分配的贪心紧界</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 固定标签数且各标签的整数容量相同时，在 $`0\le\beta\lt\alpha\lt1`$ 下，有序候选清单给出精确最坏贪心比。有限容量比值以显式 $`O(n^{-1})`$ 误差界逼近等容量极限。三个标签各有三个名额、曲率为 (0.9, 0.2) 时，精确值为 8694/27065。 子模曲率为一时，有理递推给出至少两个标签、任意预定正整数容量的精确最坏比。
 
@@ -88,8 +113,10 @@
 
 </details>
 
+<a name="m004"></a>
+
 <details>
-<summary><strong>树上共同最优运输</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M004 树上共同最优运输</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 树的最大度数至多为四时，共同实现各对 $W_1$ 距离有精确的子族检验规模，从五度起不存在统一的有限检验规模。
 
@@ -97,8 +124,10 @@
 
 </details>
 
+<a name="m006"></a>
+
 <details>
-<summary><strong>半距离球面游走</strong> · 维数分类已证明 · Proved · <a href="https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M006 半距离球面游走</strong> · 维数分类已证明 · Proved · <a href="https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 在 2 至 5 维的每个有界 $C^1$ 域中，首次到达边界薄层的步数经归一化后有高斯极限。从 6 维起，每个维数都有反例。
 
@@ -106,8 +135,10 @@
 
 </details>
 
+<a name="m007"></a>
+
 <details>
-<summary><strong>重复实验的 Blackwell 支配</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M007 重复实验的 Blackwell 支配</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 两个有限二状态实验共用等比似然比网格且两端相同时，已有判据刻画充分多次独立重复后是否出现 Blackwell 支配。
 
@@ -115,8 +146,10 @@
 
 </details>
 
+<a name="m008"></a>
+
 <details>
-<summary><strong>多边形的随机宽度</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M008 多边形的随机宽度</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 固定周长和边数后，存在使均匀随机方向宽度的每一种凸损失期望都最小的凸多边形，当且仅当边数有大于 1 的奇因子。共同最优形恰为 Reinhardt 多边形。
 
@@ -124,8 +157,10 @@
 
 </details>
 
+<a name="m009"></a>
+
 <details>
-<summary><strong>偶环快慢时钟</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M009 偶环快慢时钟</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 在快慢指数时钟各半的偶环上，交替布置使随机贪心选点的期望入选数最大。
 
@@ -133,8 +168,10 @@
 
 </details>
 
+<a name="m010"></a>
+
 <details>
-<summary><strong>二进制单通配符环</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M010 二进制单通配符环</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 每窗一个通配符、每词恰匹配一次的二进制环，其大于等于二的可行阶数恰为 $4,8,16,\ldots$。
 
@@ -142,8 +179,10 @@
 
 </details>
 
+<a name="m011"></a>
+
 <details>
-<summary><strong>排列版 Penney 游戏</strong> · 锐渐近式已证明 · Proved · <a href="https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M011 排列版 Penney 游戏</strong> · 锐渐近式已证明 · Proved · <a href="https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 将先手排列模式的末项移到开头作为应对，此策略的最小胜率优势有精确的渐近公式。
 
@@ -151,8 +190,10 @@
 
 </details>
 
+<a name="m012"></a>
+
 <details>
-<summary><strong>有限移位下的首次因数和峰值</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M012 有限移位下的首次因数和峰值</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 对给定的有限非零移位集 $H$，求得使各 $k+h$ 为正且 $\sigma(k)>t\sigma(k+h)$ 对所有 $h\in H$ 成立的最小正整数 $k$ 的渐近公式。
 
@@ -160,8 +201,10 @@
 
 </details>
 
+<a name="m013"></a>
+
 <details>
-<summary><strong>数位乘积循环</strong> · 精确算法已证明 · Proved · <a href="https://github.com/puzi12138/digit-product-cycles/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M013 数位乘积循环</strong> · 精确算法已证明 · Proved · <a href="https://github.com/puzi12138/digit-product-cycles/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 对任意正整数乘数上限，有限图算法都能精确给出可回到自身的最大正整数。已实际算到上限 50。
 
@@ -169,8 +212,10 @@
 
 </details>
 
+<a name="m018"></a>
+
 <details>
-<summary><strong>连续排列模式的极限频率</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/consecutive-pattern-frequencies/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M018 连续排列模式的极限频率</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/consecutive-pattern-frequencies/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 连续回避 123、132、312 时，随机窗口为 213、231、321 的极限概率依次为 1/2、1/2、0。321 窗口总数在奇、偶格点上具有不同权重，共享高斯形状，方差渐近于 $`2n/(\log n)^2`$。
 
@@ -178,8 +223,10 @@
 
 </details>
 
+<a name="m020"></a>
+
 <details>
-<summary><strong>三维一般位置向量的子集和</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/general-position-subset-sums/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M020 三维一般位置向量的子集和</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/general-position-subset-sums/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 任三线性无关时，不同子集和的最少个数为 $`\Theta(n^5)`$。恰选 $`h`$ 项且 $`n^{1/6}\le h\le\sqrt n`$ 时，最少个数为 $`\Theta(h^3n^{3/2})`$。
 
@@ -187,8 +234,10 @@
 
 </details>
 
+<a name="m022"></a>
+
 <details>
-<summary><strong>整数线上最近前驱树的原点度数</strong> · 已证明 · Proved · K = 1 · <a href="https://github.com/puzi12138/nearest-predecessor-root-degree/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M022 整数线上最近前驱树的原点度数</strong> · 已证明 · Proved · K = 1 · <a href="https://github.com/puzi12138/nearest-predecessor-root-degree/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 各整数独立均匀到达，每点连接最近的较早点，等距取左。原点度数 $`D`$ 满足 $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$，其中 $`B>0`$。
 
@@ -198,8 +247,10 @@
 
 </details>
 
+<a name="m023"></a>
+
 <details>
-<summary><strong>奇数分拆中的钩长偏差</strong> · 原猜想已否证 · Disproved · <a href="https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M023 奇数分拆中的钩长偏差</strong> · 原猜想已否证 · Disproved · <a href="https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 在 13 的奇数部件分拆中，钩长为 10 的格子有 5 个，钩长为 11 的格子有 6 个。取 $`(k,n)=(10,13)`$ 即得反例。
 
@@ -209,8 +260,10 @@
 
 ### 特定情形与构造
 
+<a name="m014"></a>
+
 <details>
-<summary><strong>三数和为平方数</strong> · 已证明 · Proved · 五整数情形</summary>
+<summary><strong>M014 三数和为平方数</strong> · 已证明 · Proved · 五整数情形</summary>
 
 五个互异整数的任意三数和均为平方数时，总和的最小值为 306,618，且取等的集合唯一。
 
@@ -218,8 +271,10 @@
 
 </details>
 
+<a name="m015"></a>
+
 <details>
-<summary><strong>六格数字方程</strong> · 已证明 · Proved · 唯一性构造 · <a href="https://github.com/puzi12138/unique-six-slot-digit-equation/blob/main/README.zh-CN.md">成果仓</a></summary>
+<summary><strong>M015 六格数字方程</strong> · 已证明 · Proved · 唯一性构造 · <a href="https://github.com/puzi12138/unique-six-slot-digit-equation/blob/main/README.zh-CN.md">成果仓</a></summary>
 
 在恰用三种数字的条件下，构造了具有唯一填法的六格方程，其解使用数字 $1,8,9$。
 
@@ -227,8 +282,10 @@
 
 </details>
 
+<a name="m016"></a>
+
 <details>
-<summary><strong>用少量数字逼近 $e$</strong> · 误差界已证明 · Proved (error bounds) · 最优性待解</summary>
+<summary><strong>M016 用少量数字逼近 $e$</strong> · 误差界已证明 · Proved (error bounds) · 最优性待解</summary>
 
 两个表达式改进了 $e$ 的数字逼近表中的五位和六位条目。
 
@@ -236,8 +293,10 @@
 
 </details>
 
+<a name="m017"></a>
+
 <details>
-<summary><strong>方格棋盘中的最长蛇形</strong> · 11×11 与 12×12 计数已核验 · Verified</summary>
+<summary><strong>M017 方格棋盘中的最长蛇形</strong> · 11×11 与 12×12 计数已核验 · Verified</summary>
 
 按平移、旋转和反射去重后， $11\times11$ 棋盘上有 297 种最长蛇形， $12\times12$ 棋盘上有 144 种。
 

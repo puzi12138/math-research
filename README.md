@@ -6,12 +6,14 @@
 
 [Open questions](#open-questions) · [Theorems and counterexamples](#theorems-and-counterexamples) · [Specific cases and constructions](#specific-cases-and-constructions)
 
-Expand a topic to read its result and find the proofs.
+Expand a topic to read its question or results. Each topic has an ID made up of M and three digits, shared across languages and follow-up results.
 
 ### Open questions
 
+<a name="m002"></a>
+
 <details>
-<summary><strong>Toeplitz bandwidth and sums of squares</strong> · Proved (convergence) · Exact threshold open · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth">Repository</a></summary>
+<summary><strong>M002 Toeplitz bandwidth and sums of squares</strong> · Proved (convergence) · Exact threshold open · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth">Repository</a></summary>
 
 For real Toeplitz matrices, the largest half-bandwidth admitting a sum-of-squares representation of the Böttcher–Wenzel form, divided by the matrix order, converges. Its limit is the first bandwidth ratio where the continuous multiplier reaches one. The limit is greater than 0.960096 and strictly below one. A rational search is proved to terminate with an interval of width below 0.00799 containing every ratio where the multiplier equals one. Specific rational endpoints remain to be computed.
 
@@ -19,8 +21,10 @@ For real Toeplitz matrices, the largest half-bandwidth admitting a sum-of-square
 
 </details>
 
+<a name="m003"></a>
+
 <details>
-<summary><strong>Uniform convolution with four-point support</strong> · Partially proved</summary>
+<summary><strong>M003 Uniform convolution with four-point support</strong> · Partially proved</summary>
 
 If two independent finitely supported integer variables sum to a uniform law on its support and one variable takes four values, must each variable be uniform on its own support? The four-point support determines a computable length of consecutive sums that forces both variables to be uniform. If the entire sum support consists of equally spaced copies of a block, with spacing greater than its span, at most four points per block suffice for uniformity of both variables regardless of their support sizes.
 
@@ -32,8 +36,10 @@ Repeating a block at a spacing greater than its span preserves exactly its nonun
 
 </details>
 
+<a name="m005"></a>
+
 <details>
-<summary><strong>Weighted tree colorings</strong> · Partially proved</summary>
+<summary><strong>M005 Weighted tree colorings</strong> · Partially proved</summary>
 
 For every fixed number of colors, a finite test decides whether the path minimizes the total weight of proper colorings for all positive weights and tree orders. Any counterexample has fewer than $`10^{82}`$ leaves. The finite enumeration has not been run. The path is the unique minimizer at every order when the colors beyond the two heaviest have sufficiently small total weight.
 
@@ -41,8 +47,10 @@ For every fixed number of colors, a finite test decides whether the path minimiz
 
 </details>
 
+<a name="m019"></a>
+
 <details>
-<summary><strong>Zero forcing on trees</strong> · Partially proved</summary>
+<summary><strong>M019 Zero forcing on trees</strong> · Partially proved</summary>
 
 A nontrivial tree with $`n`$ vertices and $`L`$ leaves has weakly unimodal ordinary counts when $`n\ge4L^2-6L-1`$. All three-arm trees and all caterpillars with a sufficiently long spine also have weakly unimodal counts. The general tree question remains open.
 
@@ -50,8 +58,10 @@ A nontrivial tree with $`n`$ vertices and $`L`$ leaves has weakly unimodal ordin
 
 </details>
 
+<a name="m020-lattice-caps"></a>
+
 <details>
-<summary><strong>Caps in four-dimensional integer boxes</strong> · Proved (limit formula and lower bound) · Sharp growth open</summary>
+<summary><strong>M020 Caps in four-dimensional integer boxes</strong> · Proved (limit formula and lower bound) · Sharp growth open</summary>
 
 Eight diagonal directions give a lower-bound coefficient of $`15\cdot2^{5/3}/16`$. The limit of the capacity divided by $`L^{8/3}`$ equals the supremum of the finite-box ratios.
 
@@ -59,8 +69,10 @@ Eight diagonal directions give a lower-bound coefficient of $`15\cdot2^{5/3}/16`
 
 </details>
 
+<a name="m021"></a>
+
 <details>
-<summary><strong>Circumscribed quadrilateral area for convex hexagons</strong> · Partially proved</summary>
+<summary><strong>M021 Circumscribed quadrilateral area for convex hexagons</strong> · Partially proved</summary>
 
 The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3`$ at the affine-regular hexagon. The same sharp bound holds for two pairs of parallel sides. If the open general conjecture fails, some maximizer lies on one of finitely many algebraic sets of dimension at most four.
 
@@ -68,8 +80,10 @@ The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3
 
 </details>
 
+<a name="m024"></a>
+
 <details>
-<summary><strong>Infinite divisibility of hitting times for reversible random walks</strong> · Open</summary>
+<summary><strong>M024 Infinite divisibility of hitting times for reversible random walks</strong> · Open</summary>
 
 On a finite connected simple graph, a continuous-time walk jumps from a vertex $`u`$ to a neighbor $`v`$ at rate $`q_{uv}=c_{uv}/m_u`$, where $`c_{uv}=c_{vu}>0`$ is the edge conductance and $`m_u>0`$ is the vertex mass. For which graphs does the first hitting time from $`x`$ to $`y`$ have an infinitely divisible law for every choice of these weights and every ordered pair of distinct vertices?
 
@@ -77,10 +91,21 @@ On a finite connected simple graph, a continuous-time walk jumps from a vertex $
 
 </details>
 
-### Theorems and counterexamples
+<a name="m026"></a>
 
 <details>
-<summary><strong>Greedy multilabel assignment</strong> · Proved · <a href="https://github.com/puzi12138/k-bp-greedy-ratios">Repository</a></summary>
+<summary><strong>M026 Target pebbling on unicyclic graphs</strong> · In progress</summary>
+
+On a finite connected simple graph with exactly one cycle, a move removes two pebbles from one vertex and places one on a neighbor. For arbitrary nonnegative integer demands at the vertices, find a formula in terms of the cycle and its attached trees for the least total number of pebbles that allows every initial placement to meet all demands simultaneously. If some placements are unsolvable, which ones have the most pebbles?
+
+</details>
+
+### Theorems and counterexamples
+
+<a name="m001"></a>
+
+<details>
+<summary><strong>M001 Greedy multilabel assignment</strong> · Proved · <a href="https://github.com/puzi12138/k-bp-greedy-ratios">Repository</a></summary>
 
 For every fixed label count with equal integer capacities, an ordered list of candidates gives the exact worst-case greedy ratio when $`0\le\beta\lt\alpha\lt1`$. The finite ratios approximate the equal-capacity limit with an explicit $`O(n^{-1})`$ error bound. Three labels with three slots each give 8694/27065 at curvatures (0.9, 0.2). At actual submodular curvature one, a rational recurrence gives the exact ratio for every prescribed positive integer capacity vector on two or more labels.
 
@@ -88,8 +113,10 @@ For every fixed label count with equal integer capacities, an ordered list of ca
 
 </details>
 
+<a name="m004"></a>
+
 <details>
-<summary><strong>Simultaneously optimal transport on trees</strong> · Proved · <a href="https://github.com/puzi12138/tree-simultaneous-optimal-transport">Repository</a></summary>
+<summary><strong>M004 Simultaneously optimal transport on trees</strong> · Proved · <a href="https://github.com/puzi12138/tree-simultaneous-optimal-transport">Repository</a></summary>
 
 There is a sharp test size for simultaneous pairwise $W_1$ optimality on trees of degree bound at most four, and no finite bound from degree five onward.
 
@@ -97,8 +124,10 @@ There is a sharp test size for simultaneous pairwise $W_1$ optimality on trees o
 
 </details>
 
+<a name="m006"></a>
+
 <details>
-<summary><strong>Half-distance walk on spheres</strong> · Proved (dimension classification) · <a href="https://github.com/puzi12138/half-distance-walk-on-spheres">Repository</a></summary>
+<summary><strong>M006 Half-distance walk on spheres</strong> · Proved (dimension classification) · <a href="https://github.com/puzi12138/half-distance-walk-on-spheres">Repository</a></summary>
 
 The normalized first-passage step count has a Gaussian limit on every bounded $C^1$ domain in dimensions 2–5. In every dimension 6 and higher, some bounded $C^1$ domains violate this limit.
 
@@ -106,8 +135,10 @@ The normalized first-passage step count has a Gaussian limit on every bounded $C
 
 </details>
 
+<a name="m007"></a>
+
 <details>
-<summary><strong>Repeated Blackwell dominance</strong> · Proved · <a href="https://github.com/puzi12138/sparse-blackwell-dominance">Repository</a></summary>
+<summary><strong>M007 Repeated Blackwell dominance</strong> · Proved · <a href="https://github.com/puzi12138/sparse-blackwell-dominance">Repository</a></summary>
 
 A criterion determines eventual Blackwell dominance for finite two-state experiments on a common geometric likelihood-ratio grid with the same extreme ratios.
 
@@ -115,8 +146,10 @@ A criterion determines eventual Blackwell dominance for finite two-state experim
 
 </details>
 
+<a name="m008"></a>
+
 <details>
-<summary><strong>Random widths of polygons</strong> · Proved · <a href="https://github.com/puzi12138/polygon-width-convex-order">Repository</a></summary>
+<summary><strong>M008 Random widths of polygons</strong> · Proved · <a href="https://github.com/puzi12138/polygon-width-convex-order">Repository</a></summary>
 
 At fixed perimeter and side count, a convex polygon minimizing every expected convex loss of width in a uniformly random direction exists exactly when the side count has an odd divisor greater than one. The common minimizers are the Reinhardt polygons.
 
@@ -124,8 +157,10 @@ At fixed perimeter and side count, a convex polygon minimizing every expected co
 
 </details>
 
+<a name="m009"></a>
+
 <details>
-<summary><strong>Fast and slow clocks on even cycles</strong> · Proved · <a href="https://github.com/puzi12138/alternating-cycle-clocks">Repository</a></summary>
+<summary><strong>M009 Fast and slow clocks on even cycles</strong> · Proved · <a href="https://github.com/puzi12138/alternating-cycle-clocks">Repository</a></summary>
 
 In random greedy selection on an even cycle with equal numbers of fast and slow exponential clocks, alternating the rates maximizes the expected number of selected vertices.
 
@@ -133,8 +168,10 @@ In random greedy selection on an even cycle with equal numbers of fast and slow 
 
 </details>
 
+<a name="m010"></a>
+
 <details>
-<summary><strong>Binary single-wildcard cycles</strong> · Proved · <a href="https://github.com/puzi12138/binary-single-wildcard-upcycles">Repository</a></summary>
+<summary><strong>M010 Binary single-wildcard cycles</strong> · Proved · <a href="https://github.com/puzi12138/binary-single-wildcard-upcycles">Repository</a></summary>
 
 Binary universal partial cycles with one wildcard per window exist, for orders at least two, exactly at orders $4,8,16,\ldots$.
 
@@ -142,8 +179,10 @@ Binary universal partial cycles with one wildcard per window exist, for orders a
 
 </details>
 
+<a name="m011"></a>
+
 <details>
-<summary><strong>Penney&#x27;s game for permutations</strong> · Proved (sharp asymptotic) · <a href="https://github.com/puzi12138/permutation-penney-rotation">Repository</a></summary>
+<summary><strong>M011 Penney&#x27;s game for permutations</strong> · Proved (sharp asymptotic) · <a href="https://github.com/puzi12138/permutation-penney-rotation">Repository</a></summary>
 
 The smallest winning advantage of moving the last entry of the first player's pattern to the front has a sharp asymptotic formula.
 
@@ -151,8 +190,10 @@ The smallest winning advantage of moving the last entry of the first player's pa
 
 </details>
 
+<a name="m012"></a>
+
 <details>
-<summary><strong>First divisor-sum peaks</strong> · Proved · <a href="https://github.com/puzi12138/divisor-sum-peaks">Repository</a></summary>
+<summary><strong>M012 First divisor-sum peaks</strong> · Proved · <a href="https://github.com/puzi12138/divisor-sum-peaks">Repository</a></summary>
 
 An asymptotic formula gives the first integer whose divisor sum exceeds those at every prescribed nonzero shift by a given factor.
 
@@ -160,8 +201,10 @@ An asymptotic formula gives the first integer whose divisor sum exceeds those at
 
 </details>
 
+<a name="m013"></a>
+
 <details>
-<summary><strong>Digit-product cycles</strong> · Proved (exact algorithm) · <a href="https://github.com/puzi12138/digit-product-cycles">Repository</a></summary>
+<summary><strong>M013 Digit-product cycles</strong> · Proved (exact algorithm) · <a href="https://github.com/puzi12138/digit-product-cycles">Repository</a></summary>
 
 For every positive integer multiplier cap, a finite graph algorithm gives the exact largest positive integer that can return to itself. The algorithm has been run for caps through 50.
 
@@ -169,8 +212,10 @@ For every positive integer multiplier cap, a finite graph algorithm gives the ex
 
 </details>
 
+<a name="m018"></a>
+
 <details>
-<summary><strong>Local frequencies in consecutive pattern avoidance</strong> · Proved · <a href="https://github.com/puzi12138/consecutive-pattern-frequencies">Repository</a></summary>
+<summary><strong>M018 Local frequencies in consecutive pattern avoidance</strong> · Proved · <a href="https://github.com/puzi12138/consecutive-pattern-frequencies">Repository</a></summary>
 
 With consecutive 123, 132 and 312 forbidden, the limiting window probabilities of 213, 231 and 321 are 1/2, 1/2 and 0. The 321 count has different even- and odd-site weights under a common Gaussian profile with asymptotic variance $`2n/(\log n)^2`$.
 
@@ -178,8 +223,10 @@ With consecutive 123, 132 and 312 forbidden, the limiting window probabilities o
 
 </details>
 
+<a name="m020"></a>
+
 <details>
-<summary><strong>Subset sums in three-dimensional general position</strong> · Proved · <a href="https://github.com/puzi12138/general-position-subset-sums">Repository</a></summary>
+<summary><strong>M020 Subset sums in three-dimensional general position</strong> · Proved · <a href="https://github.com/puzi12138/general-position-subset-sums">Repository</a></summary>
 
 With every triple linearly independent, the minimum number of distinct subset sums is $`\Theta(n^5)`$. For sums of exactly $`h`$ vectors with $`n^{1/6}\le h\le\sqrt n`$, the minimum is $`\Theta(h^3n^{3/2})`$.
 
@@ -187,8 +234,10 @@ With every triple linearly independent, the minimum number of distinct subset su
 
 </details>
 
+<a name="m022"></a>
+
 <details>
-<summary><strong>The root degree of the nearest-predecessor tree on the integer line</strong> · Proved for K = 1 · <a href="https://github.com/puzi12138/nearest-predecessor-root-degree">Repository</a></summary>
+<summary><strong>M022 The root degree of the nearest-predecessor tree on the integer line</strong> · Proved for K = 1 · <a href="https://github.com/puzi12138/nearest-predecessor-root-degree">Repository</a></summary>
 
 With independent uniform arrivals, each integer joins the nearest earlier site, choosing left in a tie. The degree $`D`$ at the origin satisfies $`\Pr(D=1+m)\sim B(\sqrt{2}-1)^m`$ for some $`B>0`$.
 
@@ -198,8 +247,10 @@ Proved for $`K=1`$.
 
 </details>
 
+<a name="m023"></a>
+
 <details>
-<summary><strong>Hook-length bias in partitions into odd parts</strong> · Disproved (original conjecture) · <a href="https://github.com/puzi12138/hook-length-bias-odd-partitions">Repository</a></summary>
+<summary><strong>M023 Hook-length bias in partitions into odd parts</strong> · Disproved (original conjecture) · <a href="https://github.com/puzi12138/hook-length-bias-odd-partitions">Repository</a></summary>
 
 The partitions of 13 into odd parts contain five cells of hook length 10 and six of hook length 11, reversing the proposed inequality for $`k=10`$.
 
@@ -209,8 +260,10 @@ The partitions of 13 into odd parts contain five cells of hook length 10 and six
 
 ### Specific cases and constructions
 
+<a name="m014"></a>
+
 <details>
-<summary><strong>Square triple sums</strong> · Proved for five integers</summary>
+<summary><strong>M014 Square triple sums</strong> · Proved for five integers</summary>
 
 Five distinct integers whose every triple sums to a square have minimum total 306,618, attained by a unique set.
 
@@ -218,8 +271,10 @@ Five distinct integers whose every triple sums to a square have minimum total 30
 
 </details>
 
+<a name="m015"></a>
+
 <details>
-<summary><strong>Six-slot digit equation</strong> · Proved construction · <a href="https://github.com/puzi12138/unique-six-slot-digit-equation">Repository</a></summary>
+<summary><strong>M015 Six-slot digit equation</strong> · Proved construction · <a href="https://github.com/puzi12138/unique-six-slot-digit-equation">Repository</a></summary>
 
 A six-slot equation has a unique filling under the constraint of exactly three distinct digits, and its solution uses $1,8,9$.
 
@@ -227,8 +282,10 @@ A six-slot equation has a unique filling under the constraint of exactly three d
 
 </details>
 
+<a name="m016"></a>
+
 <details>
-<summary><strong>Approximating $e$ with few digits</strong> · Proved (error bounds) · Optimality open</summary>
+<summary><strong>M016 Approximating $e$ with few digits</strong> · Proved (error bounds) · Optimality open</summary>
 
 Two expressions improve the five- and six-digit entries in a table of approximations to $e$.
 
@@ -236,8 +293,10 @@ Two expressions improve the five- and six-digit entries in a table of approximat
 
 </details>
 
+<a name="m017"></a>
+
 <details>
-<summary><strong>Longest snakes on square grids</strong> · Verified for 11×11 and 12×12 boards</summary>
+<summary><strong>M017 Longest snakes on square grids</strong> · Verified for 11×11 and 12×12 boards</summary>
 
 Up to translation, rotation and reflection, there are 297 longest snake shapes on the $11\times11$ grid and 144 on the $12\times12$ grid.
 
