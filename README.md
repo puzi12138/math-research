@@ -113,7 +113,7 @@ On a finite connected simple graph with exactly one cycle, a move removes two pe
 
 The smallest enclosing scale in every rotation of a fixed isosceles triangle determines a planar convex body up to translation when the normal angle is irrational in units of π. For bodies in the unit disk and an angle of bounded type, the sharp worst-case Hausdorff error has order $`\varepsilon^{2/3}`$ under uniform data error $`\varepsilon`$. For every irrational angle, adjacent continued-fraction denominators determine the error bound at each scale.
 
-[Theorem and proof](https://github.com/puzi12138/enclosing-triangle-stability/blob/529f1c3433e680b6688f65aaac3243ae81b51040/README.md)
+[Theorem and proof](https://github.com/puzi12138/enclosing-triangle-stability/blob/9840d80fc17be55510b5b4d1a38bcc9dd7d7a6e0/README.md)
 
 </details>
 
