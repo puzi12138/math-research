@@ -334,6 +334,8 @@ Every longest induced path meets all four sides. On an even square its only poss
 
 The verified counts for side lengths 11 and 12 are respectively 297 and 144 shapes, including 6 and 0 symmetric shapes. The strip results classify all longest three-row placements and give rational counting series for every fixed height and deficit.
 
-[Square and strip theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
+For deficits bounded by a constant times the side length, there are at most exp(O(n log n)) placements. For each fixed window size of at least three, all but O(n) windows have one of six diagonal patterns.
+
+[Local structure and counting bounds](proofs/grid-snakes-local-structure.md) · [Square and strip theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
 
 </details>

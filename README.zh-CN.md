@@ -334,6 +334,8 @@ Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https:
 
 11 阶、12 阶分别有 297、144 种最长形状，其中分别有 6、0 种带对称。条带结果分类了三行棋盘的全部最长放置，并对任意固定高度和亏损给出有理计数生成函数。
 
-[方盘与条带定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶精确计数](proofs/grid-snakes.zh-CN.md)
+对亏损至多为边长常数倍的蛇，带位置计数至多为 exp(O(n log n))。任取固定边长至少为三的窗口，除 O(n) 个外均呈六种对角阶梯图案之一。
+
+[方盘局部结构与计数上界](proofs/grid-snakes-local-structure.zh-CN.md) · [方盘与条带定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶精确计数](proofs/grid-snakes.zh-CN.md)
 
 </details>

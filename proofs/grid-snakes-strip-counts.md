@@ -94,7 +94,7 @@ If a mask occupies $`s`$ rows, its vertical adjacencies are known. One bit per s
 Take simple entry and exit paths to and from a vertex of a maximizing cycle. For every length at least their combined length, traverse that cycle as often as possible and supply fewer than $`V`$ remaining steps by leading empty columns. The original cost is at most $`3hV^2`$. Shorter positive lengths satisfy the same bound since $`pn\le2hV^2`$. Hence every optimal accepting walk has total new cost at most $`4hV^2`$ and every prefix does too. Keep a running counter up to this bound, discarding higher costs. Set
 
 $$
-K=V(4hV^2+1),\qquad P=\operatorname{lcm}(1,2,\ldots,V)
+K=V(4hV^2+1),\qquad P=\mathrm{lcm}(1,2,\ldots,V)
 $$
 
 The enlarged graph has at most $`K`$ states. We use $`P`$ as a common period.
@@ -109,7 +109,7 @@ Write $`t\times m`$ for the tight box, with $`j=n-m`$. Section 1 gives $`0\le j\
 
 Within a nonsquare box the remaining transformations are top-bottom reflection $`H`$, left-right reflection $`V_0`$, and their product. Let $`A`$ count the words of a given length, $`S`$ sum the three fixed-word counts, and $`C`$ count words fixed by the whole four-element group. The shape count is $`(A+S)/4`$ by Burnside's lemma. The union of the three fixed sets has size $`S-2C`$ because each pair intersects in the whole-group fixed set. On this union the three fixed counts still sum to $`S`$. Its orbit count, the number of symmetric shapes, is $`(S-C)/2`$. This also counts a line fixed pointwise by reflection.
 
-For $`H`$ retain only individually fixed column letters. For either transformation reversing the column order, fixed words satisfy $`x=\tau(\operatorname{rev}x)`$, where $`\tau`$ is the identity or top-bottom reflection on letters. Write $`M_a`$ for the transition matrix of $`a`$. Start with $`B=I`$ for an even center and $`B=\sum_{\tau(a)=a}M_a`$ for an odd center. Wrap one pair at a time by
+For $`H`$ retain only individually fixed column letters. For either transformation reversing the column order, fixed words satisfy $`x=\tau(\mathrm{rev}x)`$, where $`\tau`$ is the identity or top-bottom reflection on letters. Write $`M_a`$ for the transition matrix of $`a`$. Start with $`B=I`$ for an even center and $`B=\sum_{\tau(a)=a}M_a`$ for an odd center. Wrap one pair at a time by
 
 $$
 B\ \longmapsto\ \sum_a M_a B M_{\tau(a)}.
@@ -118,3 +118,5 @@ $$
 Every such word has a unique outer pair and center decomposition. Multiplying by the initial and accepting vectors selects exactly the admissible words. The operator is linear on a finite-dimensional matrix space, so each parity subsequence has a rational generating function, with each wrapping contributing $`z^2`$ and an odd center contributing $`z`$. Restrict to $`H`$-fixed letters in the ordinary palindrome count to obtain $`C`$. Sum the finitely many box contributions with factors $`z^j`$. For $`n\le h^2+d`$ directly normalize all eight transformed copies as in Section 2 and replace the corresponding finite prefix. This proves all three rationality assertions.
 
 The known fixed-height length formulas, finite placement tables and the square density estimate answer different questions. None provides the three square-board sequences at arbitrary side length. The classifications and counting arguments above carry no literature-priority claim.
+
+[Local structure and counting bounds on growing squares](grid-snakes-local-structure.md)
