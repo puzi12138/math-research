@@ -12,7 +12,7 @@ with $`0\lt t\lt 1`$, $`C`$ binary, $`B`$ a finite polynomial with nonnegative r
 
 ### Two vanishing moments
 
-Write $`P=1+x^u+t x^v+x^w`$ and $`b_n=[x^n]B`$, setting $`b_n=0`$ outside the support. Every $`b_n`$ lies in $`[0,1]`$. The binary product and monicity make $`t`$ an algebraic integer, and coefficient recursion gives $`b_n\in\mathbb{Z}[t]`$. In fact $`[\mathbb{Q}(t):\mathbb{Q}]\ge3`$. If the field were totally real, the coefficients $`q_n`$ of $`Q=x^wP(1/x)B`$ would satisfy $`\sum q_n^2=\sum q_n`$, by autocorrelation and equality at 1. Each integer $`q`$ in this field has $`\operatorname{Tr}(q^2-q)\ge0`$, with equality only at $`q=0,1`$. Apply AM–GM to the squared conjugates of the nonzero algebraic integer $`2q-1`$. Equality forces all conjugates to have modulus one and, since they are real, $`q=0`$ or $`1`$. Therefore all $`q_n`$ would be binary. Yet $`b_v=1-t`$, since the binary input $`b_{v-u}`$ must vanish in the row at $`v`$, so $`q_w\ge1+t(1-t)\gt 1`$. This excludes degrees one and two.
+Write $`P=1+x^u+t x^v+x^w`$ and $`b_n=[x^n]B`$, setting $`b_n=0`$ outside the support. Every $`b_n`$ lies in $`[0,1]`$. The binary product and monicity make $`t`$ an algebraic integer, and coefficient recursion gives $`b_n\in\mathbb{Z}[t]`$. In fact $`[\mathbb{Q}(t):\mathbb{Q}]\ge3`$. If the field were totally real, the coefficients $`q_n`$ of $`Q=x^wP(1/x)B`$ would satisfy $`\sum q_n^2=\sum q_n`$, by autocorrelation and equality at 1. Each integer $`q`$ in this field has $`\mathrm{Tr}(q^2-q)\ge0`$, with equality only at $`q=0,1`$. Apply AM–GM to the squared conjugates of the nonzero algebraic integer $`2q-1`$. Equality forces all conjugates to have modulus one and, since they are real, $`q=0`$ or $`1`$. Therefore all $`q_n`$ would be binary. Yet $`b_v=1-t`$, since the binary input $`b_{v-u}`$ must vanish in the row at $`v`$, so $`q_w\ge1+t(1-t)\gt 1`$. This excludes degrees one and two.
 
 Consider any nonnegative $`a`$ with $`b_a=1`$ and $`a+8u\lt v`$. Saturation at $`a+w`$ implies $`b_{a+w-v}=b_{a+w-u}=0`$. For each of these indices $`n`$ the polynomial
 
@@ -45,7 +45,7 @@ Saturation at $`w`$ gives $`E_7=E_8=0`$. The rows at $`2v+7u,2v+6u`$ give $`E_6=
 
 ```math
 (E_0,\ldots,E_6)=
- \big(1-t+t^2,\ t-2t^2,\ 1-2t+3t^2,\ 2t-3t^2,\
+ \big(1-t+t^2,\ t-2t^2,\ 1-2t+3t^2,\ 2t-3t^2,
  1-2t+3t^2,\ t-2t^2,\ 1-t+t^2\big).
 ```
 
