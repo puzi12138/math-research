@@ -15,9 +15,9 @@
 <details>
 <summary><strong>M002 Toeplitz 带宽与平方和</strong> · 收敛已证明 · Proved (convergence) · 精确阈值待解 · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md">成果仓</a></summary>
 
-对实 Toeplitz 矩阵，使 Böttcher–Wenzel 型可表为平方和的最大半带宽除以矩阵阶数后无条件收敛。极限等于连续乘子首次达到 1 的带宽比例。 已证极限严格大于 0.960096，且小于 1。 已有数学证明保证有理数搜索会返回宽度小于 0.00799 的区间，包含乘子等于 1 的所有比例。具体的有理夹逼端点仍待求出。
+对实 Toeplitz 矩阵，能使 Böttcher–Wenzel 型成为平方和的最大半带宽与矩阵阶数之比，收敛到连续乘子首次达到 1 的带宽比例。所有使连续乘子等于 1 的比例都已严格夹在 0.99218841 与 1 之间。极限的精确值以及乘子能否在一段正长度区间上恒等于 1，仍然开放。
 
-[完整证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/d1ad3d610cd2781e39c7ec045f9761ea1c2a4fbf/proofs/toeplitz-sos-threshold-selection.zh-CN.md) · [带宽界](proofs/banded-toeplitz-bw.zh-CN.md) · [连续变分刻画](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [极限的数值界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b7cee05d766a03e7480e22764f0f1d262bab9b6a/proofs/threshold-location/toeplitz-threshold-location.zh-CN.md) · [区间搜索的停机证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b16d4bb2f32fc468254d16aa45ba8d037f3262c8/proofs/threshold-location/threshold-bracketing.zh-CN.md)
+[已认证的数值夹界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/e6ec9cc86ae9d0a340a8d369f5aa82b170fd24db/proofs/corner-transfer/README.zh-CN.md) · [固定秩误差界与端点条件](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/58b148144b463b0154096e344e4c04ae0f2cc262/proofs/critical/README.zh-CN.md) · [完整证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/d1ad3d610cd2781e39c7ec045f9761ea1c2a4fbf/proofs/toeplitz-sos-threshold-selection.zh-CN.md) · [带宽界](proofs/banded-toeplitz-bw.zh-CN.md) · [连续变分刻画](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [极限的数值界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b7cee05d766a03e7480e22764f0f1d262bab9b6a/proofs/threshold-location/toeplitz-threshold-location.zh-CN.md) · [区间搜索的停机证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/b16d4bb2f32fc468254d16aa45ba8d037f3262c8/proofs/threshold-location/threshold-bracketing.zh-CN.md)
 
 </details>
 
