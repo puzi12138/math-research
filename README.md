@@ -106,13 +106,15 @@ For the disjoint union of a finite poset and a chain, every positive gap rectang
 <a name="m028"></a>
 
 <details>
-<summary><strong>M028 Three planks with independent normals</strong> · In progress</summary>
+<summary><strong>M028 Three planks with independent normals</strong> · Partially proved</summary>
 
 Suppose three closed planks cover a compact convex set $`K\subset\mathbb R^3`$ with nonempty interior. A plank is the region between two parallel planes, including its boundary. Let the planks have linearly independent unit normals $`u_1,u_2,u_3`$ and widths $`t_1,t_2,t_3`$. Write $`w_K(u)`$ for the length of the orthogonal projection of $`K`$ onto a line in direction $`u`$. Must their relative widths satisfy the inequality below?
 
 $`\frac{t_1}{w_K(u_1)}+\frac{t_2}{w_K(u_2)}+\frac{t_3}{w_K(u_3)}\ge 1`$
 
-[Bakaev and Yehudayoff on the affine plank conjecture](https://arxiv.org/abs/2602.20290) · [简体中文](README.zh-CN.md#m028)
+Every finite plank cover of a three-dimensional convex body has total relative width at least 0.7394854882. The proof gives an exact algebraic constant. The proposed lower bound of one for three independent normals remains open.
+
+[Universal lower bound and proof](proofs/m028-spatial-planks.md) · [Bakaev and Yehudayoff’s bound](https://arxiv.org/abs/2602.20290) · [简体中文](README.zh-CN.md#m028)
 
 </details>
 
