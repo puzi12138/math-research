@@ -322,6 +322,8 @@ $`\frac{t_1}{w_K(u_1)}+\frac{t_2}{w_K(u_2)}+\frac{t_3}{w_K(u_3)}\ge 1`$
 
 [偶数钩长 8 至 20 的精确符号与末次负差界](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.zh-CN.md) · [末次负差位置的增长阶](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/growth.zh-CN.md) · [Qu–Zang，猜想 1.7（v1）](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
 
+[归一化奇数差的统一增长](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/increments.zh-CN.md) · [偶数钩长 10 至 384 的全部符号](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/increments-finite.zh-CN.md)
+
 </details>
 
 ### 特定情形与构造

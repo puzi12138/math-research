@@ -322,6 +322,8 @@ The partitions of 13 into odd parts contain five cells of hook length 10 and six
 
 [Exact signs for even lengths 8–20 and bounds for the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/supplement.md) · [Growth order of the last negative size](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/growth.md) · [Qu–Zang, Conjecture 1.7 (v1)](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
 
+[Uniform growth of normalized odd differences](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/increments.md) · [Complete signs for even lengths 10–384](https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/increments-finite.md)
+
 </details>
 
 ### Specific cases and constructions
