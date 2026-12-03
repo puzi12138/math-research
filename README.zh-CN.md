@@ -32,6 +32,8 @@
 
 当 $`t=1`$ 时，固定内步长比的远端公平性定理覆盖次数至多五的权重；若 $`q\gt 3\lfloor p/2\rfloor`$ 则覆盖至七次。比例变化时，若 $`0\lt s\lt 1`$ 且 $`w=iv+ju`$、$`i,j\ge1`$、$`ju\lt v`$，则必须 $`(1-s)j\lt 8i`$ 且 $`tj\lt 192i`$。另有一片内权开区域，对任意四点支撑都能给出严格正的系数误差下界。[定理、误差界与精确证书](proofs/four-point-weight-and-span.zh-CN.md)
 
+若 $`w=2v+ju`$ 且 $`ju\lt v`$，和均匀时，对所有 $`j\ge1`$ 都可排除 $`s\lt 1`$。$`1\le j\le8`$ 对所有权重均公平，第四组系数方程又将结论扩展至 $`j=9`$。$`j\ge10`$ 仅余 $`s=1`$、$`0\lt t\lt 1`$ 的边界待解。 [第二层公平性定理](proofs/four-point-second-layer-fairness.zh-CN.md)
+
 若等距重复的间距大于块的跨度，重复前后可实现的非均匀四点因子完全相同。因此每块至多十三个支撑点就能排除所有这样的四点因子。任何反例的和支撑至少有十四点。若四点指数的最大公因数为一，和支撑还必须占满模二至模六各自的全部余类。对含零的有限集 $`A,D`$，若 $`(A+A-A)\cap(D-D-D)=\{0\}`$，则和集 $`A+D`$ 的全部有序归一非负分解都可按两个坐标拆开。
 
 [等距重复还原到单块](proofs/four-point-exact-repetition.zh-CN.md) · [按坐标分解](proofs/four-point-coordinate-factorizations.zh-CN.md) · [和支撑点数与余类](proofs/four-point-output-residues.zh-CN.md)

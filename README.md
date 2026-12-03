@@ -32,6 +32,8 @@ For normalized weights $`s,t`$ at inner exponents $`pd,qd`$ with $`p,q`$ coprime
 
 When $`t=1`$, every fixed ratio has a computable distant-endpoint fairness bound through degree five, and through degree seven if $`q\gt 3\lfloor p/2\rfloor`$. For $`0\lt s\lt 1`$, varying ratios with $`w=iv+ju`$, $`i,j\ge1`$ and $`ju\lt v`$ require $`(1-s)j\lt 8i`$ and $`tj\lt 192i`$. An open region of inner weights has positive coefficient error for all four-point supports. [Theorems, error bounds and exact certificates](proofs/four-point-weight-and-span.md)
 
+For $`w=2v+ju`$ and $`ju\lt v`$, uniformity of the sum rules out $`s\lt 1`$ for every $`j\ge1`$. All weights give fairness for $`1\le j\le8`$, and the fourth-row proof extends it to $`j=9`$. For $`j\ge10`$ only the boundary $`s=1`$, $`0\lt t\lt 1`$ remains open. [Second-layer fairness theorem](proofs/four-point-second-layer-fairness.md)
+
 Repeating a block at a spacing greater than its span preserves exactly its nonuniform four-point factors. A block with at most thirteen occupied sites therefore excludes all such factors. Any counterexample needs at least fourteen output sites, and if the four-point exponents have greatest common divisor one, the output must meet every residue class modulo each of 2 through 6. For a sumset $`A+D`$ satisfying $`(A+A-A)\cap(D-D-D)=\{0\}`$ with $`0\in A\cap D`$, every ordered normalized nonnegative factorization splits into factorizations on the two coordinates.
 
 [Single-block reduction](proofs/four-point-exact-repetition.md) · [Coordinate factorizations](proofs/four-point-coordinate-factorizations.md) · [Output size and residue classes](proofs/four-point-output-residues.md)
