@@ -93,13 +93,13 @@ The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3
 <a name="m027"></a>
 
 <details>
-<summary><strong>M027 Cross-products of linear-extension counts for width-three posets</strong> · In progress</summary>
+<summary><strong>M027 Cross-products of linear-extension counts for width-three posets</strong> · Partially proved</summary>
 
 Let $`P`$ be a finite poset of width at most three and fix three distinct elements $`x,y,z`$. Write $`L(v)`$ for the position of $`v`$ in a linear extension $`L`$. For positive integers $`a,b`$, let $`F(a,b)`$ count the extensions with $`L(y)-L(x)=a`$ and $`L(z)-L(y)=b`$. Must the following inequality always hold?
 
 $`F(a+1,b)\,F(a,b+1) \ge F(a,b)\,F(a+1,b+1)`$
 
-Chan, Pak and Panova proved the inequality for width two. [Theorem 1.4](https://arxiv.org/abs/2104.09009) · [简体中文](README.zh-CN.md#m027)
+For the disjoint union of a finite poset and a chain, every positive gap rectangle satisfies the inequality when at least two marks lie on the chain. When all three lie in the other component, the same holds if fixing their order fixes the middle rank or the distance between the outer marks there. The general width-three question remains open. [Independent-chain theorem and proof](proofs/independent-chain-cross-products.md) · [Width-two theorem of Chan, Pak and Panova](https://arxiv.org/abs/2104.09009) · [简体中文](README.zh-CN.md#m027)
 
 </details>
 
