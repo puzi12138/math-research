@@ -103,6 +103,19 @@ Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https:
 
 </details>
 
+<a name="m028"></a>
+
+<details>
+<summary><strong>M028 三个方向的空间板覆盖</strong> · 在研 · In progress</summary>
+
+设三个闭板覆盖三维空间中内部非空的紧凸集 $`K`$。每个闭板是两个平行平面之间含边界的区域。设三个板的单位法向量 $`u_1,u_2,u_3`$ 线性无关，板宽分别为 $`t_1,t_2,t_3`$。用 $`w_K(u)`$ 表示 $`K`$ 在方向 $`u`$ 的直线上的正交投影长度。三个板的相对宽度之和是否总满足下式？
+
+$`\frac{t_1}{w_K(u_1)}+\frac{t_2}{w_K(u_2)}+\frac{t_3}{w_K(u_3)}\ge 1`$
+
+[Bakaev 与 Yehudayoff 关于仿射板猜想的论文](https://arxiv.org/abs/2602.20290) · [English](README.md#m028)
+
+</details>
+
 ### 已有定理与反例
 
 <a name="m024"></a>
