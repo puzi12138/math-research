@@ -115,7 +115,7 @@
 
 固定等腰三角形，在每个转角量取它平移后包住凸体所需的最小尺度。若法向角与 π 的比为部分商有界的无理数，单位圆盘内两凸体在一致数据误差 $`\varepsilon`$ 下，最佳平移对齐后的最坏 Hausdorff 距离为 $`\varepsilon^{2/3}`$ 阶。对任意无理角，相邻的连分数收敛分母给出逐尺度双边界。
 
-[定理与证明](https://github.com/puzi12138/enclosing-triangle-stability/blob/9840d80fc17be55510b5b4d1a38bcc9dd7d7a6e0/README.zh-CN.md)
+[定理与证明](https://github.com/puzi12138/enclosing-triangle-stability/blob/6df0341cb26892dbf2d28ffea9be1b5073193ae1/README.zh-CN.md)
 
 </details>
 
