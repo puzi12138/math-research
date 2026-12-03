@@ -6,9 +6,9 @@
 
 **定理。** 对每个 $`1\le L\le T_n`$，令 $`d=T_n-L`$，则
 
-$$
+```math
 \log(1+H_n(L))=\Theta\!\left(\min\{L,\ n+d\log(\mathrm e n^2/\max(1,d))\}\right). \qquad (1)
-$$
+```
 
 隐含常数是绝对常数。对每个不超过 $`B_n`$ 的奇数 $`L`$，同一估计也适用于 $`H_n^{\rm sym}(L)`$，其中
 

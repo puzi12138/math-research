@@ -71,8 +71,8 @@ Let $`A_n(d)`$ count placements with length at least $`T(n,n)-d`$. Record the ou
 
 At most $`71+3d`$ edges must be recorded from at most $`2n(n-1)`$ possible edges. The binomial sum yields, for $`0\le d\le n^2`$,
 
-$$
+```math
 \log A_n(d)=O\!\left(n+(d+1)\log\frac{\mathrm e n^2}{d+1}\right).
-$$
+```
 
 For $`d`$ comparable to the area the elementary bound $`2^{n^2}`$ suffices. In particular, the number of placements and shapes at every fixed deficit is at most $`\exp(O(n))`$. For the matching lower bound at exact optimality and the proportion of symmetric shapes see [the extremal counting theorem](grid-snakes-extremal-entropy.md).

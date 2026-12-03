@@ -6,9 +6,9 @@ Let $`T_n`$ be the maximum number of cells of an induced path on the $`n\times n
 
 **Theorem.** For every $`1\le L\le T_n`$, with $`d=T_n-L`$,
 
-$$
+```math
 \log(1+H_n(L))=\Theta\!\left(\min\{L,\ n+d\log(\mathrm e n^2/\max(1,d))\}\right). \qquad (1)
-$$
+```
 
 The constants are absolute. The same estimate holds for $`H_n^{\rm sym}(L)`$ whenever $`L`$ is odd and $`L\le B_n`$, where
 
