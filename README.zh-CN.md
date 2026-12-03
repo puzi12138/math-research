@@ -45,9 +45,13 @@
 <a name="m005"></a>
 
 <details>
-<summary><strong>M005 加权树染色</strong> · 部分已证明 · Partially proved</summary>
+<summary><strong>M005 加权树染色</strong> · 部分已证 · Partially proved</summary>
 
-给三种或更多颜色任意正权，每棵直径至多四的树，以及每棵直径为五的偶数阶树，其合法染色总权重都至少等于同阶路径。色权不全相等时，每棵非路径都严格高于同阶路径。直径为五的奇数阶树仍有未覆盖的情形。[直径定理与证明](proofs/weighted-tree-colorings-diameter.zh-CN.md)
+任取三种或更多颜色及其正实权，每棵直径至多六的树都满足路径比较。色权不全相等时，每棵非路径树的合法染色总权重都严格大于同阶路径。树阶、顶点度数和同权颜色的重数均可任取。 [直径六及严格取等条件](proofs/weighted-tree-colorings-diameter-six.zh-CN.md) · [奇数阶直径五的证明](proofs/weighted-tree-colorings-diameter-five-all.zh-CN.md)
+
+设两个二分部的大小为 $`a\ge b`$。只要 $`4a\ge5b+2`$，同一结论对任意直径成立。 [二分部大小判据](proofs/weighted-tree-colorings-bipartition.zh-CN.md)
+
+将直径至多六的基树每条边统一替换为同一正整数长度的路径，结论仍成立。若每条边独立地从同一个有限支撑分布抽取正奇数长度，记长度之和为 $`L`$，所得树为 $`T'`$，则 $`\mathbb E Z_{T'}\ge\mathbb E Z_{P_{L+1}}`$。基树为非路径且色权不全相等时，期望比较严格。
 
 对偶数阶树，若相邻分叉点之间恰有一段为奇长，且这一段包含某条直径的中心边，则在任意不全相等的正色权下，该树的合法染色总权重严格大于同阶路径。[奇连接段反射与深度判据](proofs/weighted-tree-colorings-odd-connector-reflection.zh-CN.md)
 

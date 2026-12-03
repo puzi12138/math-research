@@ -47,7 +47,11 @@ For a uniform sum with a four-point summand of span $`w`$, both summands are uni
 <details>
 <summary><strong>M005 Weighted tree colorings</strong> · Partially proved</summary>
 
-For any positive weights on three or more colors, every tree of diameter at most four and every even-order tree of diameter five has total coloring weight at least as large as that of the path on the same number of vertices. At unequal weights the comparison is strict for nonpaths. Some odd-order trees of diameter five remain open. [Diameter theorem and proof](proofs/weighted-tree-colorings-diameter.md)
+For any positive real weights on three or more colors, every tree of diameter at most six has total coloring weight at least that of the path on the same number of vertices. At unequal weights every nonpath gives strict inequality. The order, vertex degrees and multiplicities of equal weights are unrestricted. [Diameter six and equality](proofs/weighted-tree-colorings-diameter-six.md) · [The odd-order diameter-five proof](proofs/weighted-tree-colorings-diameter-five-all.md)
+
+For a tree with bipartition sizes $`a\ge b`$, the same conclusion holds at any diameter if $`4a\ge5b+2`$. [Bipartition criterion](proofs/weighted-tree-colorings-bipartition.md)
+
+The comparison also holds after replacing every edge of a base tree of diameter at most six by a path of the same positive integer length. If the edge lengths are drawn independently from one finitely supported distribution on positive odd integers, let $`L`$ be their sum and $`T'`$ the subdivided tree. Then $`\mathbb E Z_{T'}\ge\mathbb E Z_{P_{L+1}}`$. The expectation inequality is strict for nonpath base trees at unequal weights.
 
 For even-order trees, the path comparison is strict at unequal weights if exactly one segment between successive branching vertices has odd length and it contains a central edge of a longest path. [Reflection at an odd connector and the depth criterion](proofs/weighted-tree-colorings-odd-connector-reflection.md)
 
