@@ -313,10 +313,12 @@
 <a name="m017"></a>
 
 <details>
-<summary><strong>M017 方格棋盘中的最长蛇形</strong> · 11×11 与 12×12 计数已核验 · Verified</summary>
+<summary><strong>M017 棋盘最长蛇形</strong> · 在研 · In progress</summary>
 
-按平移、旋转和反射去重后， $11\times11$ 棋盘上有 297 种最长蛇形， $12\times12$ 棋盘上有 144 种。
+每条最长蛇都触及四边。偶数阶方盘的最长蛇若有非平凡对称，只可能关于一条对角线反射对称，而且格数为奇数。任意边长的最大格数及形状计数仍开放。
 
-[计数证明](proofs/grid-snakes.zh-CN.md)
+11 阶、12 阶分别有 297、144 种最长形状，其中分别有 6、0 种带对称。条带结果分类了三行棋盘的全部最长放置，并对任意固定高度和亏损给出有理计数生成函数。
+
+[方盘与条带定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶精确计数](proofs/grid-snakes.zh-CN.md)
 
 </details>

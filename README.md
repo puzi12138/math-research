@@ -313,10 +313,12 @@ Two expressions improve the five- and six-digit entries in a table of approximat
 <a name="m017"></a>
 
 <details>
-<summary><strong>M017 Longest snakes on square grids</strong> · Verified for 11×11 and 12×12 boards</summary>
+<summary><strong>M017 Counting longest snakes on square grids</strong> · In progress</summary>
 
-Up to translation, rotation and reflection, there are 297 longest snake shapes on the $11\times11$ grid and 144 on the $12\times12$ grid.
+Every longest induced path meets all four sides. On an even square its only possible nonidentity symmetry is a diagonal reflection, which requires an odd number of cells. The maximum and shape counts at arbitrary side length remain open.
 
-[Counting proof](proofs/grid-snakes.md)
+The verified counts for side lengths 11 and 12 are respectively 297 and 144 shapes, including 6 and 0 symmetric shapes. The strip results classify all longest three-row placements and give rational counting series for every fixed height and deficit.
+
+[Square and strip theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
 
 </details>
