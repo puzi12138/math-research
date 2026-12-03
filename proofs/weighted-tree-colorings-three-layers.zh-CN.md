@@ -63,7 +63,7 @@ A^{l-1}\sum_{j=0}^{m-1}c_0^j A^{2(m-1-j)}(A^3-c_0 A){\bf1},
 \int H yR\ge\langle H,QR\rangle=2C-\langle S_1^2S_2{\bf1},R\rangle\gt C .
 ```
 
-最后内积小于 $`C`$，因为两个向量的负模乘子异号。因此 $`\int xyR\lt CL^2`$，同样由谱符号知 $`\int xR\lt C`$。若整数 $`m\ge2`$，保留 $`(yR)^2`$ 并合其余 $`m-2`$ 臂，得 $`J_m\ge\langle yR,Q^{m-2}(yR)\rangle\ge CL^2`$。若 $`0\le m\le1`$，由平方差恒等式及谱分解有二次型次序 $`\operatorname{diag}(y)\succeq Q\succeq C\lvert p\rangle\langle p\rvert`$，从而 $`C\int p^2/y\le1`$。在 $`Cwp^2`$ 下取分数幂，再由 Cauchy–Schwarz 及 $`\int pR=1`$，得 $`J_m\ge C`$。秩一算子按色权内积定义。
+最后内积小于 $`C`$，因为两个向量的负模乘子异号。因此 $`\int xyR\lt CL^2`$，同样由谱符号知 $`\int xR\lt C`$。若整数 $`m\ge2`$，保留 $`(yR)^2`$ 并合其余 $`m-2`$ 臂，得 $`J_m\ge\langle yR,Q^{m-2}(yR)\rangle\ge CL^2`$。若 $`0\le m\le1`$，由平方差恒等式及谱分解有二次型次序 $`\mathrm{diag}(y)\succeq Q\succeq C\lvert p\rangle\langle p\rvert`$，从而 $`C\int p^2/y\le1`$。在 $`Cwp^2`$ 下取分数幂，再由 Cauchy–Schwarz 及 $`\int pR=1`$，得 $`J_m\ge C`$。秩一算子按色权内积定义。
 
 若 $`h\le k-1`$，取 $`m=h/(k-1)`$，Hölder 给出下界 $`J_m^{k-1}/(\int xR)^{k-2}\gt C`$。若 $`h\gt k-1`$，置 $`m=\lceil h/(k-1)\rceil,\ b=((k-1)m-h)/(k-2)\in[0,1]`$。改用 $`J_m^{k-1}/(\int xRy^b)^{k-2}`$，由对数凸性分母底数小于 $`CL^2`$。故所有高次项均可保留 $`C`$。在每个负模上，低三项合计给出函数 $`t^z`$ 在 $`\theta`$ 处对 $`t=\sigma_2\sigma_3`$ 的二阶 Taylor 上界，再乘以 $`\sigma_1^2(\sigma_1\sigma_2)^h`$。确切地说，三项相对于该因子的系数（计入二项权重之前）为 $`1,-u_0,u_0^2`$，其中 $`u_0=(\theta-\sigma_2\sigma_3)/(1-\theta)`$。$`z\lt 2`$ 时相应截断已经精确。Perron 项之和为 $`C`$。这证明 $`j=2`$ 的 (1)。
 
@@ -80,7 +80,7 @@ A^{l-1}\sum_{j=0}^{m-1}c_0^j A^{2(m-1-j)}(A^3-c_0 A){\bf1},
 当 $`d=0`$ 时，在 (1) 中取 $`j=1,\ h=r-1,\ z=t`$。否则置
 
 ```math
-m=\lvert d\rvert ,\ j=1+\operatorname{sign}(d),\ h=\lceil(r-1)/m\rceil-\operatorname{sign}(d),\ z=\lceil t/m\rceil.
+m=\lvert d\rvert ,\ j=1+\mathrm{sign}(d),\ h=\lceil(r-1)/m\rceil-\mathrm{sign}(d),\ z=\lceil t/m\rceil.
 ```
 
 $`m=1`$ 时已经是所需的积分。若 $`m\gt 1`$，取整后的指数三元组为完整指数按权 $`1/m`$ 与辅助点 $`(1,\eta,\xi)`$ 按权 $`1-1/m`$ 的凸组合，其中 $`\eta=(mh-r+1+d)/(m-1),\ \xi=(mz-t)/(m-1)`$ 均属于 $`[0,1]`$。辅助矩形的角点是奇路径矩，对应 $`(1,0,0),(2,1,0),(1,1,1),(2,2,1)`$，都小于 $`C`$。取整后的偶路径矩大于 $`C`$，故 Hölder 外推给出严格增益。线性映射 $`(j,h,z)\mapsto(j+h,h+z,z)`$ 将完整指数变成 $`(r,s,t)`$，且每个辅助点的各类边数都不超过 $`(2,2,1)\le(r,s,t)`$。这使偶种子路径矩对两种目标奇偶性都足够。

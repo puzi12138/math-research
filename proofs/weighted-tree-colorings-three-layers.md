@@ -63,7 +63,7 @@ For $`k\ge3`$, $`\int x^{2-k}y^h R^k\ge C`$. To see the required bounds, let $`J
 \int H y R\ge\langle H,Q R\rangle=2C-\langle S_1^2S_2{\bf1},R\rangle\gt C .
 ```
 
-The final inner product is below $`C`$ since its two negative-mode multipliers have opposite signs. Hence $`\int xyR\lt CL^2`$, and $`\int xR\lt C`$ for the same spectral reason. For integers $`m\ge2`$, joining the other $`m-2`$ arms with $`(yR)^2`$ retained gives $`J_m\ge\langle yR,Q^{m-2}(yR)\rangle\ge CL^2`$. For $`0\le m\le1`$, $`J_m\ge C`$ by Cauchy–Schwarz, $`\int pR=1`$, and $`C\int p^2/y\le1`$. The last inequality follows directly from the quadratic-form order $`\operatorname{diag}(y)\succeq Q\succeq C\lvert p\rangle\langle p\rvert`$, the first step being the square form. Here the rank-one operator uses the weighted inner product. Fractional exponents follow from Jensen under $`Cw_ip_i^2`$.
+The final inner product is below $`C`$ since its two negative-mode multipliers have opposite signs. Hence $`\int xyR\lt CL^2`$, and $`\int xR\lt C`$ for the same spectral reason. For integers $`m\ge2`$, joining the other $`m-2`$ arms with $`(yR)^2`$ retained gives $`J_m\ge\langle yR,Q^{m-2}(yR)\rangle\ge CL^2`$. For $`0\le m\le1`$, $`J_m\ge C`$ by Cauchy–Schwarz, $`\int pR=1`$, and $`C\int p^2/y\le1`$. The last inequality follows directly from the quadratic-form order $`\mathrm{diag}(y)\succeq Q\succeq C\lvert p\rangle\langle p\rvert`$, the first step being the square form. Here the rank-one operator uses the weighted inner product. Fractional exponents follow from Jensen under $`Cw_ip_i^2`$.
 
 If $`h\le k-1`$, take $`m=h/(k-1)`$; Hölder gives $`\int x^{2-k}y^hR^k\ge J_m^{k-1}/(\int xR)^{k-2}\gt C`$. Otherwise put $`m=\lceil h/(k-1)\rceil`$ and $`b=((k-1)m-h)/(k-2)\in[0,1]`$. Use $`J_m^{k-1}/(\int xRy^b)^{k-2}`$, with $`\int xRy^b\lt CL^2`$ by log convexity. This proves the claimed bound. For each mode the low three terms are the order-two Taylor upper bound for $`(\sigma_2\sigma_3)^z`$ expanded about $`\theta`$, multiplied by $`\sigma_1^2(\sigma_1\sigma_2)^h`$. Indeed the three respective coefficients relative to this factor are $`1,-u_0,u_0^2`$ with $`u_0=(\theta-\sigma_2\sigma_3)/(1-\theta)`$. For $`z\lt 2`$ the truncated binomial expansion is exact. The Perron terms sum to $`C`$. This proves (1) at $`j=2`$.
 
@@ -80,7 +80,7 @@ At a second-layer vertex of outdegree $`k`$, row Jensen bounds its contribution 
 If $`d=0`$, use (1) at $`j=1,\ h=r-1,\ z=t`$. For $`d\ne0`$ put
 
 ```math
-m=\lvert d\rvert ,\ j=1+\operatorname{sign}(d),\ h=\lceil(r-1)/m\rceil-\operatorname{sign}(d),\ z=\lceil t/m\rceil.
+m=\lvert d\rvert ,\ j=1+\mathrm{sign}(d),\ h=\lceil(r-1)/m\rceil-\mathrm{sign}(d),\ z=\lceil t/m\rceil.
 ```
 
  At $`m=1`$ the seed equals the full integral. Otherwise the seed exponent triple is $`1/m`$ times the full triple plus $`1-1/m`$ times $`(1,\eta,\xi)`$ with $`\eta=(mh-r+1+d)/(m-1)`$, $`\xi=(mz-t)/(m-1)`$ in $`[0,1]`$. The four corner integrals are below $`C`$: they are the masses for the odd triples $`(1,0,0),(2,1,0),(1,1,1),(2,2,1)`$. Thus the auxiliary integral is below $`C`$, while the even seed is above $`C`$, and Hölder gives a strict gain. The linear map $`(j,h,z)\mapsto(j+h,h+z,z)`$ sends full exponents to $`(r,s,t)`$ and every auxiliary count is coordinatewise at most $`(2,2,1)\le(r,s,t)`$. The seed's even path moment is consequently at least the target for either parity.
@@ -174,7 +174,7 @@ Suppose $`h\ge2`$ and $`b\lt a`$. Put $`g=M_b,\ V=A^bf,\ \theta=c_0^{(a-b)/2},\ 
 
 ```math
 \theta\int U^h V^2+(1-\theta)I,\qquad
- I=\int (R/g)U^hV^2\ \ge\
+ I=\int (R/g)U^hV^2\ \ge
  \frac{(\int R V U^{h/2})^2}{\int gR}.
 ```
 

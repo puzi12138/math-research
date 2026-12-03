@@ -2,14 +2,14 @@
 
 **English** · [简体中文](weighted-tree-colorings-rooted-comparison.zh-CN.md) · [Overview](weighted-tree-colorings.md)
 
-Let $`T,U`$ be rooted trees on $`n`$ vertices, let $`P_n`$ be the path on $`n`$ vertices, and write $`\operatorname{ch}(v)`$ for the children of $`v`$. Give each of $`q\ge3`$ color labels a positive real weight $`w_i`$, allowing repeated values. The partition function $`Z_T`$ sums the products of the vertex weights over all proper colorings of $`T`$. The transfer matrix $`A_{ij}=w_j{\bf1}_{i\ne j}`$ sends a conditional weight vector from child to parent. A fixed-root-color weight omits the root's own weight.
+Let $`T,U`$ be rooted trees on $`n`$ vertices, let $`P_n`$ be the path on $`n`$ vertices, and write $`\mathrm{ch}(v)`$ for the children of $`v`$. Give each of $`q\ge3`$ color labels a positive real weight $`w_i`$, allowing repeated values. The partition function $`Z_T`$ sums the products of the vertex weights over all proper colorings of $`T`$. The transfer matrix $`A_{ij}=w_j{\bf1}_{i\ne j}`$ sends a conditional weight vector from child to parent. A fixed-root-color weight omits the root's own weight.
 
 **Theorem.** Suppose there are numbers $`m_{v,u}\ge0`$ for $`v\in T,u\in U`$, zero at different depths. Each row and column sums to one. For every edge from $`v`$ to its child $`c`$ in $`T`$, and every $`u`$ at the depth of $`v`$, assume
 
 **(1)**
 
 ```math
-\sum_{d\in\operatorname{ch}(u)}m_{c,d}=m_{v,u}.
+\sum_{d\in\mathrm{ch}(u)}m_{c,d}=m_{v,u}.
 ```
 
 For every fixed root color, the conditional weight in $`T`$ is at least the conditional weight in $`U`$. In particular $`Z_T\ge Z_U`$ for every positive palette. Thus any path-minimization theorem for $`U`$ applies to $`T`$ at the same weights. If $`q\ge3`$, the weights differ, and the comparison for $`U`$ is strict whenever $`U`$ is a nonpath, then the comparison for $`T`$ is strict whenever $`T`$ is a nonpath.
@@ -18,15 +18,15 @@ Conditions (1) form a linear feasibility problem with at most $`|T||U|`$ variabl
 
 ## Conditional comparison and equality
 
-Take any nonnegative square matrix $`A`$ with positive row sums. Let $`F_v`$ be the conditional weight of the descendants of $`v`$ in $`T`$, given its color and omitting its own weight. It is the constant vector one at a leaf and otherwise satisfies $`F_v=\prod_{c\in\operatorname{ch}(v)}AF_c`$, with coordinatewise products. For each vertex $`u\in U`$, put $`G_u=\prod_v F_v^{m_{v,u}}`$, omitting factors of exponent zero. Redistribute every child factor using (1). This gives
+Take any nonnegative square matrix $`A`$ with positive row sums. Let $`F_v`$ be the conditional weight of the descendants of $`v`$ in $`T`$, given its color and omitting its own weight. It is the constant vector one at a leaf and otherwise satisfies $`F_v=\prod_{c\in\mathrm{ch}(v)}AF_c`$, with coordinatewise products. For each vertex $`u\in U`$, put $`G_u=\prod_v F_v^{m_{v,u}}`$, omitting factors of exponent zero. Redistribute every child factor using (1). This gives
 
 **(2)**
 
 ```math
 \begin{aligned}
-G_u&=\prod_{d\in\operatorname{ch}(u)}
+G_u&=\prod_{d\in\mathrm{ch}(u)}
      \prod_{c\in T_{j+1}}(AF_c)^{m_{c,d}}\\[2pt]
-   &\ge\prod_{d\in\operatorname{ch}(u)} A G_d .
+   &\ge\prod_{d\in\mathrm{ch}(u)} A G_d .
 \end{aligned}
 ```
 
@@ -52,7 +52,7 @@ For proper colorings the fixed-root-color comparison holds for every such pair. 
 
 ```math
 \begin{aligned}
-\Delta_i&=M_l(i)^2\,\operatorname{Cov}_{\nu_i}(M_b,M_c)\ \ge0,\\[2pt]
+\Delta_i&=M_l(i)^2\,\mathrm{Cov}_{\nu_i}(M_b,M_c)\ \ge0,\\[2pt]
 \nu_i(j)&=(A^l)_{ij}/M_l(i).
 \end{aligned}
 ```

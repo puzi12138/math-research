@@ -2,14 +2,14 @@
 
 [English](weighted-tree-colorings-rooted-comparison.md) · **简体中文** · [课题导读](weighted-tree-colorings.zh-CN.md)
 
-设 $`T,U`$ 是两棵各有 $`n`$ 个顶点的根树，$`P_n`$ 是同阶路径，$`\operatorname{ch}(v)`$ 表示 $`v`$ 的孩子集合。给 $`q\ge3`$ 个颜色标签任意正实权 $`w_i`$，允许不同颜色的权值相同。$`Z_T`$ 是所有相邻异色的染色的顶点权积之和。转移矩阵 $`A_{ij}=w_j{\bf1}_{i\ne j}`$ 从孩子向父点传递条件染色权。给定根色时，先不计根自身的权重。
+设 $`T,U`$ 是两棵各有 $`n`$ 个顶点的根树，$`P_n`$ 是同阶路径，$`\mathrm{ch}(v)`$ 表示 $`v`$ 的孩子集合。给 $`q\ge3`$ 个颜色标签任意正实权 $`w_i`$，允许不同颜色的权值相同。$`Z_T`$ 是所有相邻异色的染色的顶点权积之和。转移矩阵 $`A_{ij}=w_j{\bf1}_{i\ne j}`$ 从孩子向父点传递条件染色权。给定根色时，先不计根自身的权重。
 
 **定理。** 对 $`v\in T,u\in U`$，设有非负数 $`m_{v,u}`$，两顶点深度不同时取零。每行、每列的和均为一。对 $`T`$ 中每条父子边 $`v\to c`$，以及 $`U`$ 中与 $`v`$ 同深度的每个 $`u`$，要求
 
 **(1)**
 
 ```math
-\sum_{d\in\operatorname{ch}(u)}m_{c,d}=m_{v,u}.
+\sum_{d\in\mathrm{ch}(u)}m_{c,d}=m_{v,u}.
 ```
 
 则对每种固定根色，$`T`$ 的条件染色权都至少等于 $`U`$ 的条件染色权，因而 $`Z_T\ge Z_U`$。在同一组色权下，$`U`$ 的路径比较可直接推及 $`T`$。若 $`q\ge3`$、色权不全相等，并且已知 $`U`$ 为非路径时比较严格，则 $`T`$ 为非路径时也严格。
@@ -18,15 +18,15 @@
 
 ## 固定根色的比较及等号
 
-先令 $`A`$ 为任意行和均为正的非负方阵。令 $`F_v`$ 为给定 $`v`$ 的颜色后，其后代的贡献，不计 $`v`$ 的权重。叶上 $`F_v={\bf1}`$，其余顶点满足 $`F_v=\prod_{c\in\operatorname{ch}(v)}AF_c`$，乘积逐坐标计算。对 $`u\in U`$ 置 $`G_u=\prod_v F_v^{m_{v,u}}`$，省略零指数。用 (1) 按 $`u`$ 的各个孩子分配每一子因子的指数，得到
+先令 $`A`$ 为任意行和均为正的非负方阵。令 $`F_v`$ 为给定 $`v`$ 的颜色后，其后代的贡献，不计 $`v`$ 的权重。叶上 $`F_v={\bf1}`$，其余顶点满足 $`F_v=\prod_{c\in\mathrm{ch}(v)}AF_c`$，乘积逐坐标计算。对 $`u\in U`$ 置 $`G_u=\prod_v F_v^{m_{v,u}}`$，省略零指数。用 (1) 按 $`u`$ 的各个孩子分配每一子因子的指数，得到
 
 **(2)**
 
 ```math
 \begin{aligned}
-G_u&=\prod_{d\in\operatorname{ch}(u)}
+G_u&=\prod_{d\in\mathrm{ch}(u)}
      \prod_{c\in T_{j+1}}(AF_c)^{m_{c,d}}\\[2pt]
-   &\ge\prod_{d\in\operatorname{ch}(u)} A G_d .
+   &\ge\prod_{d\in\mathrm{ch}(u)} A G_d .
 \end{aligned}
 ```
 
@@ -52,7 +52,7 @@ G_u&=\prod_{d\in\operatorname{ch}(u)}
 
 ```math
 \begin{aligned}
-\Delta_i&=M_l(i)^2\,\operatorname{Cov}_{\nu_i}(M_b,M_c)\ \ge0,\\[2pt]
+\Delta_i&=M_l(i)^2\,\mathrm{Cov}_{\nu_i}(M_b,M_c)\ \ge0,\\[2pt]
 \nu_i(j)&=(A^l)_{ij}/M_l(i).
 \end{aligned}
 ```
