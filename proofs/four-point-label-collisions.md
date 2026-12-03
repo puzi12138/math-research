@@ -41,10 +41,11 @@ For $`L\ge5`$, retain the full zero column $`19j`$, $`0\le j\le L`$. In each of 
 **All finite abelian labelings of these supports are rigid.** Set $`x=\phi(1)`$. The retained sites give the integer additions
 
 ```math
-\begin{aligned}
-2&=1+1,&3&=1+2,&5&=2+3,&7&=2+5,\\
-12&=5+7,&13&=1+12,&16&=3+13,&19&=3+16.
-\end{aligned}
+2=1+1,\quad 3=1+2,\quad 5=2+3,\quad 7=2+5.
+```
+
+```math
+12=5+7,\quad 13=1+12,\quad 16=3+13,\quad 19=3+16.
 ```
 
 Thus $`\phi(r)=rx`$, $`\phi(19)=19x`$, and $`\phi(19j+r)=(19j+r)x`$ at every retained point, using the full zero column. Let $`q`$ be the order of $`x`$ and $`t`$ the order of $`19x`$. If $`t\ge4`$, translation by $`19x`$ gives at least four starting points in the zero column. If $`t=2`$ or $`3`$ and $`x`$ generates the same subgroup as $`19x`$, the zero column already fills the image and this image has a nonzero period. Otherwise the digit-one column lies in another coset. The retained sites $`1,20`$ give at least one additional start when $`t=3`$, and a full two-cycle when $`t=2`$. Finally $`t=1`$ and $`x\ne0`$ imply $`q=19`$, where every nonzero shift in the generated group gives four intersections by the table. Any quotient label is again an additive label of the same support. Consequently **no nonconstant finite abelian labeling with aperiodic image can certify this family with overlap bound three**, even after passing to a quotient.
