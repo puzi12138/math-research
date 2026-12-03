@@ -131,9 +131,9 @@ Keep $`t=1`$ and the exact product assumption. For each $`j\ge1`$,
 
 ```math
 \begin{aligned}
-ju\lt 2v\ &\Longrightarrow\
+ju\lt 2v\ &\Longrightarrow
  b_{ju-v}=b_{ju-w}=0,\qquad b_{ju}=\sum_{i=0}^j(-s)^i\gt 0,
-\\ ju\lt \min(2v,w)\ &\Longrightarrow\
+\\ ju\lt \min(2v,w)\ &\Longrightarrow
  b_{v+ju-w}=0,\qquad b_{v+ju}=\sum_{i=1}^j i(-1)^{i-1}s^i\gt 0 .
 \end{aligned}
 ```
