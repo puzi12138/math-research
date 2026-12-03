@@ -1,6 +1,6 @@
 # M027　与独立链不交并时的秩间距交叉乘积
 
-[English](independent-chain-cross-products.md) · [课题目录](../README.zh-CN.md#m027)
+[English](independent-chain-cross-products.md) · [三标记均在宽二底偏序的证明](width-two-base-chain-insertion.zh-CN.md) · [课题目录](../README.zh-CN.md#m027)
 
 设 $`P=Q\sqcup C_m`$，其中 $`Q`$ 是有限偏序，$`C_m=(c_1<\cdots<c_m)`$ 是一条链，两部分之间没有比较关系。允许 $`m=0`$。固定三个互异元素 $`x,y,z`$。用 $`F_P(a,b)`$ 表示线性扩张 $`\sigma`$ 中满足 $`\sigma(y)-\sigma(x)=a`$、$`\sigma(z)-\sigma(y)=b`$ 的扩张数。
 

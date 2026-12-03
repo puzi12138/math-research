@@ -1,6 +1,6 @@
 # M027 Cross-products of rank-gap counts after adjoining an independent chain
 
-[简体中文](independent-chain-cross-products.zh-CN.md) · [Catalog](../README.md#m027)
+[简体中文](independent-chain-cross-products.zh-CN.md) · [Three marks in a width-two base](width-two-base-chain-insertion.md) · [Catalog](../README.md#m027)
 
 Let $`Q`$ be a finite poset, let $`C_m=(c_1<\cdots<c_m)`$ be a chain, and form the disjoint union $`P=Q\sqcup C_m`$. Thus every element of the chain is incomparable with every element of $`Q`$. Fix three distinct marks $`x,y,z`$. For positive integers $`a,b`$, let $`F(a,b)`$ count the linear extensions $`L`$ of $`P`$ with $`L(y)-L(x)=a`$ and $`L(z)-L(y)=b`$.
 

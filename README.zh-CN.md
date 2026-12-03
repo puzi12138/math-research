@@ -99,7 +99,7 @@
 
 $`F(a+1,b)\,F(a,b+1) \ge F(a,b)\,F(a+1,b+1)`$
 
-对任意有限偏序与一条独立链的不交并，若至少两个标记在链上，所有正间距矩形均满足交叉乘积不等式。若三标记都在另一分量，且指定三者次序后，中间标记在该分量的名次或两端标记的名次差固定，同一结论也成立。一般宽三问题仍开放。[独立链定理与证明](proofs/independent-chain-cross-products.zh-CN.md) · [Chan、Pak 与 Panova 的宽二定理](https://arxiv.org/abs/2104.09009) · [English](README.md#m027)
+向宽度至多二的偏序并入任意长的独立链，若三个标记均在原偏序，则所有正间距矩形均满足交叉乘积不等式。若至少两个标记在新链上，则原偏序可取任意宽度。一般宽三问题仍开放。[三标记均在宽二底偏序的证明](proofs/width-two-base-chain-insertion.zh-CN.md) · [链上标记与固定秩情形](proofs/independent-chain-cross-products.zh-CN.md) · [Chan、Pak 与 Panova 的宽二定理](https://arxiv.org/abs/2104.09009) · [English](README.md#m027)
 
 </details>
 

@@ -99,7 +99,7 @@ Let $`P`$ be a finite poset of width at most three and fix three distinct elemen
 
 $`F(a+1,b)\,F(a,b+1) \ge F(a,b)\,F(a+1,b+1)`$
 
-For the disjoint union of a finite poset and a chain, every positive gap rectangle satisfies the inequality when at least two marks lie on the chain. When all three lie in the other component, the same holds if fixing their order fixes the middle rank or the distance between the outer marks there. The general width-three question remains open. [Independent-chain theorem and proof](proofs/independent-chain-cross-products.md) · [Width-two theorem of Chan, Pak and Panova](https://arxiv.org/abs/2104.09009) · [简体中文](README.zh-CN.md#m027)
+Adjoining a chain of any length to a poset of width at most two preserves the inequality on every positive gap rectangle when all three marks lie in the original poset. The same conclusion holds when at least two marks lie on the chain, for a base poset of any width. The general width-three question remains open. [Three marks in the width-two base](proofs/width-two-base-chain-insertion.md) · [Marks on the chain and fixed-rank cases](proofs/independent-chain-cross-products.md) · [Width-two theorem of Chan, Pak and Panova](https://arxiv.org/abs/2104.09009) · [简体中文](README.zh-CN.md#m027)
 
 </details>
 
