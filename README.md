@@ -45,6 +45,8 @@ For a uniform sum with a four-point summand of span $`w`$, both summands are uni
 <details>
 <summary><strong>M005 Weighted tree colorings</strong> · Partially proved</summary>
 
+For even-order trees, the path comparison is strict at unequal weights if exactly one segment between successive branching vertices has odd length and it contains a central edge of a longest path. [Reflection at an odd connector and the depth criterion](proofs/weighted-tree-colorings-odd-connector-reflection.md)
+
 Two finite tests cover every $`q\ge3`$ and all positive color weights. They ask whether the path minimizes the total weight of proper colorings and whether every nonpath has strictly greater weight at unequal weights. If either assertion fails, some tree on at most $`10^{270}`$ vertices witnesses the failure at the original weights with all multiplicities. Allowing a different palette gives a witness within this order bound using $`3\le q<10^{292}`$ colors, counting colors of equal weight separately. Neither test has been run.
 
 [Overview](proofs/weighted-tree-colorings.md) · [Decision for all color counts](proofs/weighted-tree-colorings-unrestricted-decision.md) · [Order at the original weights](proofs/weighted-tree-colorings-same-palette-order.md) · [Distinct weight values](proofs/weighted-tree-colorings-weight-classes.md) · [Odd-path replication and small trees](proofs/weighted-tree-colorings-odd-path-replication.md)
