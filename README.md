@@ -330,12 +330,10 @@ Two expressions improve the five- and six-digit entries in a table of approximat
 <details>
 <summary><strong>M017 Counting longest snakes on square grids</strong> · In progress</summary>
 
-Every longest induced path meets all four sides. On an even square its only possible nonidentity symmetry is a diagonal reflection, which requires an odd number of cells. The maximum and shape counts at arbitrary side length remain open.
+How many cells of a square grid can induce a single path? Two-sided bounds valid from side length 11 show that the shortfall from two thirds of the board area grows linearly with side length. Longest snakes admit no horizontal or vertical reflection on any even square or any odd square of side at least 29. The exact maximum and shape counts at arbitrary side length remain open.
 
-The verified counts for side lengths 11 and 12 are respectively 297 and 144 shapes, including 6 and 0 symmetric shapes. The strip results classify all longest three-row placements and give rational counting series for every fixed height and deficit.
+[Length bounds and integer certificate](proofs/grid-snakes-boundary.md) · [Local structure and counting bounds](proofs/grid-snakes-local-structure.md) · [An exponential family at a prescribed length](proofs/grid-snakes-diagonal-family.md)
 
-For deficits bounded by a constant times the side length, there are at most exp(O(n log n)) placements. For each fixed window size of at least three, all but O(n) windows have one of six diagonal patterns.
-
-[Local structure and counting bounds](proofs/grid-snakes-local-structure.md) · [Square and strip theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
+Longest three-row snakes are completely classified. Each fixed height and deficit gives rational generating functions for placements, shapes and symmetric shapes. On squares of side 11 and 12, the exact shape counts are 297 and 144, including 6 and 0 symmetric shapes, respectively. [Strip and square theorems](proofs/grid-snakes-strip-counts.md) · [Exact counts for 11 and 12](proofs/grid-snakes.md)
 
 </details>

@@ -330,12 +330,10 @@ Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https:
 <details>
 <summary><strong>M017 棋盘最长蛇形</strong> · 在研 · In progress</summary>
 
-每条最长蛇都触及四边。偶数阶方盘的最长蛇若有非平凡对称，只可能关于一条对角线反射对称，而且格数为奇数。任意边长的最大格数及形状计数仍开放。
+一组格子的全部共边恰好组成一条路径时，最多能选多少格？对每个边长至少为 11 的方盘，最大格数比棋盘面积的三分之二少的量与边长同阶。偶数阶及至少 29 的奇数阶方盘，最长蛇均无水平或竖直反射对称。一般边长的精确最大值和形状数仍开放。
 
-11 阶、12 阶分别有 297、144 种最长形状，其中分别有 6、0 种带对称。条带结果分类了三行棋盘的全部最长放置，并对任意固定高度和亏损给出有理计数生成函数。
+[长度双侧界与整数证书](proofs/grid-snakes-boundary.zh-CN.md) · [近最长方盘蛇的局部结构与计数上界](proofs/grid-snakes-local-structure.zh-CN.md) · [指定长度的指数构造族](proofs/grid-snakes-diagonal-family.zh-CN.md)
 
-对亏损至多为边长常数倍的蛇，带位置计数至多为 exp(O(n log n))。任取固定边长至少为三的窗口，除 O(n) 个外均呈六种对角阶梯图案之一。
-
-[方盘局部结构与计数上界](proofs/grid-snakes-local-structure.zh-CN.md) · [方盘与条带定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶精确计数](proofs/grid-snakes.zh-CN.md)
+三行条带已完全分类，每个固定高度和亏损的放置数、形状数及对称形状数均有有理生成函数。11、12 阶方盘的最长形状分别有 297、144 种，其中分别有 6、0 种带对称。[条带与方盘定理](proofs/grid-snakes-strip-counts.zh-CN.md) · [11、12 阶的精确计数](proofs/grid-snakes.zh-CN.md)
 
 </details>
