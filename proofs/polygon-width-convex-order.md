@@ -124,7 +124,7 @@ $$
 \frac{b(K)}{d(K)}\le 0.97760980<0.97761.
 $$
 
-The journal article reports a further certification to within $10^{-7}$ of its candidate value $\sqrt{10+2\sqrt7}/4$. [*The Small Octagons of Maximal Width*, Discrete & Computational Geometry 49 (2013), 589–600](https://link.springer.com/article/10.1007/s00454-013-9489-x) · [Authors' manuscript, §3.2](https://www.academia.edu/27925774/The_Small_Octagons_of_Maximal_Width)
+The journal article reports a further certification to within $10^{-7}$ of its candidate value $\sqrt{10+2\sqrt7}/4$. [*The Small Octagons of Maximal Width*, Discrete & Computational Geometry 49 (2013), 589–600](https://link.springer.com/article/10.1007/s00454-013-9489-x) · [Authors' manuscript, §3.2](https://www.academia.edu/27925774/The_Small_Octagons_of_Maximal_Width) · [Journal PDF, p. 598](https://link.springer.com/content/pdf/10.1007/s00454-013-9489-x.pdf#page=10)
 
 Use two octagons $A$ and $B$ with the following vertices in counterclockwise order. Write $L(Q)$ for the perimeter of an octagon $Q$.
 

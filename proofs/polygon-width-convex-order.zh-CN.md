@@ -124,7 +124,7 @@ $$
 \frac{b(K)}{d(K)}\le 0.97760980<0.97761.
 $$
 
-期刊论文还报告了对候选值 $\sqrt{10+2\sqrt7}/4$ 精确到 $10^{-7}$ 的进一步认证。 [《The Small Octagons of Maximal Width》，Discrete & Computational Geometry 49 (2013), 589–600](https://link.springer.com/article/10.1007/s00454-013-9489-x) · [作者稿第 3.2 节](https://www.academia.edu/27925774/The_Small_Octagons_of_Maximal_Width)
+期刊论文还报告了对候选值 $\sqrt{10+2\sqrt7}/4$ 精确到 $10^{-7}$ 的进一步认证。 [《The Small Octagons of Maximal Width》，Discrete & Computational Geometry 49 (2013), 589–600](https://link.springer.com/article/10.1007/s00454-013-9489-x) · [作者稿第 3.2 节](https://www.academia.edu/27925774/The_Small_Octagons_of_Maximal_Width) · [期刊全文，第 598 页](https://link.springer.com/content/pdf/10.1007/s00454-013-9489-x.pdf#page=10)
 
 取八边形 $A$ 和 $B$，顶点按逆时针顺序列在下表。记 $L(Q)$ 为八边形 $Q$ 的周长。
 
