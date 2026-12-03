@@ -4,6 +4,12 @@
 
 Give each of $`q\ge3`$ colors a positive weight $`w_i`$. A proper coloring assigns different colors to adjacent vertices. Its weight is the product of the weights of the assigned colors, one factor per vertex. Write $`Z_T`$ for the sum of these products over all proper colorings of a tree $`T`$. The question asks whether $`Z_T\ge Z_{P_n}`$ for every tree on $`n`$ vertices. For positive integer weights, this counts homomorphisms to the complete multipartite graph with part sizes $`w_1,\ldots,w_q`$. The inequality for all positive real weights follows from the integer case by homogeneity and continuity. The general question remains open in these results. [Galvin et al., Problem 6.4](https://arxiv.org/html/2512.23828v1#S6)
 
+## Trees of diameter at most four and even-order trees of diameter five
+
+Every tree in these two families satisfies the path comparison for every positive palette. When the weights are unequal, each nonpath has strictly greater coloring weight than the path on the same number of vertices. The proof for diameter at most four groups leaves according to their neighbor at the center. For diameter five, the proof uses the two layers on either side of the central edge. The comparison for all odd-order trees of diameter five remains open. [Diameter theorem and proof](weighted-tree-colorings-diameter.md)
+
+Two results extend this comparison to trees of unbounded diameter. An even-order tree satisfies it if there is a vertex from which the sizes of the successive nonempty distance layers, starting at distance one, never decrease. In addition, take any tree already known to satisfy the comparison for every positive palette. Replace each vertex by a copy of the same path, choose the same marked vertex in each copy, and join the marks along the original edges. The resulting tree also satisfies the comparison, and the operation may be repeated with a different marked path at each step. [Distance layers](weighted-tree-colorings-layer-widths.md) · [Marked path substitution](weighted-tree-colorings-marked-paths.md)
+
 ## Finite tests for any number of colors
 
 Fix every color and its positive weight. If some tree satisfies $`Z_T<Z_{P_n}`$, a tree with $`n\le10^{270}`$ does so at these weights, including every original multiplicity. The same order bound holds for a nonpath with $`Z_T\le Z_{P_n}`$ at unequal weights, if one exists. [Order bound at the original weights](weighted-tree-colorings-same-palette-order.md)
