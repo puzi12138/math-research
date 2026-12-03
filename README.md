@@ -30,6 +30,8 @@ If two independent finitely supported integer variables sum to a uniform law on 
 
 For normalized weights $`s,t`$ at inner exponents $`pd,qd`$ with $`p,q`$ coprime, $`d\ge1`$, $`0\lt s\le1`$ and $`0\lt t\lt1`$, every uniform sum satisfies $`w\lt K(p,q)d`$, where $`w`$ is the fourth exponent and $`K(p,q)`$ is computable. For $`(p,q)=(2,3)`$, the cutoff $`128`$ suffices under the additional condition $`s+t\le1`$. [Proof of the fixed-ratio bound](proofs/four-point-inner-ratio.md)
 
+When $`t=1`$, every fixed ratio has a computable distant-endpoint fairness bound through degree five, and through degree seven if $`q\gt 3\lfloor p/2\rfloor`$. For $`0\lt s\lt 1`$, varying ratios with $`w=iv+ju`$, $`i,j\ge1`$ and $`ju\lt v`$ require $`(1-s)j\lt 8i`$ and $`tj\lt 192i`$. An open region of inner weights has positive coefficient error for all four-point supports. [Theorems, error bounds and exact certificates](proofs/four-point-weight-and-span.md)
+
 Repeating a block at a spacing greater than its span preserves exactly its nonuniform four-point factors. A block with at most thirteen occupied sites therefore excludes all such factors. Any counterexample needs at least fourteen output sites, and if the four-point exponents have greatest common divisor one, the output must meet every residue class modulo each of 2 through 6. For a sumset $`A+D`$ satisfying $`(A+A-A)\cap(D-D-D)=\{0\}`$ with $`0\in A\cap D`$, every ordered normalized nonnegative factorization splits into factorizations on the two coordinates.
 
 [Single-block reduction](proofs/four-point-exact-repetition.md) · [Coordinate factorizations](proofs/four-point-coordinate-factorizations.md) · [Output size and residue classes](proofs/four-point-output-residues.md)

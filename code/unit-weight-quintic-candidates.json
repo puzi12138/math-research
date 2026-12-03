@@ -1,0 +1,591 @@
+{
+  "coefficient_order": "descending, including leading and constant terms",
+  "house_numerator": 4,
+  "house_denominator": 3,
+  "physical_interval": [
+    "81/256",
+    "1/2"
+  ],
+  "tests": [
+    "sign change",
+    "positive leading",
+    "positive constant",
+    "positive Delta1",
+    "positive Delta2",
+    "positive Delta3",
+    "positive Delta4"
+  ],
+  "quartic_counts": {
+    "-1": [
+      125,
+      86,
+      82,
+      56,
+      7,
+      0
+    ],
+    "1": [
+      117,
+      57,
+      24,
+      4,
+      0,
+      0
+    ]
+  },
+  "quintic_counts": {
+    "-1": [
+      55472,
+      28201,
+      15905,
+      13250,
+      10551,
+      337,
+      18
+    ],
+    "1": [
+      54763,
+      31366,
+      7740,
+      5372,
+      1751,
+      1,
+      1
+    ]
+  },
+  "candidate_count": 19,
+  "candidates": [
+    {
+      "coefficients_descending": [
+        1,
+        -2,
+        3,
+        -3,
+        3,
+        -1
+      ],
+      "left_scaled_value": -300128101999,
+      "half_scaled_value": 1,
+      "cayley_coefficients_descending": [
+        6799,
+        6029,
+        11638,
+        5818,
+        1835,
+        649
+      ],
+      "hurwitz_pivots": [
+        6799,
+        649,
+        6029,
+        30608920,
+        137985843304,
+        51359346033664
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        -1,
+        0,
+        -1,
+        3,
+        -1
+      ],
+      "left_scaled_value": -173443065199,
+      "half_scaled_value": 7,
+      "cayley_coefficients_descending": [
+        3439,
+        2861,
+        15286,
+        9082,
+        1547,
+        553
+      ],
+      "hurwitz_pivots": [
+        3439,
+        553,
+        2861,
+        12500248,
+        106305516136,
+        63588502340608
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        -1,
+        1,
+        -1,
+        3,
+        -1
+      ],
+      "left_scaled_value": -138614547823,
+      "half_scaled_value": 11,
+      "cayley_coefficients_descending": [
+        4015,
+        3437,
+        14134,
+        7930,
+        2123,
+        1129
+      ],
+      "hurwitz_pivots": [
+        4015,
+        1129,
+        3437,
+        16739608,
+        123245855848,
+        7060437861376
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        -1,
+        2,
+        -2,
+        3,
+        -1
+      ],
+      "left_scaled_value": -213861344623,
+      "half_scaled_value": 7,
+      "cayley_coefficients_descending": [
+        5023,
+        3581,
+        12118,
+        7642,
+        3131,
+        1273
+      ],
+      "hurwitz_pivots": [
+        5023,
+        1273,
+        3581,
+        5008792,
+        21024532072,
+        19367674627072
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        -1,
+        3,
+        -2,
+        3,
+        -1
+      ],
+      "left_scaled_value": -179032827247,
+      "half_scaled_value": 11,
+      "cayley_coefficients_descending": [
+        5599,
+        4157,
+        10966,
+        6490,
+        3707,
+        1849
+      ],
+      "hurwitz_pivots": [
+        5599,
+        1849,
+        4157,
+        9248152,
+        38996695144,
+        9401468044288
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        -2,
+        1,
+        2,
+        -1
+      ],
+      "left_scaled_value": -359821861999,
+      "half_scaled_value": 1,
+      "cayley_coefficients_descending": [
+        331,
+        1241,
+        17134,
+        10546,
+        2807,
+        709
+      ],
+      "hurwitz_pivots": [
+        331,
+        709,
+        1241,
+        17772568,
+        183397731400,
+        299658596353024
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        -1,
+        1,
+        2,
+        -1
+      ],
+      "left_scaled_value": -324993344623,
+      "half_scaled_value": 5,
+      "cayley_coefficients_descending": [
+        907,
+        1817,
+        15982,
+        9394,
+        3383,
+        1285
+      ],
+      "hurwitz_pivots": [
+        907,
+        1285,
+        1817,
+        20518936,
+        183703651912,
+        205880548688896
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        0,
+        -1,
+        -2,
+        1
+      ],
+      "left_scaled_value": 297138396049,
+      "half_scaled_value": -7,
+      "cayley_coefficients_descending": [
+        565,
+        7847,
+        5650,
+        12238,
+        6281,
+        187
+      ],
+      "hurwitz_pivots": [
+        565,
+        187,
+        7847,
+        37421080,
+        72033107896,
+        418098964366336
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        -1
+      ],
+      "left_scaled_value": -400240141423,
+      "half_scaled_value": 1,
+      "cayley_coefficients_descending": [
+        1915,
+        1961,
+        13966,
+        9106,
+        4391,
+        1429
+      ],
+      "hurwitz_pivots": [
+        1915,
+        1429,
+        1961,
+        9949336,
+        79079316040,
+        164749256836096
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        -1
+      ],
+      "left_scaled_value": -290164827247,
+      "half_scaled_value": 9,
+      "cayley_coefficients_descending": [
+        1483,
+        2393,
+        14830,
+        8242,
+        3959,
+        1861
+      ],
+      "hurwitz_pivots": [
+        1483,
+        1861,
+        2393,
+        23265304,
+        175685976136,
+        71980049007616
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        -1
+      ],
+      "left_scaled_value": -365411624047,
+      "half_scaled_value": 5,
+      "cayley_coefficients_descending": [
+        2491,
+        2537,
+        12814,
+        7954,
+        4967,
+        2005
+      ],
+      "hurwitz_pivots": [
+        2491,
+        2005,
+        2537,
+        12695704,
+        81683117128,
+        117533067068416
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        -1
+      ],
+      "left_scaled_value": -330583106671,
+      "half_scaled_value": 9,
+      "cayley_coefficients_descending": [
+        3067,
+        3113,
+        11662,
+        6802,
+        5543,
+        2581
+      ],
+      "hurwitz_pivots": [
+        3067,
+        2581,
+        3113,
+        15442072,
+        75963321928,
+        30194425283584
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        -1
+      ],
+      "left_scaled_value": -169069552495,
+      "half_scaled_value": 19,
+      "cayley_coefficients_descending": [
+        283,
+        521,
+        14158,
+        8914,
+        5831,
+        3061
+      ],
+      "hurwitz_pivots": [
+        283,
+        3061,
+        521,
+        4853656,
+        42134040136,
+        37218854290432
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        -1
+      ],
+      "left_scaled_value": -482133386095,
+      "half_scaled_value": 7,
+      "cayley_coefficients_descending": [
+        535,
+        2069,
+        12358,
+        7114,
+        7379,
+        3313
+      ],
+      "hurwitz_pivots": [
+        535,
+        3313,
+        2069,
+        21762712,
+        126899407144,
+        69299336823808
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        -1
+      ],
+      "left_scaled_value": -134241035119,
+      "half_scaled_value": 23,
+      "cayley_coefficients_descending": [
+        859,
+        1097,
+        13006,
+        7762,
+        6407,
+        3637
+      ],
+      "hurwitz_pivots": [
+        859,
+        3637,
+        1097,
+        7600024,
+        54708373576,
+        3211702223872
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        -1
+      ],
+      "left_scaled_value": -557380182895,
+      "half_scaled_value": 3,
+      "cayley_coefficients_descending": [
+        1543,
+        2213,
+        10342,
+        6826,
+        8387,
+        3457
+      ],
+      "hurwitz_pivots": [
+        1543,
+        3457,
+        2213,
+        12354328,
+        55060885288,
+        90651052770304
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        1,
+        3,
+        1,
+        2,
+        -1
+      ],
+      "left_scaled_value": -174659314543,
+      "half_scaled_value": 23,
+      "cayley_coefficients_descending": [
+        2443,
+        1817,
+        9838,
+        6322,
+        7991,
+        4357
+      ],
+      "hurwitz_pivots": [
+        2443,
+        4357,
+        1817,
+        2431000,
+        8327005768,
+        3589680169984
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        -1
+      ],
+      "left_scaled_value": -436284908143,
+      "half_scaled_value": 13,
+      "cayley_coefficients_descending": [
+        343,
+        341,
+        9670,
+        7498,
+        10259,
+        4657
+      ],
+      "hurwitz_pivots": [
+        343,
+        4657,
+        341,
+        725656,
+        4792738600,
+        19526613910528
+      ]
+    },
+    {
+      "coefficients_descending": [
+        1,
+        2,
+        3,
+        2,
+        1,
+        -1
+      ],
+      "left_scaled_value": -401456390767,
+      "half_scaled_value": 17,
+      "cayley_coefficients_descending": [
+        919,
+        917,
+        8518,
+        6346,
+        10835,
+        5233
+      ],
+      "hurwitz_pivots": [
+        919,
+        5233,
+        917,
+        1979032,
+        7857874216,
+        21579637900288
+      ]
+    }
+  ]
+}
