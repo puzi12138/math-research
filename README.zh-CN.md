@@ -90,26 +90,6 @@
 
 </details>
 
-<a name="m024"></a>
-
-<details>
-<summary><strong>M024 可逆随机游走的首次命中时间</strong> · 待解 · Open</summary>
-
-在有限连通简单图上，连续时间随机游走从顶点 $`u`$ 跳到邻点 $`v`$ 的速率为 $`q_{uv}=c_{uv}/m_u`$，其中 $`c_{uv}=c_{vu}>0`$ 是边电导，$`m_u>0`$ 是顶点质量。在哪些图上，任取这些权重和有序顶点对 $`(x,y)`$（$`x\ne y`$），从 $`x`$ 出发首次命中 $`y`$ 的时间分布都无限可分？
-
-[Fill 关于生灭链的论文](https://arxiv.org/abs/0707.4042) · [Miclo 关于吸收时间的论文](https://numdam.org/articles/10.1051/ps:2008037/)
-
-</details>
-
-<a name="m026"></a>
-
-<details>
-<summary><strong>M026 单环图上的目标移石</strong> · 在研 · In progress</summary>
-
-在恰有一个环的有限连通简单图上，每步从一个顶点取走两颗石子，向一个邻点放回一颗。给定各顶点的非负整数需求，怎样利用环和挂在环上的树，算出保证每一种初始摆法都能同时满足全部需求的最小石子总数？若有无法满足需求的摆法，其中哪些摆法的石子总数最多？
-
-</details>
-
 <a name="m027"></a>
 
 <details>
@@ -125,12 +105,36 @@ Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https:
 
 ### 已有定理与反例
 
+<a name="m024"></a>
+
+<details>
+<summary><strong>M024 可逆随机游走的首次命中时间</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/reversible-walk-hitting-times/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+给有限连通简单图的边赋正电导、顶点赋正质量。对任意这样的赋权和任意一对不同的起止点，首次命中时间的分布均无限可分，当且仅当图中每个简单环至多有四条边。条件失效时，取单位顶点质量和正有理电导即可构造反例。
+
+[完整分类与证明](https://github.com/puzi12138/reversible-walk-hitting-times/blob/main/README.zh-CN.md) · [Fill 关于生灭链的论文](https://arxiv.org/abs/0707.4042) · [Miclo 关于吸收时间的论文](https://numdam.org/articles/10.1051/ps:2008037/)
+
+</details>
+
+<a name="m025"></a>
+
 <details>
 <summary><strong><a href="https://github.com/puzi12138/enclosing-triangle-stability/blob/main/README.zh-CN.md">M025 用旋转三角形恢复凸体的稳定性</a></strong> · 已证明 · Proved</summary>
 
 固定等腰三角形，在每个转角量取它平移后包住凸体所需的最小尺度。若法向角与 π 的比为部分商有界的无理数，单位圆盘内两凸体在一致数据误差 $`\varepsilon`$ 下，最佳平移对齐后的最坏 Hausdorff 距离为 $`\varepsilon^{2/3}`$ 阶。对任意无理角，相邻的连分数收敛分母给出逐尺度双边界。
 
 [定理与证明](https://github.com/puzi12138/enclosing-triangle-stability/blob/6df0341cb26892dbf2d28ffea9be1b5073193ae1/README.zh-CN.md)
+
+</details>
+
+<a name="m026"></a>
+
+<details>
+<summary><strong>M026 单环图上的目标移石</strong> · 已证明 · Proved · <a href="https://github.com/puzi12138/unicyclic-target-pebbling/blob/main/README.zh-CN.md">成果仓</a></summary>
+
+对任意有限连通简单单环图和指定的非负整数需求，结构公式给出从每种初始摆法都能满足需求的最小石子总数。把各棵挂树的供需化为环上的整数余额，还能刻画石子总数最大的全部失败摆法。需求全为零时阈值为零，每种摆法都成功。
+
+[公式与极值摆法的证明](https://github.com/puzi12138/unicyclic-target-pebbling/blob/main/README.zh-CN.md)
 
 </details>
 
@@ -185,7 +189,7 @@ Chan、Pak 与 Panova 已证明宽度为二的情形。[论文定理 1.4](https:
 
 固定周长和边数后，存在使均匀随机方向宽度的每一种凸损失期望都最小的凸多边形，当且仅当边数有大于 1 的奇因子。共同最优形恰为 Reinhardt 多边形。
 
-[完整分类与证明](https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md)
+[完整分类与证明](https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md) · [宽度分布的凸序上下界](proofs/polygon-width-convex-order.zh-CN.md)
 
 </details>
 

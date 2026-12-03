@@ -90,26 +90,6 @@ The enclosing chord-quadrilateral area ratio has a strict local maximum of $`4/3
 
 </details>
 
-<a name="m024"></a>
-
-<details>
-<summary><strong>M024 Infinite divisibility of hitting times for reversible random walks</strong> · Open</summary>
-
-On a finite connected simple graph, a continuous-time walk jumps from a vertex $`u`$ to a neighbor $`v`$ at rate $`q_{uv}=c_{uv}/m_u`$, where $`c_{uv}=c_{vu}>0`$ is the edge conductance and $`m_u>0`$ is the vertex mass. For which graphs does the first hitting time from $`x`$ to $`y`$ have an infinitely divisible law for every choice of these weights and every ordered pair of distinct vertices?
-
-[Fill on birth-and-death chains](https://arxiv.org/abs/0707.4042) · [Miclo on absorption times](https://numdam.org/articles/10.1051/ps:2008037/)
-
-</details>
-
-<a name="m026"></a>
-
-<details>
-<summary><strong>M026 Target pebbling on unicyclic graphs</strong> · In progress</summary>
-
-On a finite connected simple graph with exactly one cycle, a move removes two pebbles from one vertex and places one on a neighbor. For arbitrary nonnegative integer demands at the vertices, find a formula in terms of the cycle and its attached trees for the least total number of pebbles that allows every initial placement to meet all demands simultaneously. If some placements are unsolvable, which ones have the most pebbles?
-
-</details>
-
 <a name="m027"></a>
 
 <details>
@@ -125,12 +105,36 @@ Chan, Pak and Panova proved the inequality for width two. [Theorem 1.4](https://
 
 ### Theorems and counterexamples
 
+<a name="m024"></a>
+
+<details>
+<summary><strong>M024 Infinite divisibility of hitting times for reversible random walks</strong> · Proved · <a href="https://github.com/puzi12138/reversible-walk-hitting-times">Repository</a></summary>
+
+On a finite connected simple graph, the first hitting time for every ordered pair of distinct vertices is infinitely divisible for every choice of positive conductances and vertex masses if and only if every simple cycle has at most four edges. When the condition fails, unit masses and positive rational conductances suffice to give a counterexample.
+
+[Classification and proof](https://github.com/puzi12138/reversible-walk-hitting-times/blob/main/README.md) · [Fill on birth-and-death chains](https://arxiv.org/abs/0707.4042) · [Miclo on absorption times](https://numdam.org/articles/10.1051/ps:2008037/)
+
+</details>
+
+<a name="m025"></a>
+
 <details>
 <summary><strong><a href="https://github.com/puzi12138/enclosing-triangle-stability">M025 Stability of reconstruction from enclosing triangles</a></strong> · Proved</summary>
 
 The smallest enclosing scale in every rotation of a fixed isosceles triangle determines a planar convex body up to translation when the normal angle is irrational in units of π. For bodies in the unit disk and an angle of bounded type, the sharp worst-case Hausdorff error has order $`\varepsilon^{2/3}`$ under uniform data error $`\varepsilon`$. For every irrational angle, adjacent continued-fraction denominators determine the error bound at each scale.
 
 [Theorem and proof](https://github.com/puzi12138/enclosing-triangle-stability/blob/6df0341cb26892dbf2d28ffea9be1b5073193ae1/README.md)
+
+</details>
+
+<a name="m026"></a>
+
+<details>
+<summary><strong>M026 Target pebbling on unicyclic graphs</strong> · Proved · <a href="https://github.com/puzi12138/unicyclic-target-pebbling">Repository</a></summary>
+
+For every finite connected simple unicyclic graph and every prescribed nonnegative integer demand, a structural formula gives the least total number of pebbles that guarantees the demand from every initial placement. The proof characterizes all maximum failing placements by reducing the attached trees to integer balances on the cycle. For zero demand the threshold is zero and every placement succeeds.
+
+[Formula and extremal placements](https://github.com/puzi12138/unicyclic-target-pebbling/blob/main/README.md)
 
 </details>
 
@@ -185,7 +189,7 @@ A criterion determines eventual Blackwell dominance for finite two-state experim
 
 At fixed perimeter and side count, a convex polygon minimizing every expected convex loss of width in a uniformly random direction exists exactly when the side count has an odd divisor greater than one. The common minimizers are the Reinhardt polygons.
 
-[Complete classification and proofs](https://github.com/puzi12138/polygon-width-convex-order)
+[Complete classification and proofs](https://github.com/puzi12138/polygon-width-convex-order) · [Convex-order bounds](proofs/polygon-width-convex-order.md)
 
 </details>
 
