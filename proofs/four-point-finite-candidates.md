@@ -19,7 +19,7 @@ Restrict $`B,C`$ to degrees divisible by $`\gcd(u,v,w)`$ and divide those expone
 Henceforth $`u+v\ne w`$. Given a length $`L`$, enumerate all binary prefixes $`f_0=1,f_1,\ldots,f_{L-1}`$ and set
 
 ```math
-F=\sum_{j<L} f_j x^j+\frac{x^L}{1-x},\qquad V=(1-x)F,\qquad G_n(S,T)=[x^n]F/P_{S,T}.
+F=\sum_{j\lt L} f_j x^j+\frac{x^L}{1-x},\qquad V=(1-x)F,\qquad G_n(S,T)=[x^n]F/P_{S,T}.
 ```
 
 Here $`G_n`$ is an integral polynomial, set to zero at negative indices. Match the prefix to an actual $`C`$ and let $`N\ge L`$ be the first index with $`c_N=0`$. Such an index exists since $`C`$ is finite. Up to degree $`N-1`$ the coefficients of $`F/P_{s,t}`$ are those of $`B`$. At degree $`N`$ all four nonnegative contributions to $`c_N`$ vanish, so
@@ -38,7 +38,7 @@ For each residue class modulo $`u`$ choose a representative $`d=qv+\ell w`$ with
 
 The last coefficient is a polynomial of degree $`\ell`$ in $`k`$, whose highest term comes from $`f_0=1`$. It depends on only the first $`\ell w+1`$ digits of $`F`$. Taking maxima over their finitely many values and all residues gives an effective $`L_0`$ such that $`G_{N-u}`$ is a nonzero polynomial for every $`N\ge L_0`$, uniformly in the binary sequence. Choose $`L\ge L_0`$.
 
-Set $`J_F=\operatorname{Res}_x(P_{S,T},V)`$. Over $`\mathbb C`$ its factors, apart from a nonzero constant, are the affine linear forms $`1+S\zeta^u+T\zeta^v+\zeta^w`$ for the roots $`\zeta`$ of $`V`$, counted with multiplicity. Each $`\zeta\ne0`$ since $`V(0)=1`$. This also covers constant $`V`$, for which the resultant is a nonzero constant.
+Set $`J_F=\mathop{\mathrm{Res}}\nolimits_x(P_{S,T},V)`$. Over $`\mathbb C`$ its factors, apart from a nonzero constant, are the affine linear forms $`1+S\zeta^u+T\zeta^v+\zeta^w`$ for the roots $`\zeta`$ of $`V`$, counted with multiplicity. Each $`\zeta\ne0`$ since $`V(0)=1`$. This also covers constant $`V`$, for which the resultant is a nonzero constant.
 
 We give an effective upper threshold above which $`J_F(s,t)`$ must vanish. For every embedding of $`\mathbb Q(s,t)`$ into $`\mathbb C`$, the conjugate $`P`$ still divides $`C`$, so all its roots have modulus less than 2 by dominance of the highest term of a monic binary polynomial on $`|x|\ge2`$. Their elementary symmetric sums bound both conjugate parameters by $`R_0=3^w`$. Non-symmetry provides an exponent $`j_0\in\{u,v\}`$ whose reflection $`w-j_0`$ is absent. Let $`a`$ be its positive weight. If more than half its conjugate values, counted over the embeddings, had modulus below $`R_0^{-1}`$, their product with the remaining values of modulus at most $`R_0`$ would have modulus below 1. Its nonzero integer norm therefore implies that at least half the embeddings have $`|\sigma(a)|\ge R_0^{-1}`$.
 
@@ -96,7 +96,7 @@ The line equation is $`T=-\zeta^{u-v}S-\zeta^{-v}(1+\zeta^w)`$. On a realizable 
 
 ```math
 \widehat P_S=P_{S,T(S)}/D\in\mathcal O_K[S][x],\qquad
-\widehat J(S)=\operatorname{Res}_x(\widehat P_S,V).
+\widehat J(S)=\mathop{\mathrm{Res}}\nolimits_x(\widehat P_S,V).
 ```
 
 Here $`m=\deg_x\widehat P_S\ge1`$ since the pencil varies. Its lack of constant roots makes $`\widehat J`$ nonzero, and $`\widehat J(s)`$ is an algebraic integer at every realizable point.
