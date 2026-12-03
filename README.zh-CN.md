@@ -116,7 +116,7 @@
 
 $`F(a+1,b)\,F(a,b+1) \ge F(a,b)\,F(a+1,b+1)`$
 
-向宽度至多二的偏序并入任意长的独立链，若三个标记均在原偏序，则所有正间距矩形均满足交叉乘积不等式。若至少两个标记在新链上，则原偏序可取任意宽度。一般宽三问题仍开放。[三标记均在宽二底偏序的证明](proofs/width-two-base-chain-insertion.zh-CN.md) · [链上标记与固定秩情形](proofs/independent-chain-cross-products.zh-CN.md) · [Chan、Pak 与 Panova 的宽二定理](https://arxiv.org/abs/2104.09009) · [English](README.md#m027)
+向宽度至多二的偏序并入任意长的独立链，若三个标记均在原偏序，则所有正间距矩形均满足交叉乘积不等式。若至少两个标记在新链上，则原偏序可取任意宽度。两个偏序只在中间标记处拼接时，只要两个端点标记各自在所属部分的名次固定，同一结论便适用于任意宽度。一般宽三问题仍开放。[中间标记拼接定理](proofs/middle-mark-gluing.zh-CN.md) · [三标记均在宽二底偏序的证明](proofs/width-two-base-chain-insertion.zh-CN.md) · [链上标记与固定秩情形](proofs/independent-chain-cross-products.zh-CN.md) · [Chan、Pak 与 Panova 的宽二定理](https://arxiv.org/abs/2104.09009) · [English](README.md#m027)
 
 </details>
 
