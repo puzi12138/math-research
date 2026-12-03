@@ -70,11 +70,19 @@
 <details>
 <summary><strong>M017 棋盘最长蛇形</strong> · 部分已证明 · Partially proved</summary>
 
-在边长为 $`n`$ 的方盘上，记 $`T_n`$ 为共边邻接恰好构成一条路径的最大格数。对所有充分大的 $`n`$，有 $`3T_n=2n^2-4n+r_{n\bmod P}`$，其中周期及整数修正表可有效构造。对任意固定亏损 $`d`$，长度恰为 $`T_n-d`$ 的放置数、全等形状数及对称形状数均有关于边长的有理生成函数。具体周期、修正表和递推系数仍待求出。
+<!-- m017-six-begin -->
+
+在 $`n`$ 阶方盘上，记 $`T_n`$ 为共边邻接诱导一条路径时的最大格数，令 $`Q_n=3T_n-2n^2+4n`$。模六余一自 $`n=181`$ 起恒有 $`Q_n=35`$，模六余四自 $`n=112`$ 起恒有 $`Q_n=38`$。$`Q_n`$ 的最终最小周期恰为六，其余四个剩余类的上下界各只差一格。所有 $`n\ge13{,}047`$ 满足 $`T_{n+6}=T_n+8n+16`$。对固定非负亏损 $`d`$，每个指定对称的存在性在 $`n\ge13{,}047+3{,}306d`$ 时每六阶重复。长度恰为 $`T_n-d`$ 的放置数、全等形状数和对称形状数在六个剩余类各有显式公共线性递推。其余四个长度修正值、计数初值和最短计数递推仍待求出。 对 $`n\ge1{,}200{,}000(d+1)`$，可用一个明列的 35 次无重根多项式的 $`20{,}000(d+1)`$ 次幂作为公共消去式。
+
+[模六余四的精确最大格数](proofs/grid-snakes-residue-four.zh-CN.md) · [六相角支出的独立核验](proofs/grid-snakes-phase-anchor-audit.zh-CN.md) · [六步递推的充分起点](proofs/grid-snakes-six-step-sharper.zh-CN.md) · [六步递推的加强起点](proofs/grid-snakes-six-step-onset.zh-CN.md) · [方盘最长格数的六步递推](proofs/grid-snakes-six-step.zh-CN.md) · [三种方盘计数的显式递推](proofs/grid-snakes-square-recurrence.zh-CN.md) · [最短计数递推的阶](proofs/grid-snakes-recurrence-order.zh-CN.md) · [最长形状数的不同指数增长率](proofs/grid-snakes-growth-split.zh-CN.md) · [扇区转移谱](proofs/grid-snakes-sector-spectrum.zh-CN.md) · [按余类估计四角上界](proofs/grid-snakes-square-explicit-phase.zh-CN.md) · [偶长度的对称蛇形](proofs/grid-snakes-even-symmetry-exact.zh-CN.md) · [对角反射与方盘最优值](proofs/grid-snakes-diagonal-optimum.zh-CN.md) · [对称蛇形的精确最大格数](proofs/grid-snakes-symmetric-maximum.zh-CN.md)
+
+从 $`n=301`$ 起，每个最长形状均不对称，各有八个放置。从 $`n=589`$ 起，对称蛇的最大格数恰为 $`B_n+2\mathbf{1}_{3\nmid n}`$，其中 $`B_n`$ 为 Beregovsky 的对角下界。最长形状数在所有边长上没有统一的指数增长底数。[对称性门槛](proofs/grid-snakes-symmetric-peak.zh-CN.md) · [对角反射](proofs/grid-snakes-diagonal-optimum.zh-CN.md) · [偶长度对称蛇](proofs/grid-snakes-even-symmetry-exact.zh-CN.md) · [分余类增长率](proofs/grid-snakes-growth-split.zh-CN.md)
+
+<!-- m017-six-end -->
 
 [三种方盘计数](proofs/grid-snakes-square-counts.zh-CN.md) · [长度周期性的独立证明](proofs/grid-snakes-square-periodicity.zh-CN.md) · [矩形周长项与内部模板](proofs/grid-snakes-second-term.zh-CN.md) · [矩形构造](proofs/grid-snakes-rectangle-construction.zh-CN.md) · [方盘四角改进](proofs/grid-snakes-improved-corners.zh-CN.md)
 
-最长形状数为 $`\exp(\Theta(n))`$。其中对称形状的比例随边长指数衰减，有对称最长形状的边长构成最终周期集。[最长形状与对称比例](proofs/grid-snakes-extremal-entropy.zh-CN.md) · [指定长度的形状增长阶](proofs/grid-snakes-bulk-switches.zh-CN.md)
+最长形状数为 $`\exp(\Theta(n))`$。已有证明也给出指定长度形状族的增长界。 [最长形状与对称比例](proofs/grid-snakes-extremal-entropy.zh-CN.md) · [指定长度的形状增长阶](proofs/grid-snakes-bulk-switches.zh-CN.md)
 
 11、12 阶方盘的（最大格数，全等形状数，对称形状数）分别为（77，297，6）和（92，144，0）。固定高度的条带另有独立计数定理，三行结果用到 de Wouters d’Oplinter（2015）的分类。[有限方盘核验](proofs/grid-snakes.zh-CN.md) · [条带定理与方盘对称性](proofs/grid-snakes-strip-counts.zh-CN.md)
 
