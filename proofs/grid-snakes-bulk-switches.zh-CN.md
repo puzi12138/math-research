@@ -65,7 +65,7 @@ $$
 \lfloor n/28\rfloor^2-12n-10\ \ge\ M_0
 $$
 
-个。[边数恒等式和局部斜纹定理](grid-snakes-local-structure.zh-CN.md) · [长度 $`B_n`$ 的构造](grid-snakes-diagonal-family.zh-CN.md)
+个。[边数恒等式和局部斜纹定理](grid-snakes-local-structure.zh-CN.md) · [对角阶梯构造](grid-snakes-diagonal-family.zh-CN.md)
 
 在每个合格窗口中，必要时反射坐标，使空格按 $`j-i`$ 的余数排列。以 $`0,\ldots,25`$ 为窗口坐标，取 $`h\in\{1,2,3\}`$ 使 $`h-1`$ 与空格的余数相同。取起始差值为 $`h,h+3,h+6`$ 的三条带，各段从第 1 行的第一个带格到第 13 行的第二个带格。在第 4、10 行改接。所用格和新格的四邻均在窗口之内，原蛇端点均在三段之外。
 

@@ -65,7 +65,7 @@ $$
 \lfloor n/28\rfloor^2-12n-10\ \ge\ M_0
 $$
 
-windows remain. Here the blocks are disjoint and each excluded block contains a mark or one of the eight protected vertices. [Edge identity and local pattern theorem](grid-snakes-local-structure.md) · [Construction of length $`B_n`$](grid-snakes-diagonal-family.md)
+windows remain. Here the blocks are disjoint and each excluded block contains a mark or one of the eight protected vertices. [Edge identity and local pattern theorem](grid-snakes-local-structure.md) · [Diagonal construction](grid-snakes-diagonal-family.md)
 
 Inside each such window reflect coordinates if necessary so that the vacant residue is a residue of $`j-i`$. With window coordinates $`0,\ldots,25`$, choose $`h\in\{1,2,3\}`$ for which $`h-1`$ is the vacant residue. Take the bands starting at differences $`h,h+3,h+6`$, their portions from the first cell of row 1 to the second cell of row 13, and reconnections at rows 4 and 10. All these cells and the neighbours of the inserted cells lie in the window. The endpoints of the original snake are outside the portions.
 
