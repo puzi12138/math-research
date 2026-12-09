@@ -6,7 +6,7 @@
 
 [Open questions](#open-questions) · [Theorems and counterexamples](#theorems-and-counterexamples) · [Specific cases and constructions](#specific-cases-and-constructions)
 
-Expand a topic to read its question or results. Each topic has an ID made up of M and three digits, shared across languages and follow-up results.
+Expand a topic to read its question or results. Topic IDs, usually M followed by three digits, are shared across languages and follow-up results.
 
 ### Open questions
 
@@ -150,6 +150,17 @@ $`\frac{t_1}{w_K(u_1)}+\frac{t_2}{w_K(u_2)}+\frac{t_3}{w_K(u_3)}\ge 1`$
 Every finite plank cover of a three-dimensional convex body has total relative width at least 0.7394854882. The proof gives an exact algebraic constant. The proposed lower bound of one for three independent normals remains open.
 
 [Universal lower bound and proof](proofs/m028-spatial-planks.md) · [Bakaev and Yehudayoff’s bound](https://arxiv.org/abs/2602.20290) · [简体中文](README.zh-CN.md#m028)
+
+</details>
+
+<a name="mgoldbach"></a>
+
+<details>
+<summary><strong>MGoldBach Goldbach’s conjecture</strong> · In progress</summary>
+
+Can every even integer at least 4 be written as the sum of two primes? The two primes may be equal.
+
+[Goldbach Research](https://www.goldbach.tech/) · [简体中文](README.zh-CN.md#mgoldbach)
 
 </details>
 

@@ -6,7 +6,7 @@
 
 [部分已证明与待解问题](#部分已证明与待解问题) · [已有定理与反例](#已有定理与反例) · [特定情形与构造](#特定情形与构造)
 
-展开课题可查看题意或已有成果。每题以 M 加三位数字编号，中英文与同题后续成果沿用同一编号。
+展开课题可查看题意或已有成果。课题通常以 M 加三位数字编号，中英文与同题后续成果沿用同一编号。
 
 ### 部分已证明与待解问题
 
@@ -150,6 +150,17 @@ $`\frac{t_1}{w_K(u_1)}+\frac{t_2}{w_K(u_2)}+\frac{t_3}{w_K(u_3)}\ge 1`$
 任意有限块板覆盖三维凸体时，相对宽度和至少为 0.7394854882，证明给出了精确的代数常数。对三个线性无关的法向，能否把下界提高到 1 仍待解决。
 
 [通用下界及证明](proofs/m028-spatial-planks.zh-CN.md) · [Bakaev 与 Yehudayoff 的下界](https://arxiv.org/abs/2602.20290) · [English](README.md#m028)
+
+</details>
+
+<a name="mgoldbach"></a>
+
+<details>
+<summary><strong>MGoldBach 哥德巴赫猜想</strong> · 在研 · In progress</summary>
+
+每个不小于 4 的偶数都能写成两个素数之和吗？两个素数可以相同。
+
+[哥德巴赫猜想研究项目官网](https://www.goldbach.tech/) · [English](README.md#mgoldbach)
 
 </details>
 
