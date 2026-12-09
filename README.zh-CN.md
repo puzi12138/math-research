@@ -15,9 +15,9 @@
 <details>
 <summary><strong>M002 Toeplitz 带宽与平方和</strong> · 收敛已证明 · Proved (convergence) · 精确阈值待解 · <a href="https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md">成果仓</a></summary>
 
-对实 Toeplitz 矩阵，能使 Böttcher–Wenzel 型成为平方和的最大半带宽与矩阵阶数之比，收敛到连续乘子首次达到 1 的带宽比例。所有使连续乘子等于 1 的比例都已严格夹在 0.99218841 与 1 之间。极限的精确值以及乘子能否在一段正长度区间上恒等于 1，仍然开放。
+对实 Toeplitz 矩阵，能使 Böttcher–Wenzel 型成为平方和的最大半带宽与矩阵阶数之比，收敛到连续乘子首次达到 1 的带宽比例。已证这个极限严格大于 0.9950000230，且乘子等于 1 的区间长度严格小于 0.00449631。极限的精确值以及乘子能否在一段正长度区间上恒等于 1，仍然开放。
 
-[已认证的数值夹界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/corner-transfer/README.zh-CN.md) · [固定秩误差界与端点条件](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/critical/README.zh-CN.md) · [完整证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/toeplitz-sos-threshold-selection.zh-CN.md) · [带宽界](proofs/banded-toeplitz-bw.zh-CN.md) · [连续变分刻画](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [极限的数值界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/threshold-location/toeplitz-threshold-location.zh-CN.md) · [区间搜索的停机证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/threshold-location/threshold-bracketing.zh-CN.md)
+[已认证的数值夹界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/f1fea7ce64d786a3b362a9d4b0f5b34a6b1cabe9/proofs/progress-2026-12/README.zh-CN.md) · [固定秩误差界与端点条件](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/critical/README.zh-CN.md) · [完整证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/toeplitz-sos-threshold-selection.zh-CN.md) · [带宽界](proofs/banded-toeplitz-bw.zh-CN.md) · [连续变分刻画](proofs/toeplitz-sos-bandwidth-limit.zh-CN.md) · [极限的数值界](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/threshold-location/toeplitz-threshold-location.zh-CN.md) · [区间搜索的停机证明](https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/1387be9817163633545bbe18db17ca66aa8d590d/proofs/threshold-location/threshold-bracketing.zh-CN.md)
 
 </details>
 
